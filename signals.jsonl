@@ -1778,3 +1778,5 @@
 {"id":295,"name":"АП64 Джоуль","t":1795886450325,"sale":872.69,"ref":1009.95,"profit":36.26,"roi":4.16,"bo":12,"so":23,"buy":872,"act":2,"liq":60,"med":null,"below":null,"gone":null,"dem":null}
 {"id":1054,"name":"Шаблон: Шахматы","t":1795887065796,"sale":13999.99,"ref":15999.68,"profit":399.72,"roi":2.86,"bo":2,"so":4,"buy":6000,"act":2,"liq":25,"med":null,"below":null,"gone":null,"dem":null}
 {"id":13,"name":"Зов","t":1795887067302,"sale":1300,"ref":1482.9,"profit":34.61,"roi":2.66,"bo":4,"so":6,"buy":1160.1,"act":3,"liq":60,"med":null,"below":null,"gone":null,"dem":null}
+{"id":379,"name":"Гравастар","t":1795887651116,"sale":355.96,"ref":450.01,"profit":49.05,"roi":13.78,"bo":3,"so":10,"buy":338.05,"act":9,"liq":55,"med":null,"below":null,"gone":null,"dem":null}
+{"id":3747,"name":"Экстремум","t":1795887652659,"sale":1665,"ref":1887.99,"profit":34.19,"roi":2.05,"bo":10,"so":24,"buy":1570,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null}
