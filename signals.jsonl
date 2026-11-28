@@ -1772,3 +1772,5 @@
 {"id":57,"name":"Фаворит","t":1795882250195,"sale":850.03,"ref":1047.99,"profit":93.16,"roi":10.96,"bo":9,"so":12,"buy":850.02,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null}
 {"id":1,"name":"Кэнсэй","t":1795883463090,"sale":1200,"ref":1394.66,"profit":55.19,"roi":4.6,"bo":3,"so":6,"buy":1100,"act":7,"liq":55,"med":null,"below":null,"gone":null,"dem":null}
 {"id":1315,"name":"Нефрит","t":1795883464593,"sale":43.57,"ref":78.3,"profit":26.9,"roi":61.74,"bo":4,"so":7,"buy":43.56,"act":2,"liq":50,"med":null,"below":null,"gone":null,"dem":null}
+{"id":420,"name":"Гнездо","t":1795885854038,"sale":375.83,"ref":469,"profit":46.27,"roi":12.31,"bo":6,"so":25,"buy":357.96,"act":6,"liq":70,"med":null,"below":null,"gone":null,"dem":null}
+{"id":630,"name":"Бигфут","t":1795885855663,"sale":146.95,"ref":191.95,"profit":25.81,"roi":17.56,"bo":4,"so":9,"buy":145,"act":8,"liq":70,"med":null,"below":null,"gone":null,"dem":null}
