@@ -2741,3 +2741,5 @@
 {"id":116,"name":"«Че такой серьезный?»","t":1795891245890,"sale":50,"ref":71.83,"profit":14.65,"roi":29.29,"bo":1,"so":3,"buy":38,"act":1,"liq":25,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":117,"name":"КА-2 Маховик","t":1795893646229,"sale":160,"ref":191.9,"profit":12.71,"roi":7.94,"bo":8,"so":58,"buy":152.53,"act":10,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":236,"name":"Блок питания","t":1795895448953,"sale":268.02,"ref":309.98,"profit":10.96,"roi":4.09,"bo":16,"so":76,"buy":267,"act":10,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":486,"name":"Ампер","t":1795896081114,"sale":102.03,"ref":132.7,"profit":17.4,"roi":17.05,"bo":14,"so":40,"buy":102,"act":8,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":572,"name":"Нейтрино","t":1795896081114,"sale":340,"ref":389.85,"profit":10.87,"roi":3.2,"bo":2,"so":9,"buy":309.74,"act":1,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}

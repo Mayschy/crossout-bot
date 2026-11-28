@@ -1794,3 +1794,6 @@
 {"id":1206,"name":"Стальной мяч","t":1795894266894,"sale":189.99,"ref":247.95,"profit":33.16,"roi":17.46,"bo":4,"so":5,"buy":159,"act":2,"liq":40,"med":null,"below":null,"gone":null,"dem":null}
 {"id":318,"name":"Ётун","t":1795895449479,"sale":634,"ref":739.48,"profit":31.53,"roi":4.97,"bo":5,"so":33,"buy":630,"act":8,"liq":70,"med":null,"below":null,"gone":null,"dem":null}
 {"id":189,"name":"Четкий","t":1795895450923,"sale":186.13,"ref":239.97,"profit":29.84,"roi":16.03,"bo":12,"so":26,"buy":168.2,"act":8,"liq":80,"med":null,"below":null,"gone":null,"dem":null}
+{"id":223,"name":"Надувной Мамонт","t":1795896081754,"sale":1000,"ref":1310.59,"profit":179.53,"roi":17.95,"bo":3,"so":5,"buy":881.8,"act":3,"liq":35,"med":null,"below":null,"gone":null,"dem":null}
+{"id":258,"name":"Слон (тюн.) (заготовка)","t":1795896083325,"sale":2881.3,"ref":3398.9,"profit":177.71,"roi":6.17,"bo":2,"so":11,"buy":2881.21,"act":4,"liq":45,"med":null,"below":null,"gone":null,"dem":null}
+{"id":3767,"name":"ПТУР-Л Корнет","t":1795896084829,"sale":1450,"ref":1699.98,"profit":79.98,"roi":5.52,"bo":8,"so":26,"buy":1411.02,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null}
