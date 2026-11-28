@@ -1783,3 +1783,5 @@
 {"id":336,"name":"Деструктор","t":1795888882496,"sale":1105,"ref":1377,"profit":134.3,"roi":12.15,"bo":6,"so":24,"buy":1104,"act":3,"liq":60,"med":null,"below":null,"gone":null,"dem":null}
 {"id":465,"name":"Счетчик урона","t":1795889445331,"sale":220,"ref":312.91,"profit":61.62,"roi":28.01,"bo":17,"so":3,"buy":217.18,"act":1,"liq":60,"med":null,"below":null,"gone":null,"dem":null}
 {"id":114,"name":"Стартер","t":1795889446750,"sale":800.89,"ref":919,"profit":26.21,"roi":3.27,"bo":15,"so":41,"buy":800,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null}
+{"id":1446,"name":"Мясник","t":1795890049728,"sale":1702.99,"ref":2000,"profit":97.01,"roi":5.7,"bo":8,"so":21,"buy":1702,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null}
+{"id":581,"name":"Катушка Атипуса","t":1795890051362,"sale":180.01,"ref":232.69,"profit":29.41,"roi":16.34,"bo":2,"so":7,"buy":180,"act":1,"liq":35,"med":null,"below":null,"gone":null,"dem":null}
