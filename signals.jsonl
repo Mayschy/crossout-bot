@@ -1762,3 +1762,5 @@
 {"id":3759,"name":"Царица (заготовка)","t":1795872053688,"sale":2849.67,"ref":3500,"profit":300.33,"roi":10.54,"bo":0,"so":7,"buy":0,"act":5,"liq":20,"med":null,"below":null,"gone":null,"dem":null}
 {"id":561,"name":"Гармонизатор","t":1795872665230,"sale":523.02,"ref":638,"profit":51.18,"roi":9.79,"bo":13,"so":43,"buy":523.01,"act":10,"liq":80,"med":null,"below":null,"gone":null,"dem":null}
 {"id":284,"name":"Панацея","t":1795873848818,"sale":344.34,"ref":423.9,"profit":37.17,"roi":10.79,"bo":9,"so":23,"buy":336.45,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null}
+{"id":268,"name":"Жнец","t":1795875047725,"sale":1750,"ref":2025,"profit":72.5,"roi":4.14,"bo":13,"so":24,"buy":1701.84,"act":8,"liq":80,"med":null,"below":null,"gone":null,"dem":null}
+{"id":280,"name":"Яогуай","t":1795875049197,"sale":297.01,"ref":369,"profit":35.09,"roi":11.81,"bo":3,"so":20,"buy":297,"act":3,"liq":45,"med":null,"below":null,"gone":null,"dem":null}
