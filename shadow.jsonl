@@ -2720,3 +2720,5 @@
 {"id":1464,"name":"Икар I","t":1795880451754,"sale":402.8,"ref":471.86,"profit":21.87,"roi":5.43,"bo":42,"so":16,"buy":402.01,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":181,"name":"Гепард","t":1795880451754,"sale":140,"ref":168.85,"profit":11.97,"roi":8.55,"bo":3,"so":52,"buy":136.02,"act":7,"liq":55,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":1420,"name":"Желтый хищник","t":1795881047971,"sale":60.25,"ref":78.43,"profit":10.34,"roi":17.16,"bo":0,"so":2,"buy":0,"act":2,"liq":10,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":313,"name":"Буря","t":1795881679025,"sale":129.62,"ref":160.38,"profit":14.72,"roi":11.36,"bo":14,"so":16,"buy":128.02,"act":2,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":437,"name":"Тэнгу","t":1795881679025,"sale":740.01,"ref":837.36,"profit":13.61,"roi":1.84,"bo":38,"so":75,"buy":738,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
