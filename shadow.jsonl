@@ -2748,3 +2748,5 @@
 {"id":293,"name":"Шкуродер","t":1795900851878,"sale":221,"ref":257.7,"profit":10.93,"roi":4.95,"bo":9,"so":27,"buy":220,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":646,"name":"Атом","t":1795901467554,"sale":265.19,"ref":318.95,"profit":21.87,"roi":8.25,"bo":55,"so":99,"buy":265.01,"act":10,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":120,"name":"Озноб","t":1795902046385,"sale":311,"ref":361.98,"profit":14.78,"roi":4.75,"bo":11,"so":19,"buy":310.07,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":645,"name":"Низкий просвет","t":1795903280296,"sale":310,"ref":369.07,"profit":22.16,"roi":7.15,"bo":3,"so":20,"buy":301.07,"act":1,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":309,"name":"Синус-0","t":1795903280296,"sale":115.93,"ref":146.67,"profit":16.07,"roi":13.86,"bo":4,"so":29,"buy":115,"act":7,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
