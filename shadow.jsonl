@@ -2743,3 +2743,5 @@
 {"id":236,"name":"Блок питания","t":1795895448953,"sale":268.02,"ref":309.98,"profit":10.96,"roi":4.09,"bo":16,"so":76,"buy":267,"act":10,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":486,"name":"Ампер","t":1795896081114,"sale":102.03,"ref":132.7,"profit":17.4,"roi":17.05,"bo":14,"so":40,"buy":102,"act":8,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":572,"name":"Нейтрино","t":1795896081114,"sale":340,"ref":389.85,"profit":10.87,"roi":3.2,"bo":2,"so":9,"buy":309.74,"act":1,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":93,"name":"Онгаку","t":1795898452176,"sale":191.01,"ref":236.89,"profit":22.19,"roi":11.62,"bo":3,"so":6,"buy":184.06,"act":4,"liq":45,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":179,"name":"Саврас","t":1795898452176,"sale":126.28,"ref":158.8,"profit":16.64,"roi":13.18,"bo":12,"so":13,"buy":122,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
