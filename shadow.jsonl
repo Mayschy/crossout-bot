@@ -2717,3 +2717,5 @@
 {"id":1302,"name":"Красный хрусталь","t":1795878648883,"sale":114.64,"ref":146.3,"profit":17.03,"roi":14.86,"bo":1,"so":2,"buy":40,"act":1,"liq":25,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":19,"name":"Ермак","t":1795879253325,"sale":260,"ref":300,"profit":10,"roi":3.85,"bo":5,"so":48,"buy":258.01,"act":5,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":379,"name":"Гравастар","t":1795879868742,"sale":375,"ref":441.27,"profit":22.14,"roi":5.9,"bo":2,"so":2,"buy":329.46,"act":6,"liq":45,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":1464,"name":"Икар I","t":1795880451754,"sale":402.8,"ref":471.86,"profit":21.87,"roi":5.43,"bo":42,"so":16,"buy":402.01,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":181,"name":"Гепард","t":1795880451754,"sale":140,"ref":168.85,"profit":11.97,"roi":8.55,"bo":3,"so":52,"buy":136.02,"act":7,"liq":55,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
