@@ -1781,3 +1781,5 @@
 {"id":379,"name":"Гравастар","t":1795887651116,"sale":355.96,"ref":450.01,"profit":49.05,"roi":13.78,"bo":3,"so":10,"buy":338.05,"act":9,"liq":55,"med":null,"below":null,"gone":null,"dem":null}
 {"id":3747,"name":"Экстремум","t":1795887652659,"sale":1665,"ref":1887.99,"profit":34.19,"roi":2.05,"bo":10,"so":24,"buy":1570,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null}
 {"id":336,"name":"Деструктор","t":1795888882496,"sale":1105,"ref":1377,"profit":134.3,"roi":12.15,"bo":6,"so":24,"buy":1104,"act":3,"liq":60,"med":null,"below":null,"gone":null,"dem":null}
+{"id":465,"name":"Счетчик урона","t":1795889445331,"sale":220,"ref":312.91,"profit":61.62,"roi":28.01,"bo":17,"so":3,"buy":217.18,"act":1,"liq":60,"med":null,"below":null,"gone":null,"dem":null}
+{"id":114,"name":"Стартер","t":1795889446750,"sale":800.89,"ref":919,"profit":26.21,"roi":3.27,"bo":15,"so":41,"buy":800,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null}
