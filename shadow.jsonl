@@ -2772,3 +2772,5 @@
 {"id":184,"name":"Исполин","t":1795932083797,"sale":150,"ref":179.77,"profit":11.79,"roi":7.86,"bo":15,"so":59,"buy":144.08,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":93,"name":"Онгаку","t":1795936244583,"sale":190.47,"ref":236.89,"profit":22.73,"roi":11.93,"bo":4,"so":6,"buy":184.07,"act":1,"liq":50,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":65,"name":"Сверчок","t":1795939280996,"sale":315.05,"ref":364.98,"profit":13.43,"roi":4.26,"bo":33,"so":51,"buy":315.03,"act":3,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":289,"name":"Дробитель","t":1795941654940,"sale":292.04,"ref":339.54,"profit":13.55,"roi":4.64,"bo":3,"so":31,"buy":291.06,"act":5,"liq":45,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":440,"name":"Фламинго","t":1795941654940,"sale":95,"ref":119.5,"profit":12.55,"roi":13.21,"bo":8,"so":28,"buy":92.71,"act":3,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
