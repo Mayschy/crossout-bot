@@ -1867,3 +1867,5 @@
 {"id":1389,"name":"Материал: Аллигатор","t":1795987248518,"sale":221.52,"ref":350,"profit":93.48,"roi":42.2,"bo":2,"so":3,"buy":149.1,"act":1,"liq":25,"med":null,"below":null,"gone":null,"dem":null}
 {"id":4,"name":"Холодильник","t":1795987249991,"sale":680,"ref":799.99,"profit":39.99,"roi":5.88,"bo":8,"so":16,"buy":665.25,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null}
 {"id":5,"name":"Кастет","t":1795987251477,"sale":187.38,"ref":241.07,"profit":29.58,"roi":15.79,"bo":15,"so":8,"buy":184.1,"act":2,"liq":60,"med":null,"below":null,"gone":null,"dem":null}
+{"id":445,"name":"Геррида I","t":1795987864226,"sale":755,"ref":879.99,"profit":36.99,"roi":4.9,"bo":29,"so":59,"buy":754,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null}
+{"id":264,"name":"АП72 Вихрь","t":1795987865606,"sale":270,"ref":335.1,"profit":31.59,"roi":11.7,"bo":10,"so":28,"buy":265.04,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null}
