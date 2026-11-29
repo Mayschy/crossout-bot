@@ -2801,3 +2801,6 @@
 {"id":1388,"name":"Северная сказка","t":1795963851841,"sale":105.86,"ref":135.34,"profit":15.95,"roi":15.06,"bo":3,"so":5,"buy":50,"act":1,"liq":25,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":326,"name":"Вальс","t":1795964480475,"sale":1425.45,"ref":1600,"profit":14.55,"roi":1.02,"bo":13,"so":31,"buy":1400.1,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":119,"name":"КА-1 Разрядник","t":1795965051260,"sale":59,"ref":78.43,"profit":11.59,"roi":19.64,"bo":4,"so":9,"buy":58.5,"act":5,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":1207,"name":"Измельчитель","t":1795970449319,"sale":20,"ref":39.98,"profit":15.98,"roi":79.91,"bo":2,"so":11,"buy":16.81,"act":2,"liq":25,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":300,"name":"П-26 Заградитель","t":1795970449319,"sale":250.01,"ref":294.46,"profit":15,"roi":6,"bo":7,"so":32,"buy":236.7,"act":6,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":800,"name":"Бешеный бык","t":1795970449319,"sale":20.53,"ref":35.98,"profit":11.85,"roi":57.73,"bo":2,"so":6,"buy":15,"act":1,"liq":25,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
