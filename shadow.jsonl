@@ -2807,3 +2807,5 @@
 {"id":425,"name":"Икар IV","t":1795971679317,"sale":1145.12,"ref":1290,"profit":15.88,"roi":1.39,"bo":26,"so":54,"buy":1145.11,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":635,"name":"Колесо багги (пов.)","t":1795971679317,"sale":165.9,"ref":198,"profit":12.3,"roi":7.41,"bo":1,"so":12,"buy":152.2,"act":6,"liq":55,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":635,"name":"Колесо багги (пов.)","t":1795972247135,"sale":159.21,"ref":198,"profit":18.99,"roi":11.93,"bo":1,"so":10,"buy":152.2,"act":6,"liq":55,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":465,"name":"Счетчик урона","t":1795974049577,"sale":224.02,"ref":275.47,"profit":23.9,"roi":10.67,"bo":15,"so":3,"buy":222.2,"act":1,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":677,"name":"Панцирь","t":1795974049577,"sale":273.16,"ref":317.2,"profit":12.32,"roi":4.51,"bo":0,"so":1,"buy":0,"act":3,"liq":20,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
