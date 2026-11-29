@@ -2794,3 +2794,6 @@
 {"id":1233,"name":"Шаблон: Блуждающий огонь","t":1795957844433,"sale":380.18,"ref":440.18,"profit":15.98,"roi":4.2,"bo":1,"so":5,"buy":296.5,"act":2,"liq":25,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":464,"name":"Коготь","t":1795959649766,"sale":86.13,"ref":113.17,"profit":15.72,"roi":18.25,"bo":17,"so":19,"buy":85.5,"act":3,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":119,"name":"КА-1 Разрядник","t":1795960247311,"sale":60.62,"ref":78.49,"profit":10.02,"roi":16.53,"bo":2,"so":5,"buy":57.46,"act":10,"liq":55,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":280,"name":"Яогуай","t":1795960877429,"sale":300,"ref":360,"profit":24,"roi":8,"bo":11,"so":33,"buy":293.93,"act":9,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":1450,"name":"Тяга","t":1795960877429,"sale":2321.09,"ref":2600,"profit":18.91,"roi":0.81,"bo":1,"so":31,"buy":2315.15,"act":4,"liq":45,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":67,"name":"Цикада","t":1795960877429,"sale":1853,"ref":2078.86,"profit":17.97,"roi":0.97,"bo":6,"so":19,"buy":1852,"act":5,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
