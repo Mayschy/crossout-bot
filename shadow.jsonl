@@ -2786,3 +2786,7 @@
 {"id":1090,"name":"Холодное пламя","t":1795949444161,"sale":30.14,"ref":51.01,"profit":15.77,"roi":52.32,"bo":1,"so":5,"buy":3.97,"act":1,"liq":25,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":1207,"name":"Измельчитель","t":1795950084286,"sale":22,"ref":39.98,"profit":13.98,"roi":63.55,"bo":3,"so":12,"buy":21.73,"act":1,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":531,"name":"Осветитель","t":1795950084286,"sale":64.42,"ref":82.72,"profit":10.03,"roi":15.57,"bo":2,"so":5,"buy":59.7,"act":3,"liq":45,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":1146,"name":"Изогнутая балка 6×12×6","t":1795954850298,"sale":5.96,"ref":25,"profit":16.54,"roi":277.52,"bo":6,"so":84,"buy":5.95,"act":4,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":246,"name":"Палач 88мм","t":1795954850298,"sale":300,"ref":349.6,"profit":14.64,"roi":4.88,"bo":12,"so":49,"buy":282.22,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":625,"name":"Затворник (пов.)","t":1795954850298,"sale":165.04,"ref":198.97,"profit":14.03,"roi":8.5,"bo":17,"so":49,"buy":165,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":683,"name":"Утиный клад","t":1795954850298,"sale":149,"ref":179.4,"profit":12.46,"roi":8.36,"bo":0,"so":29,"buy":0,"act":2,"liq":10,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
