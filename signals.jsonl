@@ -1825,3 +1825,5 @@
 {"id":379,"name":"Гравастар","t":1795930275040,"sale":335.96,"ref":414.44,"profit":37.04,"roi":11.02,"bo":2,"so":23,"buy":329.46,"act":6,"liq":55,"med":null,"below":null,"gone":null,"dem":null}
 {"id":646,"name":"Атом","t":1795930276606,"sale":251.85,"ref":310,"profit":27.15,"roi":10.78,"bo":19,"so":107,"buy":230.4,"act":8,"liq":80,"med":null,"below":null,"gone":null,"dem":null}
 {"id":341,"name":"Сплит","t":1795935047536,"sale":1486,"ref":1708.88,"profit":51.99,"roi":3.5,"bo":3,"so":26,"buy":1485,"act":1,"liq":35,"med":null,"below":null,"gone":null,"dem":null}
+{"id":259,"name":"Компилятор","t":1795936854351,"sale":2782.2,"ref":3149.98,"profit":52.78,"roi":1.9,"bo":5,"so":18,"buy":2782,"act":3,"liq":60,"med":null,"below":null,"gone":null,"dem":null}
+{"id":343,"name":"РПГ-105 Милашка","t":1795936856212,"sale":2660.14,"ref":3000,"profit":39.86,"roi":1.5,"bo":3,"so":13,"buy":2660.13,"act":2,"liq":35,"med":null,"below":null,"gone":null,"dem":null}
