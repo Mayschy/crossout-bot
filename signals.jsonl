@@ -1835,3 +1835,6 @@
 {"id":238,"name":"Металлический тираннозавр","t":1795943450837,"sale":181.02,"ref":232.3,"profit":28.05,"roi":15.5,"bo":1,"so":3,"buy":173.54,"act":2,"liq":35,"med":null,"below":null,"gone":null,"dem":null}
 {"id":327,"name":"Ёкай","t":1795944049983,"sale":634.2,"ref":748.88,"profit":39.79,"roi":6.27,"bo":0,"so":10,"buy":0,"act":3,"liq":20,"med":null,"below":null,"gone":null,"dem":null}
 {"id":3745,"name":"Вендетта","t":1795944665218,"sale":2170,"ref":2584.96,"profit":156.46,"roi":7.21,"bo":14,"so":10,"buy":2042.08,"act":8,"liq":80,"med":null,"below":null,"gone":null,"dem":null}
+{"id":3743,"name":"Паломник","t":1795945845545,"sale":770,"ref":889.99,"profit":30.99,"roi":4.02,"bo":5,"so":36,"buy":749.01,"act":2,"liq":50,"med":null,"below":null,"gone":null,"dem":null}
+{"id":379,"name":"Гравастар","t":1795945846997,"sale":340,"ref":410.3,"profit":29.27,"roi":8.61,"bo":7,"so":21,"buy":336,"act":4,"liq":60,"med":null,"below":null,"gone":null,"dem":null}
+{"id":576,"name":"Гусеница малая","t":1795945848444,"sale":178.85,"ref":227.5,"profit":25.9,"roi":14.48,"bo":50,"so":47,"buy":176.11,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null}
