@@ -2778,3 +2778,5 @@
 {"id":594,"name":"ТЗ Питон","t":1795942877333,"sale":104.58,"ref":133.1,"profit":15.21,"roi":14.54,"bo":7,"so":31,"buy":103.05,"act":4,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":331,"name":"Сумматор","t":1795944049288,"sale":82.51,"ref":105.5,"profit":12.44,"roi":15.08,"bo":15,"so":29,"buy":82.5,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":218,"name":"Выхлопная труба грузовика","t":1795945254022,"sale":190.22,"ref":229.76,"profit":16.56,"roi":8.71,"bo":4,"so":20,"buy":190.21,"act":5,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":439,"name":"Драйвер","t":1795946474466,"sale":886.5,"ref":998.99,"profit":12.59,"roi":1.42,"bo":25,"so":20,"buy":862,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":73,"name":"Пернатый змей","t":1795946474466,"sale":62.77,"ref":80.94,"profit":10.08,"roi":16.05,"bo":2,"so":5,"buy":35.01,"act":1,"liq":25,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
