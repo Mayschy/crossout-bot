@@ -2784,3 +2784,5 @@
 {"id":354,"name":"Фафнир","t":1795948267602,"sale":141.1,"ref":179.18,"profit":20.16,"roi":14.29,"bo":10,"so":29,"buy":141,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":578,"name":"Гусеница укрепленная","t":1795948843518,"sale":139.26,"ref":170,"profit":13.74,"roi":9.87,"bo":22,"so":37,"buy":139.04,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":1090,"name":"Холодное пламя","t":1795949444161,"sale":30.14,"ref":51.01,"profit":15.77,"roi":52.32,"bo":1,"so":5,"buy":3.97,"act":1,"liq":25,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":1207,"name":"Измельчитель","t":1795950084286,"sale":22,"ref":39.98,"profit":13.98,"roi":63.55,"bo":3,"so":12,"buy":21.73,"act":1,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":531,"name":"Осветитель","t":1795950084286,"sale":64.42,"ref":82.72,"profit":10.03,"roi":15.57,"bo":2,"so":5,"buy":59.7,"act":3,"liq":45,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
