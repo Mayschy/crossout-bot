@@ -2840,3 +2840,6 @@
 {"id":1146,"name":"Изогнутая балка 6×12×6","t":1796005867605,"sale":9.14,"ref":24.99,"profit":13.35,"roi":146.07,"bo":4,"so":63,"buy":5.66,"act":1,"liq":40,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":486,"name":"Ампер","t":1796006446617,"sale":101.79,"ref":130.77,"profit":15.9,"roi":15.62,"bo":4,"so":43,"buy":101.11,"act":3,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":169,"name":"Шароутка","t":1796009467342,"sale":300,"ref":350,"profit":15,"roi":5,"bo":20,"so":6,"buy":280.19,"act":1,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":189,"name":"Четкий","t":1796010644314,"sale":190.99,"ref":236.67,"profit":22.01,"roi":11.53,"bo":13,"so":22,"buy":190.52,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":506,"name":"Максвелл","t":1796010644314,"sale":112.13,"ref":140.69,"profit":14.49,"roi":12.92,"bo":13,"so":10,"buy":109.13,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":606,"name":"Титан (пов.)","t":1796010644314,"sale":218,"ref":253.91,"profit":10.52,"roi":4.83,"bo":12,"so":127,"buy":216.6,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
