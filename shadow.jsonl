@@ -2875,3 +2875,5 @@
 {"id":635,"name":"Колесо багги (пов.)","t":1796050887851,"sale":180,"ref":216.6,"profit":14.94,"roi":8.3,"bo":15,"so":25,"buy":171,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":1146,"name":"Изогнутая балка 6×12×6","t":1796052057326,"sale":8.23,"ref":24.99,"profit":14.26,"roi":173.28,"bo":4,"so":62,"buy":5.66,"act":2,"liq":40,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":371,"name":"Синтез","t":1796052057326,"sale":91.09,"ref":114.93,"profit":12.35,"roi":13.55,"bo":0,"so":36,"buy":0,"act":8,"liq":25,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":478,"name":"ОКО","t":1796052670125,"sale":40.55,"ref":59.93,"profit":13.39,"roi":33.01,"bo":0,"so":15,"buy":0,"act":4,"liq":20,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":635,"name":"Колесо багги (пов.)","t":1796052670125,"sale":174.33,"ref":204.99,"profit":10.16,"roi":5.83,"bo":15,"so":27,"buy":171,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
