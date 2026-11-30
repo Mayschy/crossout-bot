@@ -1879,3 +1879,5 @@
 {"id":3785,"name":"Арес","t":1796006453010,"sale":612.02,"ref":708.86,"profit":25.95,"roi":4.24,"bo":24,"so":11,"buy":612.01,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null}
 {"id":3757,"name":"УК-4 Гранит","t":1796017251186,"sale":802.01,"ref":925,"profit":30.49,"roi":3.8,"bo":12,"so":47,"buy":802,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null}
 {"id":259,"name":"Компилятор","t":1796018485748,"sale":2625.02,"ref":3056,"profit":125.38,"roi":4.78,"bo":6,"so":17,"buy":2625,"act":4,"liq":60,"med":null,"below":null,"gone":null,"dem":null}
+{"id":511,"name":"РС Нерпа","t":1796019048743,"sale":334,"ref":409.99,"profit":34.99,"roi":10.48,"bo":11,"so":20,"buy":333.33,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null}
+{"id":497,"name":"Колибри","t":1796019050102,"sale":310.25,"ref":380,"profit":31.75,"roi":10.23,"bo":16,"so":13,"buy":306.72,"act":2,"liq":60,"med":null,"below":null,"gone":null,"dem":null}
