@@ -2858,3 +2858,4 @@
 {"id":120,"name":"Озноб","t":1796019652189,"sale":315.99,"ref":365,"profit":12.51,"roi":3.96,"bo":12,"so":6,"buy":315.91,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":229,"name":"Надувной Голиаф правый","t":1796020264547,"sale":223.99,"ref":275.74,"profit":24.18,"roi":10.79,"bo":2,"so":5,"buy":205.71,"act":2,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":689,"name":"Контейнер разведчика","t":1796022647284,"sale":343,"ref":395.85,"profit":13.27,"roi":3.87,"bo":36,"so":165,"buy":342.66,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":321,"name":"Мельник","t":1796023250548,"sale":375,"ref":428.81,"profit":10.93,"roi":2.91,"bo":16,"so":27,"buy":350.01,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
