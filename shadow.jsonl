@@ -2847,3 +2847,6 @@
 {"id":7,"name":"Бастион","t":1796014245990,"sale":222.26,"ref":259,"profit":10.84,"roi":4.88,"bo":12,"so":36,"buy":222.25,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":120,"name":"Озноб","t":1796014879396,"sale":342,"ref":402.52,"profit":20.27,"roi":5.93,"bo":14,"so":4,"buy":315.96,"act":9,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":354,"name":"Фафнир","t":1796015448607,"sale":141.67,"ref":178.89,"profit":19.33,"roi":13.65,"bo":4,"so":28,"buy":140.06,"act":3,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":375,"name":"Аврора","t":1796017250559,"sale":159.01,"ref":193.87,"profit":15.47,"roi":9.73,"bo":23,"so":26,"buy":156.43,"act":3,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":184,"name":"Исполин","t":1796017250559,"sale":139.04,"ref":170.96,"profit":14.82,"roi":10.66,"bo":4,"so":39,"buy":139,"act":5,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":313,"name":"Буря","t":1796017250559,"sale":127.18,"ref":153,"profit":10.52,"roi":8.27,"bo":3,"so":19,"buy":127.08,"act":1,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
