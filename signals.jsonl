@@ -1915,3 +1915,5 @@
 {"id":1446,"name":"Мясник","t":1796079045353,"sale":1576.27,"ref":1895.78,"profit":129.93,"roi":8.24,"bo":7,"so":27,"buy":1576.25,"act":3,"liq":60,"med":null,"below":null,"gone":null,"dem":null}
 {"id":3747,"name":"Экстремум","t":1796079685585,"sale":1700,"ref":1920,"profit":28,"roi":1.65,"bo":11,"so":16,"buy":1683,"act":1,"liq":60,"med":null,"below":null,"gone":null,"dem":null}
 {"id":557,"name":"Снежинка","t":1796081469591,"sale":247.13,"ref":320.41,"profit":41.24,"roi":16.69,"bo":0,"so":3,"buy":0,"act":3,"liq":20,"med":null,"below":null,"gone":null,"dem":null}
+{"id":11,"name":"Мертвец","t":1796082651130,"sale":1400.05,"ref":1700,"profit":129.95,"roi":9.28,"bo":7,"so":8,"buy":1400.04,"act":5,"liq":60,"med":null,"below":null,"gone":null,"dem":null}
+{"id":284,"name":"Панацея","t":1796082652499,"sale":345.02,"ref":415.93,"profit":29.32,"roi":8.5,"bo":15,"so":19,"buy":340.08,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null}
