@@ -2850,3 +2850,7 @@
 {"id":375,"name":"Аврора","t":1796017250559,"sale":159.01,"ref":193.87,"profit":15.47,"roi":9.73,"bo":23,"so":26,"buy":156.43,"act":3,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":184,"name":"Исполин","t":1796017250559,"sale":139.04,"ref":170.96,"profit":14.82,"roi":10.66,"bo":4,"so":39,"buy":139,"act":5,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":313,"name":"Буря","t":1796017250559,"sale":127.18,"ref":153,"profit":10.52,"roi":8.27,"bo":3,"so":19,"buy":127.08,"act":1,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":433,"name":"Ланселот","t":1796018485098,"sale":262.04,"ref":314.86,"profit":21.33,"roi":8.14,"bo":16,"so":32,"buy":262.03,"act":3,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":56,"name":"Омнибокс","t":1796018485098,"sale":375,"ref":438.9,"profit":20.01,"roi":5.34,"bo":10,"so":9,"buy":371,"act":3,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":555,"name":"Бум","t":1796018485098,"sale":109.73,"ref":140,"profit":16.27,"roi":14.83,"bo":16,"so":52,"buy":107.66,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":309,"name":"Синус-0","t":1796018485098,"sale":116.94,"ref":144.99,"profit":13.55,"roi":11.59,"bo":10,"so":13,"buy":116.01,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
