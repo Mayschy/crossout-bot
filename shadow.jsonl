@@ -2870,3 +2870,5 @@
 {"id":313,"name":"Буря","t":1796041251416,"sale":127.13,"ref":154.99,"profit":12.36,"roi":9.72,"bo":4,"so":15,"buy":127.09,"act":4,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":22,"name":"Каталина","t":1796047283479,"sale":1500,"ref":1688.89,"profit":20,"roi":1.33,"bo":3,"so":16,"buy":1407,"act":5,"liq":45,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":371,"name":"Синтез","t":1796049072030,"sale":95.87,"ref":117.99,"profit":10.32,"roi":10.77,"bo":1,"so":27,"buy":93.71,"act":10,"liq":55,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":242,"name":"Коммит","t":1796050247870,"sale":1600,"ref":1800,"profit":20,"roi":1.25,"bo":3,"so":12,"buy":1506,"act":7,"liq":55,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":330,"name":"Аргумент","t":1796050247870,"sale":250.01,"ref":289,"profit":10.09,"roi":4.04,"bo":17,"so":12,"buy":246,"act":2,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
