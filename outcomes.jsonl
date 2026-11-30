@@ -23553,3 +23553,11 @@
 {"id":120,"t":1796014879396,"h":30,"at":1796016600000,"s":342,"b":316.96,"so":4,"bo":14,"ask":-34.2,"instant":-56.74,"taken":false,"shadow":true,"roi":-10,"capital":342,"late":false}
 {"id":354,"t":1796015448607,"h":20,"at":1796016600000,"s":141.67,"b":140.06,"so":28,"bo":4,"ask":-14.17,"instant":-15.62,"taken":false,"shadow":true,"roi":-10,"capital":141.67,"late":false}
 {"id":354,"t":1796015448607,"h":30,"at":1796017200000,"s":141.67,"b":140.06,"so":28,"bo":4,"ask":-14.17,"instant":-15.62,"taken":false,"shadow":true,"roi":-10,"capital":141.67,"late":false}
+{"id":3757,"t":1796017251186,"h":10,"at":1796017800000,"s":925,"b":802,"so":46,"bo":12,"ask":30.49,"instant":-80.21,"taken":true,"shadow":false,"roi":3.8,"capital":802.01,"late":false}
+{"id":189,"t":1796010644314,"h":120,"at":1796017800000,"s":233.8,"b":190.54,"so":25,"bo":13,"ask":19.43,"instant":-19.5,"taken":true,"shadow":true,"roi":10.17,"capital":190.99,"late":false}
+{"id":506,"t":1796010644314,"h":120,"at":1796017800000,"s":120,"b":109.13,"so":12,"bo":12,"ask":-4.13,"instant":-13.91,"taken":true,"shadow":true,"roi":-3.68,"capital":112.13,"late":false}
+{"id":606,"t":1796010644314,"h":120,"at":1796017800000,"s":218,"b":216.6,"so":123,"bo":9,"ask":-21.8,"instant":-23.06,"taken":false,"shadow":true,"roi":-10,"capital":218,"late":false}
+{"id":7,"t":1796014245990,"h":60,"at":1796017800000,"s":258.98,"b":222.23,"so":38,"bo":10,"ask":10.82,"instant":-22.25,"taken":true,"shadow":true,"roi":4.87,"capital":222.26,"late":false}
+{"id":375,"t":1796017250559,"h":10,"at":1796017800000,"s":193.86,"b":156.43,"so":26,"bo":23,"ask":15.46,"instant":-18.22,"taken":true,"shadow":true,"roi":9.73,"capital":159.01,"late":false}
+{"id":184,"t":1796017250559,"h":10,"at":1796017800000,"s":139.04,"b":139,"so":40,"bo":4,"ask":-13.9,"instant":-13.94,"taken":false,"shadow":true,"roi":-10,"capital":139.04,"late":false}
+{"id":313,"t":1796017250559,"h":10,"at":1796017800000,"s":127.18,"b":127.08,"so":19,"bo":3,"ask":-12.72,"instant":-12.81,"taken":false,"shadow":true,"roi":-10,"capital":127.18,"late":false}
