@@ -2833,3 +2833,5 @@
 {"id":440,"name":"Фламинго","t":1795997454844,"sale":93.2,"ref":116.58,"profit":11.72,"roi":12.58,"bo":9,"so":33,"buy":93.15,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":586,"name":"Слейпнир","t":1795999845870,"sale":310,"ref":369.99,"profit":22.99,"roi":7.42,"bo":31,"so":63,"buy":282.29,"act":3,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":484,"name":"ЭУ-1 Заряд","t":1796000481850,"sale":100,"ref":124.98,"profit":12.48,"roi":12.48,"bo":3,"so":11,"buy":98.29,"act":7,"liq":55,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":1315,"name":"Нефрит","t":1796001649472,"sale":49.65,"ref":80,"profit":22.35,"roi":45.02,"bo":1,"so":3,"buy":27.1,"act":1,"liq":25,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":551,"name":"Запаска бигфута","t":1796001649472,"sale":43.13,"ref":59.22,"profit":10.17,"roi":23.58,"bo":0,"so":21,"buy":0,"act":1,"liq":10,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
