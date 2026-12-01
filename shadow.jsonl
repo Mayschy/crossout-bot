@@ -2963,3 +2963,6 @@
 {"id":54,"name":"Гарпия","t":1796152248430,"sale":340,"ref":399.98,"profit":19.98,"roi":5.88,"bo":14,"so":24,"buy":339,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":594,"name":"ТЗ Питон","t":1796153466335,"sale":113,"ref":138.08,"profit":11.27,"roi":9.98,"bo":8,"so":11,"buy":112.25,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":440,"name":"Фламинго","t":1796154048727,"sale":87.07,"ref":113.99,"profit":15.52,"roi":17.83,"bo":5,"so":19,"buy":84.16,"act":6,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":630,"name":"Бигфут","t":1796154650117,"sale":136.02,"ref":169.99,"profit":16.97,"roi":12.48,"bo":16,"so":42,"buy":136,"act":10,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":371,"name":"Синтез","t":1796154650117,"sale":70.09,"ref":90.89,"profit":11.71,"roi":16.71,"bo":0,"so":31,"buy":0,"act":10,"liq":25,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":375,"name":"Аврора","t":1796154650117,"sale":150.06,"ref":178.93,"profit":10.98,"roi":7.32,"bo":12,"so":43,"buy":150.05,"act":8,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
