@@ -2945,3 +2945,4 @@
 {"id":3781,"name":"Оковы","t":1796136649577,"sale":134.17,"ref":175.99,"profit":24.22,"roi":18.05,"bo":1,"so":3,"buy":128.42,"act":1,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":187,"name":"Работяга","t":1796136649577,"sale":88.33,"ref":110.1,"profit":10.76,"roi":12.18,"bo":0,"so":22,"buy":0,"act":2,"liq":10,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":484,"name":"ЭУ-1 Заряд","t":1796137291078,"sale":96.28,"ref":128.39,"profit":19.27,"roi":20.02,"bo":6,"so":8,"buy":96.12,"act":8,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":335,"name":"Триггер","t":1796138447258,"sale":191.83,"ref":236.75,"profit":21.25,"roi":11.07,"bo":20,"so":19,"buy":189.59,"act":3,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
