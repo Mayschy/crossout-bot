@@ -2926,3 +2926,4 @@
 {"id":33,"name":"Маяк 11","t":1796115686021,"sale":400,"ref":460,"profit":14,"roi":3.5,"bo":6,"so":8,"buy":376.66,"act":2,"liq":50,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":420,"name":"Гнездо","t":1796118653095,"sale":384.14,"ref":439.89,"profit":11.76,"roi":3.06,"bo":12,"so":34,"buy":384.13,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":565,"name":"Хамелеон","t":1796118653095,"sale":100,"ref":123.77,"profit":11.39,"roi":11.39,"bo":4,"so":22,"buy":96.91,"act":6,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":568,"name":"Верификатор","t":1796119853354,"sale":160.01,"ref":188.98,"profit":10.07,"roi":6.29,"bo":3,"so":42,"buy":160,"act":4,"liq":45,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
