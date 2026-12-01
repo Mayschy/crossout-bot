@@ -2906,3 +2906,6 @@
 {"id":667,"name":"Зеница","t":1796094080458,"sale":65.84,"ref":85.07,"profit":10.72,"roi":16.29,"bo":5,"so":57,"buy":64.81,"act":5,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":676,"name":"Зубодробитель","t":1796096447425,"sale":59.85,"ref":80.34,"profit":12.46,"roi":20.81,"bo":0,"so":18,"buy":0,"act":6,"liq":25,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":271,"name":"АП43 Рапира","t":1796097676109,"sale":28.67,"ref":43.87,"profit":10.81,"roi":37.72,"bo":0,"so":61,"buy":0,"act":10,"liq":25,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":335,"name":"Триггер","t":1796098248243,"sale":198,"ref":238,"profit":16.2,"roi":8.18,"bo":15,"so":22,"buy":189.37,"act":2,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":605,"name":"Титан","t":1796098248243,"sale":87.02,"ref":111.57,"profit":13.39,"roi":15.39,"bo":15,"so":8,"buy":87.01,"act":1,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":363,"name":"П-37 Шило","t":1796098248243,"sale":105.86,"ref":129.99,"profit":11.13,"roi":10.51,"bo":2,"so":24,"buy":99.36,"act":5,"liq":45,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
