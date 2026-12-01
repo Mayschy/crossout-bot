@@ -24055,3 +24055,5 @@
 {"id":690,"t":1796094082565,"h":30,"at":1796095800000,"s":180,"b":160.17,"so":24,"bo":2,"ask":-18,"instant":-35.85,"taken":false,"shadow":false,"roi":-10,"capital":180,"late":false}
 {"id":3780,"t":1796094080458,"h":30,"at":1796095800000,"s":144.69,"b":115.67,"so":47,"bo":6,"ask":14.54,"instant":-11.58,"taken":true,"shadow":true,"roi":12.57,"capital":115.68,"late":false}
 {"id":667,"t":1796094080458,"h":30,"at":1796095800000,"s":65.84,"b":64.81,"so":56,"bo":5,"ask":-6.58,"instant":-7.51,"taken":false,"shadow":true,"roi":-10,"capital":65.84,"late":false}
+{"id":676,"t":1796096447425,"h":10,"at":1796097000000,"s":59.85,"b":0,"so":19,"bo":0,"ask":-5.98,"instant":null,"taken":false,"shadow":true,"roi":-10,"capital":59.85,"late":false}
+{"id":676,"t":1796096447425,"h":20,"at":1796097600000,"s":59.85,"b":0,"so":19,"bo":0,"ask":-5.98,"instant":null,"taken":false,"shadow":true,"roi":-10,"capital":59.85,"late":false}
