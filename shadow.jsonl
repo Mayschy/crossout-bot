@@ -2946,3 +2946,7 @@
 {"id":187,"name":"Работяга","t":1796136649577,"sale":88.33,"ref":110.1,"profit":10.76,"roi":12.18,"bo":0,"so":22,"buy":0,"act":2,"liq":10,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":484,"name":"ЭУ-1 Заряд","t":1796137291078,"sale":96.28,"ref":128.39,"profit":19.27,"roi":20.02,"bo":6,"so":8,"buy":96.12,"act":8,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":335,"name":"Триггер","t":1796138447258,"sale":191.83,"ref":236.75,"profit":21.25,"roi":11.07,"bo":20,"so":19,"buy":189.59,"act":3,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":362,"name":"Кавказ","t":1796139650414,"sale":199.11,"ref":240.86,"profit":17.66,"roi":8.87,"bo":8,"so":25,"buy":199.1,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":1211,"name":"Прыжковая площадка","t":1796139650414,"sale":30.23,"ref":47.9,"profit":12.88,"roi":42.61,"bo":10,"so":14,"buy":28.02,"act":2,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":1361,"name":"Иллюзия жизни","t":1796139650414,"sale":105.13,"ref":130.4,"profit":12.23,"roi":11.63,"bo":1,"so":4,"buy":104.81,"act":1,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":293,"name":"Шкуродер","t":1796139650414,"sale":210,"ref":244.93,"profit":10.44,"roi":4.97,"bo":11,"so":24,"buy":204.09,"act":8,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
