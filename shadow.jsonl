@@ -3001,3 +3001,5 @@
 {"id":1337,"name":"Шаблон: Пламя","t":1796200851799,"sale":129.95,"ref":156.49,"profit":10.89,"roi":8.38,"bo":1,"so":3,"buy":94.16,"act":1,"liq":25,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":1145,"name":"Наклонная балка 6×12×6","t":1796201446348,"sale":49.49,"ref":73.99,"profit":17.1,"roi":34.55,"bo":0,"so":88,"buy":0,"act":10,"liq":25,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":272,"name":"Нагваль","t":1796201446348,"sale":470,"ref":533.95,"profit":10.56,"roi":2.25,"bo":10,"so":8,"buy":455.56,"act":2,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":59,"name":"Мигалка скорой","t":1796202085794,"sale":179.46,"ref":218.7,"profit":17.37,"roi":9.68,"bo":2,"so":4,"buy":176.05,"act":2,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":630,"name":"Бигфут","t":1796202085794,"sale":132.63,"ref":163.43,"profit":14.46,"roi":10.9,"bo":7,"so":33,"buy":132.62,"act":6,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
