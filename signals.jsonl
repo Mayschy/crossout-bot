@@ -1971,3 +1971,5 @@
 {"id":3792,"name":"Это просто работает","t":1796197263307,"sale":365.45,"ref":3256.34,"profit":2565.26,"roi":701.94,"bo":0,"so":292,"buy":0,"act":5,"liq":20,"med":null,"below":null,"gone":null,"dem":null}
 {"id":1145,"name":"Наклонная балка 6×12×6","t":1796199054254,"sale":49,"ref":88.4,"profit":30.56,"roi":62.37,"bo":0,"so":54,"buy":0,"act":10,"liq":25,"med":null,"below":null,"gone":null,"dem":null}
 {"id":146,"name":"Длинная синяя лампа","t":1796202655956,"sale":40,"ref":80.12,"profit":32.11,"roi":80.27,"bo":0,"so":7,"buy":0,"act":2,"liq":10,"med":null,"below":null,"gone":null,"dem":null}
+{"id":3747,"name":"Экстремум","t":1796203248082,"sale":1571,"ref":1899.92,"profit":138.93,"roi":8.84,"bo":12,"so":21,"buy":1570.18,"act":3,"liq":70,"med":null,"below":null,"gone":null,"dem":null}
+{"id":498,"name":"Импеллер","t":1796203249561,"sale":881,"ref":1078.97,"profit":90.07,"roi":10.22,"bo":20,"so":16,"buy":880.33,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null}
