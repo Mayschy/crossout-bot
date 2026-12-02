@@ -3021,3 +3021,4 @@
 {"id":284,"name":"Панацея","t":1796219448742,"sale":353.3,"ref":415,"profit":20.2,"roi":5.72,"bo":19,"so":21,"buy":352.16,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":254,"name":"ЗИС-33 Верзила","t":1796219448742,"sale":65.52,"ref":84.63,"profit":10.65,"roi":16.25,"bo":3,"so":21,"buy":64.65,"act":5,"liq":45,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":331,"name":"Сумматор","t":1796219448742,"sale":75.59,"ref":95.45,"profit":10.31,"roi":13.65,"bo":2,"so":21,"buy":75.17,"act":9,"liq":55,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":457,"name":"Снабжение","t":1796220081573,"sale":56.72,"ref":74.75,"profit":10.56,"roi":18.61,"bo":28,"so":12,"buy":56.05,"act":8,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
