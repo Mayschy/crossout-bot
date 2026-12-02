@@ -3050,3 +3050,5 @@
 {"id":631,"name":"Бигфут (пов.)","t":1796245290315,"sale":170.81,"ref":209.94,"profit":18.14,"roi":10.62,"bo":29,"so":30,"buy":170,"act":8,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":646,"name":"Атом","t":1796245849386,"sale":338.94,"ref":399.99,"profit":21.05,"roi":6.21,"bo":71,"so":24,"buy":317,"act":9,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":445,"name":"Геррида I","t":1796245849386,"sale":781.02,"ref":884.99,"profit":15.47,"roi":1.98,"bo":19,"so":15,"buy":781.01,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":1100,"name":"Леденец","t":1796247068941,"sale":1093.8,"ref":1240.93,"profit":23.04,"roi":2.11,"bo":1,"so":4,"buy":867.62,"act":2,"liq":25,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":3789,"name":"Фаэтон","t":1796247068941,"sale":564.09,"ref":649.95,"profit":20.87,"roi":3.7,"bo":20,"so":32,"buy":564.05,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
