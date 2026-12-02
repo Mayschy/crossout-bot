@@ -1992,3 +1992,6 @@
 {"id":253,"name":"ЗИС-46 Мамонт","t":1796219450635,"sale":1419.06,"ref":1697.99,"profit":109.13,"roi":7.69,"bo":22,"so":9,"buy":1419.05,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null}
 {"id":391,"name":"Старая кассета","t":1796220082823,"sale":45,"ref":81.12,"profit":28.01,"roi":62.24,"bo":2,"so":3,"buy":10,"act":3,"liq":35,"med":null,"below":null,"gone":null,"dem":null}
 {"id":276,"name":"Циклон","t":1796224853092,"sale":285,"ref":345.67,"profit":26.1,"roi":9.16,"bo":5,"so":13,"buy":262.34,"act":7,"liq":70,"med":null,"below":null,"gone":null,"dem":null}
+{"id":679,"name":"Каракурт","t":1796225471551,"sale":2685,"ref":3049.99,"profit":59.99,"roi":2.23,"bo":16,"so":10,"buy":2681.05,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null}
+{"id":463,"name":"Отшельник","t":1796225473069,"sale":609.75,"ref":733,"profit":49.95,"roi":8.19,"bo":10,"so":32,"buy":609.04,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null}
+{"id":535,"name":"Эгида-Прайм","t":1796225474829,"sale":1950,"ref":2199.96,"profit":29.96,"roi":1.54,"bo":11,"so":18,"buy":1817.46,"act":10,"liq":80,"med":null,"below":null,"gone":null,"dem":null}
