@@ -3034,3 +3034,6 @@
 {"id":350,"name":"Гоблин","t":1796231450950,"sale":67.78,"ref":89.31,"profit":12.6,"roi":18.59,"bo":7,"so":23,"buy":67.76,"act":5,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":312,"name":"Эмили","t":1796232052347,"sale":75.69,"ref":98,"profit":12.51,"roi":16.53,"bo":0,"so":44,"buy":0,"act":7,"liq":25,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":287,"name":"АГС-55 Импульс","t":1796232673996,"sale":146,"ref":183.13,"profit":18.82,"roi":12.89,"bo":17,"so":15,"buy":145.99,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":453,"name":"Мириада","t":1796233847503,"sale":423,"ref":488.04,"profit":16.24,"roi":3.84,"bo":26,"so":13,"buy":411.1,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":570,"name":"Фонарный столб","t":1796233847503,"sale":204.85,"ref":240.53,"profit":11.63,"roi":5.68,"bo":2,"so":5,"buy":204.84,"act":4,"liq":45,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":496,"name":"СВ-2 Буревестник","t":1796233847503,"sale":350,"ref":400,"profit":10,"roi":2.86,"bo":4,"so":17,"buy":341.95,"act":5,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
