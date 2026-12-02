@@ -3043,3 +3043,4 @@
 {"id":1051,"name":"Материал: Карбон","t":1796234482712,"sale":220,"ref":258.42,"profit":12.58,"roi":5.72,"bo":3,"so":2,"buy":55.58,"act":2,"liq":25,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":186,"name":"Гонитель","t":1796235061105,"sale":351.02,"ref":403.5,"profit":12.13,"roi":3.46,"bo":2,"so":16,"buy":340.01,"act":7,"liq":55,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":565,"name":"Хамелеон","t":1796236271078,"sale":100,"ref":122.5,"profit":10.25,"roi":10.25,"bo":12,"so":14,"buy":99,"act":8,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":420,"name":"Гнездо","t":1796236848213,"sale":331.99,"ref":390,"profit":19.01,"roi":5.73,"bo":19,"so":24,"buy":325.98,"act":8,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
