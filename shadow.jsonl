@@ -3071,3 +3071,5 @@
 {"id":252,"name":"ЗИС-34 Толстяк","t":1796292083320,"sale":210,"ref":244.74,"profit":10.27,"roi":4.89,"bo":11,"so":18,"buy":206.03,"act":2,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":581,"name":"Катушка Атипуса","t":1796292652453,"sale":180,"ref":219.98,"profit":17.98,"roi":9.99,"bo":15,"so":14,"buy":160.01,"act":2,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":251,"name":"Райдзин","t":1796293254997,"sale":1030.68,"ref":1170,"profit":22.32,"roi":2.17,"bo":15,"so":31,"buy":1010.2,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":93,"name":"Онгаку","t":1796296254560,"sale":200.28,"ref":249.93,"profit":24.66,"roi":12.31,"bo":1,"so":9,"buy":180.5,"act":2,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":630,"name":"Бигфут","t":1796296254560,"sale":138.01,"ref":172.88,"profit":17.58,"roi":12.74,"bo":12,"so":33,"buy":138,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
