@@ -3063,3 +3063,4 @@
 {"id":420,"name":"Гнездо","t":1796268046818,"sale":326.09,"ref":384.5,"profit":19.96,"roi":6.12,"bo":19,"so":32,"buy":326,"act":2,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":172,"name":"Зимутка","t":1796272274737,"sale":144.45,"ref":178.97,"profit":16.62,"roi":11.51,"bo":24,"so":36,"buy":141,"act":2,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":321,"name":"Мельник","t":1796280650212,"sale":400,"ref":467.44,"profit":20.7,"roi":5.17,"bo":29,"so":17,"buy":374.05,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":704,"name":"Хранилище чертежей","t":1796281860238,"sale":164.13,"ref":194.43,"profit":10.86,"roi":6.61,"bo":19,"so":81,"buy":164.12,"act":3,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
