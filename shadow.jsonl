@@ -3114,3 +3114,4 @@
 {"id":3781,"name":"Оковы","t":1796344351753,"sale":120.06,"ref":156.27,"profit":20.58,"roi":17.14,"bo":1,"so":3,"buy":14.93,"act":1,"liq":25,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":530,"name":"Инкубатор","t":1796344351753,"sale":179.96,"ref":220,"profit":18.04,"roi":10.02,"bo":3,"so":6,"buy":175,"act":1,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":659,"name":"Проблесковый маячок","t":1796344351753,"sale":183.95,"ref":222.99,"profit":16.74,"roi":9.1,"bo":2,"so":7,"buy":183.94,"act":1,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":59,"name":"Мигалка скорой","t":1796344854173,"sale":189.92,"ref":232.99,"profit":19.77,"roi":10.41,"bo":1,"so":5,"buy":179.47,"act":1,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
