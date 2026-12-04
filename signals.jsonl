@@ -2053,3 +2053,5 @@
 {"id":4,"name":"Холодильник","t":1796367686565,"sale":780,"ref":895.71,"profit":26.14,"roi":3.35,"bo":6,"so":2,"buy":705.3,"act":2,"liq":50,"med":null,"below":null,"gone":null,"dem":null}
 {"id":294,"name":"Морта","t":1796374249963,"sale":1900,"ref":2222.23,"profit":100.01,"roi":5.26,"bo":3,"so":12,"buy":1813.01,"act":3,"liq":45,"med":null,"below":null,"gone":null,"dem":null}
 {"id":120,"name":"Озноб","t":1796377218864,"sale":330,"ref":402.99,"profit":32.69,"roi":9.91,"bo":10,"so":10,"buy":320,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null}
+{"id":3745,"name":"Вендетта","t":1796377846670,"sale":2233.05,"ref":2794.99,"profit":282.44,"roi":12.65,"bo":11,"so":11,"buy":2233.04,"act":8,"liq":80,"med":null,"below":null,"gone":null,"dem":null}
+{"id":361,"name":"Шредер","t":1796377848149,"sale":2556,"ref":2900,"profit":54,"roi":2.11,"bo":8,"so":23,"buy":2555,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null}
