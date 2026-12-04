@@ -2062,3 +2062,6 @@
 {"id":3742,"name":"Ковчег","t":1796392257260,"sale":2140,"ref":2500,"profit":110,"roi":5.14,"bo":7,"so":12,"buy":2100,"act":2,"liq":50,"med":null,"below":null,"gone":null,"dem":null}
 {"id":679,"name":"Каракурт","t":1796393453789,"sale":2844,"ref":3200,"profit":36,"roi":1.27,"bo":15,"so":15,"buy":2843.03,"act":9,"liq":80,"med":null,"below":null,"gone":null,"dem":null}
 {"id":679,"name":"Каракурт","t":1796398847854,"sale":2692.1,"ref":3100,"profit":97.9,"roi":3.64,"bo":9,"so":21,"buy":2691,"act":10,"liq":80,"med":null,"below":null,"gone":null,"dem":null}
+{"id":365,"name":"П-39 Черт","t":1796399449208,"sale":2000.99,"ref":2355.55,"profit":119.01,"roi":5.95,"bo":19,"so":9,"buy":2000,"act":2,"liq":60,"med":null,"below":null,"gone":null,"dem":null}
+{"id":58,"name":"МВП Торпеда","t":1796399450596,"sale":900,"ref":1047.99,"profit":43.19,"roi":4.8,"bo":16,"so":16,"buy":894,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null}
+{"id":328,"name":"Люцифер","t":1796399452080,"sale":2720,"ref":3052.05,"profit":26.85,"roi":0.99,"bo":10,"so":23,"buy":2610.1,"act":3,"liq":70,"med":null,"below":null,"gone":null,"dem":null}
