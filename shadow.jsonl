@@ -3111,3 +3111,6 @@
 {"id":576,"name":"Гусеница малая","t":1796342484597,"sale":177.05,"ref":212.97,"profit":14.62,"roi":8.26,"bo":29,"so":62,"buy":177.04,"act":2,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":352,"name":"Мироед","t":1796343054726,"sale":71.4,"ref":90.96,"profit":10.46,"roi":14.66,"bo":0,"so":26,"buy":0,"act":3,"liq":20,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":514,"name":"Ядро","t":1796343649621,"sale":204.6,"ref":240,"profit":11.4,"roi":5.57,"bo":6,"so":4,"buy":182.87,"act":1,"liq":50,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":3781,"name":"Оковы","t":1796344351753,"sale":120.06,"ref":156.27,"profit":20.58,"roi":17.14,"bo":1,"so":3,"buy":14.93,"act":1,"liq":25,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":530,"name":"Инкубатор","t":1796344351753,"sale":179.96,"ref":220,"profit":18.04,"roi":10.02,"bo":3,"so":6,"buy":175,"act":1,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":659,"name":"Проблесковый маячок","t":1796344351753,"sale":183.95,"ref":222.99,"profit":16.74,"roi":9.1,"bo":2,"so":7,"buy":183.94,"act":1,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
