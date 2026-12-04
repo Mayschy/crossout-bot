@@ -3136,3 +3136,5 @@
 {"id":179,"name":"Саврас","t":1796371283272,"sale":118.54,"ref":149,"profit":15.56,"roi":13.13,"bo":7,"so":36,"buy":118.23,"act":5,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":440,"name":"Фламинго","t":1796373067541,"sale":85.43,"ref":115.17,"profit":18.22,"roi":21.33,"bo":23,"so":7,"buy":85.06,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":335,"name":"Триггер","t":1796375447532,"sale":212,"ref":262.59,"profit":24.33,"roi":11.48,"bo":9,"so":19,"buy":211,"act":3,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":306,"name":"Гунгнир","t":1796376669021,"sale":309.11,"ref":367.78,"profit":21.89,"roi":7.08,"bo":19,"so":16,"buy":309.05,"act":2,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":133,"name":"Короткая красная лампа","t":1796376669021,"sale":73.22,"ref":101.03,"profit":17.71,"roi":24.18,"bo":1,"so":2,"buy":33.11,"act":1,"liq":25,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
