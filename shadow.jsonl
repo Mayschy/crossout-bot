@@ -3116,3 +3116,4 @@
 {"id":659,"name":"Проблесковый маячок","t":1796344351753,"sale":183.95,"ref":222.99,"profit":16.74,"roi":9.1,"bo":2,"so":7,"buy":183.94,"act":1,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":59,"name":"Мигалка скорой","t":1796344854173,"sale":189.92,"ref":232.99,"profit":19.77,"roi":10.41,"bo":1,"so":5,"buy":179.47,"act":1,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":453,"name":"Мириада","t":1796350251619,"sale":420.17,"ref":479.99,"profit":11.82,"roi":2.81,"bo":20,"so":20,"buy":420.16,"act":3,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":289,"name":"Дробитель","t":1796350845758,"sale":294,"ref":338.98,"profit":11.08,"roi":3.77,"bo":14,"so":11,"buy":289.04,"act":2,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
