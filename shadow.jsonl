@@ -3157,3 +3157,5 @@
 {"id":19,"name":"Ермак","t":1796398847329,"sale":247.16,"ref":299,"profit":21.94,"roi":8.88,"bo":13,"so":33,"buy":247.15,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":3785,"name":"Арес","t":1796398847329,"sale":567,"ref":645,"profit":13.5,"roi":2.38,"bo":7,"so":43,"buy":558.15,"act":11,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":269,"name":"Медиана","t":1796399448419,"sale":74.76,"ref":94.81,"profit":10.57,"roi":14.14,"bo":33,"so":58,"buy":73.33,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":313,"name":"Буря","t":1796400091787,"sale":128.61,"ref":159.48,"profit":14.92,"roi":11.6,"bo":6,"so":7,"buy":126.95,"act":1,"liq":50,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":656,"name":"Грейфер","t":1796400091787,"sale":203.3,"ref":239,"profit":11.8,"roi":5.8,"bo":5,"so":3,"buy":162,"act":1,"liq":40,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
