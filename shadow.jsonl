@@ -3175,3 +3175,5 @@
 {"id":313,"name":"Буря","t":1796417451448,"sale":132.74,"ref":165.07,"profit":15.82,"roi":11.92,"bo":4,"so":5,"buy":122.48,"act":3,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":577,"name":"Гусеница бронированная","t":1796418086823,"sale":303.04,"ref":358.88,"profit":19.95,"roi":6.58,"bo":13,"so":22,"buy":303.03,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":575,"name":"Гусеница танковая","t":1796418649387,"sale":759.05,"ref":869.81,"profit":23.78,"roi":3.13,"bo":8,"so":25,"buy":758,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":511,"name":"РС Нерпа","t":1796419876061,"sale":352,"ref":413.94,"profit":20.55,"roi":5.84,"bo":7,"so":18,"buy":351.15,"act":6,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":1161,"name":"Большая рампа 6×30×15","t":1796419876061,"sale":33.2,"ref":48.7,"profit":10.63,"roi":32.02,"bo":0,"so":21,"buy":0,"act":1,"liq":10,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
