@@ -3146,3 +3146,5 @@
 {"id":422,"name":"Рой","t":1796386249168,"sale":3780,"ref":4221.84,"profit":19.66,"roi":0.52,"bo":15,"so":17,"buy":3701,"act":2,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":179,"name":"Саврас","t":1796388048186,"sale":112.76,"ref":140.73,"profit":13.9,"roi":12.32,"bo":0,"so":48,"buy":0,"act":7,"liq":25,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":3757,"name":"УК-4 Гранит","t":1796388651786,"sale":955.39,"ref":1088.55,"profit":24.3,"roi":2.54,"bo":16,"so":5,"buy":815.26,"act":7,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":313,"name":"Буря","t":1796389289296,"sale":129.42,"ref":160.8,"profit":15.3,"roi":11.82,"bo":6,"so":7,"buy":123.05,"act":2,"liq":50,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":66,"name":"Саранча","t":1796389289296,"sale":171,"ref":202.01,"profit":10.81,"roi":6.32,"bo":40,"so":9,"buy":156.26,"act":9,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
