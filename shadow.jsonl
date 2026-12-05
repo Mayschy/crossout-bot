@@ -3268,3 +3268,6 @@
 {"id":464,"name":"Коготь","t":1796491867074,"sale":92,"ref":117.89,"profit":14.1,"roi":15.33,"bo":11,"so":39,"buy":90.05,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":397,"name":"Глазница","t":1796492456358,"sale":46.37,"ref":62.76,"profit":10.11,"roi":21.81,"bo":14,"so":6,"buy":44.04,"act":10,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":1449,"name":"Гиена","t":1796493045125,"sale":889,"ref":998.98,"profit":10.08,"roi":1.13,"bo":19,"so":68,"buy":886.22,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":580,"name":"Знак такси","t":1796494246589,"sale":210,"ref":259.53,"profit":23.58,"roi":11.23,"bo":3,"so":8,"buy":200,"act":4,"liq":45,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":421,"name":"Тромбон","t":1796494246589,"sale":611,"ref":699.99,"profit":18.99,"roi":3.11,"bo":18,"so":26,"buy":610,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":365,"name":"П-39 Черт","t":1796494246589,"sale":2227.32,"ref":2491.44,"profit":14.98,"roi":0.67,"bo":21,"so":5,"buy":2005,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
