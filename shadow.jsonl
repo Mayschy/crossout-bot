@@ -3249,3 +3249,5 @@
 {"id":51,"name":"Нетопырь","t":1796481066670,"sale":100.12,"ref":131.08,"profit":17.85,"roi":17.83,"bo":11,"so":3,"buy":98.26,"act":8,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":313,"name":"Буря","t":1796481066670,"sale":132.96,"ref":166.12,"profit":16.55,"roi":12.45,"bo":5,"so":4,"buy":132.74,"act":4,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":610,"name":"Увабаки (пов.)","t":1796481066670,"sale":190,"ref":223.56,"profit":11.2,"roi":5.9,"bo":6,"so":20,"buy":181.11,"act":5,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":318,"name":"Ётун","t":1796481644918,"sale":500.01,"ref":580,"profit":21.99,"roi":4.4,"bo":9,"so":24,"buy":500,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":283,"name":"Горыныч","t":1796481644918,"sale":1600,"ref":1798.97,"profit":19.07,"roi":1.19,"bo":9,"so":44,"buy":1550,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
