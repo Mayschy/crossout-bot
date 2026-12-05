@@ -3231,3 +3231,6 @@
 {"id":1165,"name":"Рампа с платформой 6×12×3","t":1796472080846,"sale":25.02,"ref":49.97,"profit":19.95,"roi":79.75,"bo":2,"so":22,"buy":2.25,"act":5,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":341,"name":"Сплит","t":1796472080846,"sale":1511.2,"ref":1697,"profit":16.1,"roi":1.07,"bo":11,"so":13,"buy":1511.19,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":415,"name":"Жало","t":1796472080846,"sale":47.15,"ref":63.52,"profit":10.02,"roi":21.25,"bo":3,"so":2,"buy":45.78,"act":1,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":44,"name":"Агрессор","t":1796472646061,"sale":340,"ref":400,"profit":20,"roi":5.88,"bo":3,"so":13,"buy":335,"act":5,"liq":45,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":3781,"name":"Оковы","t":1796472646061,"sale":109.15,"ref":142.97,"profit":19.52,"roi":17.89,"bo":0,"so":3,"buy":0,"act":3,"liq":20,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":248,"name":"Обвинитель 76мм","t":1796472646061,"sale":110.01,"ref":137.89,"profit":14.09,"roi":12.81,"bo":10,"so":21,"buy":108.54,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
