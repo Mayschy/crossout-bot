@@ -3196,3 +3196,6 @@
 {"id":566,"name":"Хамелеон Mk2","t":1796439680509,"sale":370.07,"ref":429.99,"profit":16.92,"roi":4.57,"bo":14,"so":2,"buy":341,"act":2,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":276,"name":"Циклон","t":1796441463822,"sale":285,"ref":344.43,"profit":24.99,"roi":8.77,"bo":15,"so":12,"buy":284.99,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":306,"name":"Гунгнир","t":1796441463822,"sale":315,"ref":366.93,"profit":15.24,"roi":4.84,"bo":17,"so":21,"buy":309.09,"act":3,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":1051,"name":"Материал: Карбон","t":1796442650000,"sale":172.67,"ref":219.5,"profit":24.88,"roi":14.41,"bo":3,"so":3,"buy":111.3,"act":1,"liq":25,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":124,"name":"Кувагата","t":1796442650000,"sale":44.38,"ref":65.62,"profit":14.68,"roi":33.07,"bo":6,"so":6,"buy":44.36,"act":4,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":625,"name":"Затворник (пов.)","t":1796442650000,"sale":160.99,"ref":192.8,"profit":12.53,"roi":7.78,"bo":45,"so":37,"buy":160,"act":3,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
