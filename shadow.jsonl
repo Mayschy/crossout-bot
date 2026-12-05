@@ -3208,3 +3208,5 @@
 {"id":300,"name":"П-26 Заградитель","t":1796455866395,"sale":250,"ref":296.92,"profit":17.23,"roi":6.89,"bo":30,"so":38,"buy":244.1,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":3780,"name":"Буран (тюн.) (заготовка)","t":1796455866395,"sale":120,"ref":145.57,"profit":11.01,"roi":9.18,"bo":24,"so":24,"buy":119,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":251,"name":"Райдзин","t":1796457050052,"sale":1000,"ref":1130,"profit":17,"roi":1.7,"bo":11,"so":29,"buy":966.01,"act":3,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":3781,"name":"Оковы","t":1796457680439,"sale":109.68,"ref":142.97,"profit":18.99,"roi":17.32,"bo":1,"so":3,"buy":109.66,"act":2,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":3742,"name":"Ковчег","t":1796457680439,"sale":2400,"ref":2684,"profit":15.6,"roi":0.65,"bo":7,"so":20,"buy":2102.08,"act":3,"liq":50,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
