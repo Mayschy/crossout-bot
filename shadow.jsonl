@@ -3211,3 +3211,4 @@
 {"id":3781,"name":"Оковы","t":1796457680439,"sale":109.68,"ref":142.97,"profit":18.99,"roi":17.32,"bo":1,"so":3,"buy":109.66,"act":2,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":3742,"name":"Ковчег","t":1796457680439,"sale":2400,"ref":2684,"profit":15.6,"roi":0.65,"bo":7,"so":20,"buy":2102.08,"act":3,"liq":50,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":514,"name":"Ядро","t":1796458846507,"sale":193.01,"ref":239.99,"profit":22.98,"roi":11.91,"bo":2,"so":5,"buy":182.87,"act":2,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":49,"name":"Квант","t":1796461850106,"sale":345.1,"ref":400,"profit":14.9,"roi":4.32,"bo":16,"so":25,"buy":345,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
