@@ -3234,3 +3234,5 @@
 {"id":44,"name":"Агрессор","t":1796472646061,"sale":340,"ref":400,"profit":20,"roi":5.88,"bo":3,"so":13,"buy":335,"act":5,"liq":45,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":3781,"name":"Оковы","t":1796472646061,"sale":109.15,"ref":142.97,"profit":19.52,"roi":17.89,"bo":0,"so":3,"buy":0,"act":3,"liq":20,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":248,"name":"Обвинитель 76мм","t":1796472646061,"sale":110.01,"ref":137.89,"profit":14.09,"roi":12.81,"bo":10,"so":21,"buy":108.54,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":420,"name":"Гнездо","t":1796475049658,"sale":340.05,"ref":399.97,"profit":19.92,"roi":5.86,"bo":13,"so":26,"buy":340.04,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":3780,"name":"Буран (тюн.) (заготовка)","t":1796475049658,"sale":118.05,"ref":143.31,"profit":10.93,"roi":9.26,"bo":30,"so":22,"buy":118.01,"act":2,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
