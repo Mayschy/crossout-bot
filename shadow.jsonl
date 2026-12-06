@@ -3297,3 +3297,5 @@
 {"id":676,"name":"Зубодробитель","t":1796514647542,"sale":68.99,"ref":89.43,"profit":11.5,"roi":16.66,"bo":9,"so":12,"buy":68.54,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":218,"name":"Выхлопная труба грузовика","t":1796520667204,"sale":200,"ref":243.73,"profit":19.36,"roi":9.68,"bo":7,"so":3,"buy":196.86,"act":2,"liq":50,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":555,"name":"Бум","t":1796520667204,"sale":116.52,"ref":150,"profit":18.48,"roi":15.86,"bo":13,"so":13,"buy":113.66,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":375,"name":"Аврора","t":1796523043201,"sale":164,"ref":203.22,"profit":18.9,"roi":11.52,"bo":12,"so":5,"buy":158,"act":3,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":335,"name":"Триггер","t":1796523043201,"sale":205,"ref":240,"profit":11,"roi":5.37,"bo":0,"so":26,"buy":0,"act":1,"liq":10,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
