@@ -3305,3 +3305,5 @@
 {"id":50,"name":"Нова","t":1796526654272,"sale":2300,"ref":2582,"profit":23.8,"roi":1.03,"bo":7,"so":6,"buy":1971.4,"act":1,"liq":40,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":272,"name":"Нагваль","t":1796527862981,"sale":500,"ref":579.98,"profit":21.98,"roi":4.4,"bo":13,"so":19,"buy":468,"act":2,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":335,"name":"Триггер","t":1796528445272,"sale":200,"ref":240,"profit":16,"roi":8,"bo":0,"so":26,"buy":0,"act":2,"liq":10,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":578,"name":"Гусеница укрепленная","t":1796533284258,"sale":140,"ref":169.99,"profit":12.99,"roi":9.28,"bo":21,"so":34,"buy":134.33,"act":3,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":577,"name":"Гусеница бронированная","t":1796533284258,"sale":325,"ref":372.99,"profit":10.69,"roi":3.29,"bo":21,"so":33,"buy":324.01,"act":2,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
