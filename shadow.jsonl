@@ -3380,3 +3380,5 @@
 {"id":180,"name":"Беркут","t":1796588443949,"sale":1600,"ref":1799,"profit":19.1,"roi":1.19,"bo":29,"so":12,"buy":1582.01,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":646,"name":"Атом","t":1796591445125,"sale":395,"ref":450,"profit":10,"roi":2.53,"bo":26,"so":15,"buy":380,"act":8,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":364,"name":"П-38 Егоза","t":1796592043493,"sale":283.41,"ref":326.98,"profit":10.87,"roi":3.84,"bo":5,"so":34,"buy":279.53,"act":5,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":284,"name":"Панацея","t":1796593852804,"sale":368.92,"ref":429.89,"profit":17.98,"roi":4.87,"bo":21,"so":21,"buy":366,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":404,"name":"Демонстрация силы","t":1796593852804,"sale":66.06,"ref":85.48,"profit":10.87,"roi":16.46,"bo":0,"so":3,"buy":0,"act":2,"liq":10,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
