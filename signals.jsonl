@@ -2161,3 +2161,5 @@
 {"id":1462,"name":"Гоплит","t":1796563866909,"sale":1505,"ref":1744.99,"profit":65.49,"roi":4.35,"bo":21,"so":20,"buy":1503,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null}
 {"id":497,"name":"Колибри","t":1796564444652,"sale":378,"ref":449.99,"profit":26.99,"roi":7.14,"bo":14,"so":10,"buy":350.14,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null}
 {"id":610,"name":"Увабаки (пов.)","t":1796564446252,"sale":200,"ref":250.8,"profit":25.72,"roi":12.86,"bo":18,"so":27,"buy":195,"act":10,"liq":80,"med":null,"below":null,"gone":null,"dem":null}
+{"id":580,"name":"Знак такси","t":1796565044504,"sale":180.02,"ref":254.55,"profit":49.08,"roi":27.26,"bo":5,"so":7,"buy":180.01,"act":2,"liq":50,"med":null,"below":null,"gone":null,"dem":null}
+{"id":623,"name":"Виджет (пов.)","t":1796565046081,"sale":446.01,"ref":526.06,"profit":27.44,"roi":6.15,"bo":16,"so":22,"buy":446,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null}
