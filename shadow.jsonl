@@ -3308,3 +3308,6 @@
 {"id":578,"name":"Гусеница укрепленная","t":1796533284258,"sale":140,"ref":169.99,"profit":12.99,"roi":9.28,"bo":21,"so":34,"buy":134.33,"act":3,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":577,"name":"Гусеница бронированная","t":1796533284258,"sale":325,"ref":372.99,"profit":10.69,"roi":3.29,"bo":21,"so":33,"buy":324.01,"act":2,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":440,"name":"Фламинго","t":1796533842736,"sale":91.83,"ref":116,"profit":12.57,"roi":13.69,"bo":14,"so":18,"buy":91.69,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":372,"name":"Прометей V","t":1796535647104,"sale":285.06,"ref":330,"profit":11.94,"roi":4.19,"bo":11,"so":16,"buy":285.05,"act":2,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":331,"name":"Сумматор","t":1796535647104,"sale":79,"ref":99.99,"profit":10.99,"roi":13.91,"bo":17,"so":4,"buy":77.37,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":348,"name":"Гремлин","t":1796535647104,"sale":109.38,"ref":132.67,"profit":10.02,"roi":9.16,"bo":3,"so":22,"buy":105.41,"act":5,"liq":45,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
