@@ -3312,3 +3312,5 @@
 {"id":331,"name":"Сумматор","t":1796535647104,"sale":79,"ref":99.99,"profit":10.99,"roi":13.91,"bo":17,"so":4,"buy":77.37,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":348,"name":"Гремлин","t":1796535647104,"sale":109.38,"ref":132.67,"profit":10.02,"roi":9.16,"bo":3,"so":22,"buy":105.41,"act":5,"liq":45,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":1464,"name":"Икар I","t":1796536244494,"sale":426,"ref":484.9,"profit":10.41,"roi":2.44,"bo":53,"so":61,"buy":425,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":505,"name":"Доплер","t":1796536881632,"sale":315,"ref":369.9,"profit":17.91,"roi":5.69,"bo":13,"so":19,"buy":310.99,"act":3,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":536,"name":"Мясорубка","t":1796536881632,"sale":260,"ref":300,"profit":10,"roi":3.85,"bo":11,"so":25,"buy":255.68,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
