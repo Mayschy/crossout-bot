@@ -2126,3 +2126,4 @@
 {"id":112,"name":"Рвач","t":1796508648608,"sale":240,"ref":297.93,"profit":28.14,"roi":11.72,"bo":0,"so":41,"buy":0,"act":5,"liq":20,"med":null,"below":null,"gone":null,"dem":null}
 {"id":294,"name":"Морта","t":1796512244282,"sale":2100,"ref":2362.01,"profit":25.81,"roi":1.23,"bo":4,"so":8,"buy":1815.25,"act":6,"liq":60,"med":null,"below":null,"gone":null,"dem":null}
 {"id":259,"name":"Компилятор","t":1796513467270,"sale":2820.01,"ref":3299.85,"profit":149.85,"roi":5.31,"bo":6,"so":10,"buy":2820,"act":2,"liq":50,"med":null,"below":null,"gone":null,"dem":null}
+{"id":259,"name":"Компилятор","t":1796518246943,"sale":2900.75,"ref":3297.98,"profit":67.43,"roi":2.32,"bo":6,"so":10,"buy":2820,"act":1,"liq":50,"med":null,"below":null,"gone":null,"dem":null}
