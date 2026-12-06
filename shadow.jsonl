@@ -3359,3 +3359,5 @@
 {"id":66,"name":"Саранча","t":1796572245872,"sale":173.05,"ref":205.54,"profit":11.94,"roi":6.9,"bo":21,"so":24,"buy":172.01,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":7,"name":"Бастион","t":1796572875461,"sale":237.05,"ref":289.5,"profit":23.5,"roi":9.91,"bo":1,"so":17,"buy":226.72,"act":6,"liq":55,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":563,"name":"Синхронизатор","t":1796572875461,"sale":260,"ref":311.79,"profit":20.61,"roi":7.93,"bo":5,"so":8,"buy":257.68,"act":3,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":1449,"name":"Гиена","t":1796575253201,"sale":866.68,"ref":982,"profit":17.12,"roi":1.98,"bo":11,"so":67,"buy":845,"act":9,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":1461,"name":"«Эхо далёких миров»","t":1796575253201,"sale":49.53,"ref":68.61,"profit":12.22,"roi":24.67,"bo":3,"so":4,"buy":40.98,"act":2,"liq":25,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
