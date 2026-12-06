@@ -3324,3 +3324,6 @@
 {"id":362,"name":"Кавказ","t":1796541643544,"sale":210,"ref":249.99,"profit":14.99,"roi":7.14,"bo":31,"so":17,"buy":195.1,"act":8,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":484,"name":"ЭУ-1 Заряд","t":1796542265173,"sale":89.9,"ref":119.69,"profit":17.82,"roi":19.82,"bo":0,"so":32,"buy":0,"act":8,"liq":25,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":659,"name":"Проблесковый маячок","t":1796542265173,"sale":187.7,"ref":224.02,"profit":13.92,"roi":7.42,"bo":3,"so":6,"buy":184.08,"act":1,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":181,"name":"Гепард","t":1796542848208,"sale":140.24,"ref":176.21,"profit":18.35,"roi":13.08,"bo":3,"so":11,"buy":140.05,"act":5,"liq":45,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":555,"name":"Бум","t":1796542848208,"sale":118.8,"ref":151.76,"profit":17.78,"roi":14.97,"bo":15,"so":7,"buy":115,"act":8,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":309,"name":"Синус-0","t":1796542848208,"sale":111.53,"ref":143.24,"profit":17.39,"roi":15.59,"bo":13,"so":16,"buy":110.7,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
