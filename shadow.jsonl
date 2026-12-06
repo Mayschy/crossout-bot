@@ -3352,3 +3352,6 @@
 {"id":81,"name":"Дамоклов меч","t":1796565676846,"sale":60.01,"ref":81.44,"profit":13.29,"roi":22.14,"bo":0,"so":2,"buy":0,"act":4,"liq":20,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":503,"name":"Аргус","t":1796566849865,"sale":367.39,"ref":425.92,"profit":15.94,"roi":4.34,"bo":1,"so":2,"buy":365.01,"act":6,"liq":55,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":213,"name":"Черепная труба","t":1796569274063,"sale":197.21,"ref":244.31,"profit":22.67,"roi":11.49,"bo":2,"so":3,"buy":182.66,"act":2,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":421,"name":"Тромбон","t":1796570449984,"sale":575.07,"ref":659.8,"profit":18.75,"roi":3.26,"bo":9,"so":29,"buy":575.06,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":181,"name":"Гепард","t":1796570449984,"sale":130.31,"ref":160.18,"profit":13.85,"roi":10.63,"bo":4,"so":22,"buy":130.3,"act":6,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":293,"name":"Шкуродер","t":1796570449984,"sale":241,"ref":279.9,"profit":10.91,"roi":4.53,"bo":7,"so":6,"buy":240.65,"act":8,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
