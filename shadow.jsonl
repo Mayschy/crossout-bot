@@ -3357,3 +3357,5 @@
 {"id":293,"name":"Шкуродер","t":1796570449984,"sale":241,"ref":279.9,"profit":10.91,"roi":4.53,"bo":7,"so":6,"buy":240.65,"act":8,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":489,"name":"Аполлон IV","t":1796571647627,"sale":2555,"ref":2855,"profit":14.5,"roi":0.57,"bo":12,"so":30,"buy":2500,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":66,"name":"Саранча","t":1796572245872,"sale":173.05,"ref":205.54,"profit":11.94,"roi":6.9,"bo":21,"so":24,"buy":172.01,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":7,"name":"Бастион","t":1796572875461,"sale":237.05,"ref":289.5,"profit":23.5,"roi":9.91,"bo":1,"so":17,"buy":226.72,"act":6,"liq":55,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":563,"name":"Синхронизатор","t":1796572875461,"sale":260,"ref":311.79,"profit":20.61,"roi":7.93,"bo":5,"so":8,"buy":257.68,"act":3,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
