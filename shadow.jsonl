@@ -3329,3 +3329,4 @@
 {"id":309,"name":"Синус-0","t":1796542848208,"sale":111.53,"ref":143.24,"profit":17.39,"roi":15.59,"bo":13,"so":16,"buy":110.7,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":486,"name":"Ампер","t":1796544080818,"sale":106.44,"ref":143.71,"profit":22.9,"roi":21.51,"bo":1,"so":14,"buy":102,"act":9,"liq":55,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":3785,"name":"Арес","t":1796544080818,"sale":630,"ref":711.82,"profit":10.64,"roi":1.69,"bo":23,"so":3,"buy":601,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":310,"name":"Вектор","t":1796544648311,"sale":22.82,"ref":38,"profit":11.38,"roi":49.87,"bo":0,"so":56,"buy":0,"act":9,"liq":25,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
