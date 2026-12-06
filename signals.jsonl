@@ -2152,3 +2152,5 @@
 {"id":1462,"name":"Гоплит","t":1796550047047,"sale":1464,"ref":1797,"profit":153.3,"roi":10.47,"bo":18,"so":19,"buy":1463.01,"act":3,"liq":70,"med":null,"below":null,"gone":null,"dem":null}
 {"id":704,"name":"Хранилище чертежей","t":1796553067232,"sale":177.67,"ref":235,"profit":33.83,"roi":19.04,"bo":21,"so":21,"buy":177.65,"act":8,"liq":80,"med":null,"below":null,"gone":null,"dem":null}
 {"id":421,"name":"Тромбон","t":1796553068725,"sale":575.05,"ref":669.85,"profit":27.82,"roi":4.84,"bo":9,"so":24,"buy":575.04,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null}
+{"id":1462,"name":"Гоплит","t":1796554246488,"sale":1464,"ref":1747.99,"profit":109.19,"roi":7.46,"bo":16,"so":19,"buy":1463.01,"act":9,"liq":80,"med":null,"below":null,"gone":null,"dem":null}
+{"id":420,"name":"Гнездо","t":1796554248051,"sale":342.02,"ref":414,"profit":30.58,"roi":8.94,"bo":13,"so":13,"buy":332.03,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null}
