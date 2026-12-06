@@ -3314,3 +3314,6 @@
 {"id":1464,"name":"Икар I","t":1796536244494,"sale":426,"ref":484.9,"profit":10.41,"roi":2.44,"bo":53,"so":61,"buy":425,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":505,"name":"Доплер","t":1796536881632,"sale":315,"ref":369.9,"profit":17.91,"roi":5.69,"bo":13,"so":19,"buy":310.99,"act":3,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":536,"name":"Мясорубка","t":1796536881632,"sale":260,"ref":300,"profit":10,"roi":3.85,"bo":11,"so":25,"buy":255.68,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":1060,"name":"Шаблон: Опасность!","t":1796538044732,"sale":193.03,"ref":232.5,"profit":16.22,"roi":8.4,"bo":1,"so":5,"buy":176.48,"act":1,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":695,"name":"Контейнер авантюриста","t":1796538044732,"sale":56.92,"ref":76.36,"profit":11.8,"roi":20.74,"bo":1,"so":16,"buy":56.1,"act":1,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":632,"name":"Лунар IV","t":1796538044732,"sale":46.52,"ref":62.87,"profit":10.06,"roi":21.63,"bo":0,"so":3,"buy":0,"act":1,"liq":10,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
