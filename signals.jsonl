@@ -2201,3 +2201,5 @@
 {"id":213,"name":"Черепная труба","t":1796628672192,"sale":182.69,"ref":244.31,"profit":37.19,"roi":20.36,"bo":2,"so":3,"buy":182.66,"act":1,"liq":35,"med":null,"below":null,"gone":null,"dem":null}
 {"id":357,"name":"Молотобой","t":1796632266910,"sale":828.01,"ref":991.97,"profit":64.76,"roi":7.82,"bo":17,"so":21,"buy":828,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null}
 {"id":53,"name":"Бивень","t":1796632846732,"sale":1300,"ref":1553.39,"profit":98.05,"roi":7.54,"bo":2,"so":4,"buy":1178.67,"act":2,"liq":35,"med":null,"below":null,"gone":null,"dem":null}
+{"id":566,"name":"Хамелеон Mk2","t":1796635875781,"sale":337.03,"ref":429.68,"profit":49.68,"roi":14.74,"bo":7,"so":17,"buy":337.01,"act":6,"liq":70,"med":null,"below":null,"gone":null,"dem":null}
+{"id":497,"name":"Колибри","t":1796635877249,"sale":345,"ref":429,"profit":41.1,"roi":11.91,"bo":5,"so":10,"buy":342,"act":2,"liq":50,"med":null,"below":null,"gone":null,"dem":null}
