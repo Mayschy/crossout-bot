@@ -3405,3 +3405,5 @@
 {"id":284,"name":"Панацея","t":1796619687686,"sale":364.87,"ref":430,"profit":22.13,"roi":6.07,"bo":13,"so":18,"buy":364.86,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":40,"name":"Пилигрим","t":1796619687686,"sale":107.97,"ref":139.98,"profit":18.01,"roi":16.68,"bo":1,"so":9,"buy":107.62,"act":7,"liq":55,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":269,"name":"Медиана","t":1796619687686,"sale":83.83,"ref":108.01,"profit":13.38,"roi":15.96,"bo":36,"so":39,"buy":81.58,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":623,"name":"Виджет (пов.)","t":1796620847150,"sale":425.56,"ref":499.96,"profit":24.4,"roi":5.73,"bo":9,"so":35,"buy":425.55,"act":2,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":464,"name":"Коготь","t":1796620847150,"sale":93.08,"ref":119.96,"profit":14.88,"roi":15.99,"bo":5,"so":57,"buy":90.43,"act":3,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
