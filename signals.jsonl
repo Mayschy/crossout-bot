@@ -2224,3 +2224,5 @@
 {"id":12,"name":"Сатори","t":1796666482312,"sale":2900,"ref":3439.99,"profit":195.99,"roi":6.76,"bo":4,"so":10,"buy":2775.24,"act":4,"liq":60,"med":null,"below":null,"gone":null,"dem":null}
 {"id":328,"name":"Люцифер","t":1796668268187,"sale":2790.1,"ref":3137.98,"profit":34.08,"roi":1.22,"bo":4,"so":15,"buy":2750.1,"act":5,"liq":60,"med":null,"below":null,"gone":null,"dem":null}
 {"id":579,"name":"Голиаф","t":1796670088052,"sale":1809,"ref":2177.97,"profit":151.17,"roi":8.36,"bo":10,"so":31,"buy":1806,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null}
+{"id":319,"name":"Капкан","t":1796672022299,"sale":1177.03,"ref":1417.99,"profit":99.16,"roi":8.42,"bo":7,"so":21,"buy":1175.11,"act":2,"liq":50,"med":null,"below":null,"gone":null,"dem":null}
+{"id":349,"name":"Тритон","t":1796672023649,"sale":2100,"ref":2440.95,"profit":96.86,"roi":4.61,"bo":15,"so":22,"buy":2093,"act":1,"liq":60,"med":null,"below":null,"gone":null,"dem":null}
