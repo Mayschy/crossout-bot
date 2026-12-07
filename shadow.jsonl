@@ -3450,3 +3450,5 @@
 {"id":1207,"name":"Измельчитель","t":1796679646753,"sale":18.02,"ref":32.46,"profit":11.19,"roi":62.12,"bo":4,"so":10,"buy":18.01,"act":1,"liq":50,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":1208,"name":"Автокатапульта","t":1796680246058,"sale":21.48,"ref":43.97,"profit":18.09,"roi":84.23,"bo":5,"so":15,"buy":20.12,"act":1,"liq":50,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":65,"name":"Сверчок","t":1796680881908,"sale":346.5,"ref":398.42,"profit":12.08,"roi":3.49,"bo":19,"so":36,"buy":345,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":530,"name":"Инкубатор","t":1796682664780,"sale":180.04,"ref":213.43,"profit":12.05,"roi":6.69,"bo":6,"so":9,"buy":180.03,"act":2,"liq":50,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":625,"name":"Затворник (пов.)","t":1796682664780,"sale":160.03,"ref":189.93,"profit":10.91,"roi":6.82,"bo":19,"so":33,"buy":159,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
