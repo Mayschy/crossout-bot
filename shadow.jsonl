@@ -3400,3 +3400,5 @@
 {"id":312,"name":"Эмили","t":1796605849900,"sale":81.26,"ref":108.68,"profit":16.55,"roi":20.37,"bo":8,"so":11,"buy":80.6,"act":8,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":529,"name":"Циркулярка","t":1796613649927,"sale":133.44,"ref":159.38,"profit":10,"roi":7.5,"bo":8,"so":6,"buy":128.03,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":280,"name":"Яогуай","t":1796615443943,"sale":300.34,"ref":350,"profit":14.66,"roi":4.88,"bo":6,"so":12,"buy":276.03,"act":2,"liq":50,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":656,"name":"Грейфер","t":1796617244052,"sale":201.33,"ref":247.9,"profit":21.78,"roi":10.82,"bo":1,"so":2,"buy":179.64,"act":2,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":563,"name":"Синхронизатор","t":1796617244052,"sale":288.92,"ref":333.24,"profit":11,"roi":3.81,"bo":6,"so":16,"buy":260.01,"act":2,"liq":50,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
