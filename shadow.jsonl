@@ -3402,3 +3402,6 @@
 {"id":280,"name":"Яогуай","t":1796615443943,"sale":300.34,"ref":350,"profit":14.66,"roi":4.88,"bo":6,"so":12,"buy":276.03,"act":2,"liq":50,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":656,"name":"Грейфер","t":1796617244052,"sale":201.33,"ref":247.9,"profit":21.78,"roi":10.82,"bo":1,"so":2,"buy":179.64,"act":2,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":563,"name":"Синхронизатор","t":1796617244052,"sale":288.92,"ref":333.24,"profit":11,"roi":3.81,"bo":6,"so":16,"buy":260.01,"act":2,"liq":50,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":284,"name":"Панацея","t":1796619687686,"sale":364.87,"ref":430,"profit":22.13,"roi":6.07,"bo":13,"so":18,"buy":364.86,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":40,"name":"Пилигрим","t":1796619687686,"sale":107.97,"ref":139.98,"profit":18.01,"roi":16.68,"bo":1,"so":9,"buy":107.62,"act":7,"liq":55,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":269,"name":"Медиана","t":1796619687686,"sale":83.83,"ref":108.01,"profit":13.38,"roi":15.96,"bo":36,"so":39,"buy":81.58,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
