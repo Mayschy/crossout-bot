@@ -3494,3 +3494,5 @@
 {"id":1206,"name":"Стальной мяч","t":1796743246292,"sale":250,"ref":289.97,"profit":10.97,"roi":4.39,"bo":4,"so":5,"buy":150,"act":2,"liq":40,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":635,"name":"Колесо багги (пов.)","t":1796743873756,"sale":180.17,"ref":219.95,"profit":17.78,"roi":9.87,"bo":7,"so":28,"buy":173.41,"act":7,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":181,"name":"Гепард","t":1796744448921,"sale":128.19,"ref":154.55,"profit":10.91,"roi":8.51,"bo":18,"so":16,"buy":128.18,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":511,"name":"РС Нерпа","t":1796746258830,"sale":330,"ref":394.21,"profit":24.79,"roi":7.51,"bo":5,"so":20,"buy":311.2,"act":8,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":515,"name":"Вак1дАТ3","t":1796746258830,"sale":57.56,"ref":81.15,"profit":15.48,"roi":26.88,"bo":0,"so":8,"buy":0,"act":4,"liq":20,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
