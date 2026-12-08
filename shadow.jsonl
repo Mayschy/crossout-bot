@@ -3500,3 +3500,5 @@
 {"id":605,"name":"Титан","t":1796746848058,"sale":92.37,"ref":116.99,"profit":12.92,"roi":13.99,"bo":13,"so":25,"buy":92.12,"act":3,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":462,"name":"Шабаш","t":1796747470278,"sale":278.17,"ref":335.99,"profit":24.22,"roi":8.71,"bo":8,"so":6,"buy":270,"act":3,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":334,"name":"Блокчейн","t":1796748047767,"sale":280,"ref":335.18,"profit":21.66,"roi":7.74,"bo":25,"so":27,"buy":276,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":251,"name":"Райдзин","t":1796748644405,"sale":1010,"ref":1149.97,"profit":24.97,"roi":2.47,"bo":1,"so":16,"buy":988.02,"act":7,"liq":55,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":348,"name":"Гремлин","t":1796748644405,"sale":105.94,"ref":133.24,"profit":13.98,"roi":13.19,"bo":5,"so":43,"buy":105.49,"act":4,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
