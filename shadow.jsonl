@@ -3483,3 +3483,5 @@
 {"id":179,"name":"Саврас","t":1796736054948,"sale":103.01,"ref":129,"profit":13.09,"roi":12.71,"bo":15,"so":28,"buy":103,"act":8,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":348,"name":"Гремлин","t":1796736054948,"sale":110.25,"ref":134.49,"profit":10.79,"roi":9.79,"bo":6,"so":35,"buy":106.59,"act":6,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":3780,"name":"Буран (тюн.) (заготовка)","t":1796736669666,"sale":126.73,"ref":155.38,"profit":13.11,"roi":10.35,"bo":17,"so":11,"buy":125.03,"act":1,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":635,"name":"Колесо багги (пов.)","t":1796738483803,"sale":181.01,"ref":219.97,"profit":16.96,"roi":9.37,"bo":10,"so":21,"buy":181,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":321,"name":"Мельник","t":1796738483803,"sale":361.99,"ref":419.97,"profit":15.98,"roi":4.42,"bo":19,"so":27,"buy":361.1,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
