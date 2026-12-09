@@ -3551,3 +3551,5 @@
 {"id":252,"name":"ЗИС-34 Толстяк","t":1796823654119,"sale":197,"ref":234.85,"profit":14.37,"roi":7.29,"bo":27,"so":26,"buy":196.15,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":482,"name":"Мигалка","t":1796827252892,"sale":214.43,"ref":262.35,"profit":21.69,"roi":10.11,"bo":1,"so":4,"buy":205.91,"act":1,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":274,"name":"Испепелитель","t":1796828483602,"sale":242.75,"ref":290,"profit":18.25,"roi":7.52,"bo":10,"so":29,"buy":242.74,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":484,"name":"ЭУ-1 Заряд","t":1796829050473,"sale":105.03,"ref":136.24,"profit":17.59,"roi":16.74,"bo":13,"so":3,"buy":105.01,"act":8,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":283,"name":"Горыныч","t":1796829050473,"sale":1514.64,"ref":1700,"profit":15.36,"roi":1.01,"bo":7,"so":33,"buy":1500,"act":8,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
