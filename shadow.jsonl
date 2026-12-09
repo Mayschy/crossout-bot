@@ -3537,3 +3537,4 @@
 {"id":580,"name":"Знак такси","t":1796809850214,"sale":177.86,"ref":218.99,"profit":19.23,"roi":10.81,"bo":1,"so":19,"buy":170.34,"act":3,"liq":45,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":309,"name":"Синус-0","t":1796811653528,"sale":110,"ref":133.89,"profit":10.5,"roi":9.55,"bo":5,"so":33,"buy":105.32,"act":11,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":218,"name":"Выхлопная труба грузовика","t":1796812270734,"sale":166.02,"ref":205,"profit":18.48,"roi":11.13,"bo":8,"so":19,"buy":166.01,"act":3,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":587,"name":"Светофор","t":1796812850326,"sale":181.62,"ref":215,"profit":11.88,"roi":6.54,"bo":2,"so":28,"buy":181.15,"act":1,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
