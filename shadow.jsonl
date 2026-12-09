@@ -3570,3 +3570,7 @@
 {"id":616,"name":"Гренадер","t":1796839284416,"sale":200,"ref":235.75,"profit":12.18,"roi":6.09,"bo":0,"so":17,"buy":0,"act":4,"liq":20,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":1212,"name":"Плазменное кольцо","t":1796839852358,"sale":45.84,"ref":70.74,"profit":17.83,"roi":38.89,"bo":3,"so":6,"buy":45.83,"act":2,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":565,"name":"Хамелеон","t":1796840455482,"sale":93.96,"ref":118.05,"profit":12.29,"roi":13.07,"bo":5,"so":28,"buy":93.55,"act":5,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":482,"name":"Мигалка","t":1796841068372,"sale":212.5,"ref":262.33,"profit":23.6,"roi":11.1,"bo":1,"so":6,"buy":212.48,"act":3,"liq":45,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":309,"name":"Синус-0","t":1796841068372,"sale":102.55,"ref":133.68,"profit":17.76,"roi":17.32,"bo":0,"so":22,"buy":0,"act":5,"liq":20,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":3743,"name":"Паломник","t":1796841068372,"sale":750,"ref":851.05,"profit":15.94,"roi":2.13,"bo":15,"so":13,"buy":700,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":631,"name":"Бигфут (пов.)","t":1796841068372,"sale":182.01,"ref":216,"profit":12.39,"roi":6.81,"bo":15,"so":61,"buy":182,"act":9,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
