@@ -3554,3 +3554,5 @@
 {"id":484,"name":"ЭУ-1 Заряд","t":1796829050473,"sale":105.03,"ref":136.24,"profit":17.59,"roi":16.74,"bo":13,"so":3,"buy":105.01,"act":8,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":283,"name":"Горыныч","t":1796829050473,"sale":1514.64,"ref":1700,"profit":15.36,"roi":1.01,"bo":7,"so":33,"buy":1500,"act":8,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":43,"name":"Мор","t":1796829651785,"sale":1260,"ref":1420,"profit":18,"roi":1.43,"bo":8,"so":12,"buy":1177.17,"act":3,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":306,"name":"Гунгнир","t":1796830270175,"sale":300,"ref":355.95,"profit":20.36,"roi":6.79,"bo":15,"so":28,"buy":289.18,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":348,"name":"Гремлин","t":1796830270175,"sale":94.65,"ref":120.73,"profit":14.01,"roi":14.8,"bo":13,"so":52,"buy":94.06,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
