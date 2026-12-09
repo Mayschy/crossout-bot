@@ -3563,3 +3563,6 @@
 {"id":625,"name":"Затворник (пов.)","t":1796835688167,"sale":156.15,"ref":196.25,"profit":20.47,"roi":13.11,"bo":17,"so":33,"buy":156.14,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":3743,"name":"Паломник","t":1796835688167,"sale":750,"ref":851.05,"profit":15.94,"roi":2.13,"bo":17,"so":13,"buy":700,"act":3,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":482,"name":"Мигалка","t":1796836256878,"sale":212.5,"ref":262.33,"profit":23.6,"roi":11.1,"bo":1,"so":6,"buy":205.91,"act":2,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":23,"name":"Маниту","t":1796837469681,"sale":777,"ref":880.14,"profit":15.13,"roi":1.95,"bo":6,"so":2,"buy":700,"act":2,"liq":50,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":689,"name":"Контейнер разведчика","t":1796837469681,"sale":350,"ref":402.72,"profit":12.45,"roi":3.56,"bo":59,"so":164,"buy":340.41,"act":8,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":348,"name":"Гремлин","t":1796837469681,"sale":96.57,"ref":120.73,"profit":12.09,"roi":12.52,"bo":18,"so":48,"buy":94.1,"act":8,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
