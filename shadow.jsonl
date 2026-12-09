@@ -3539,3 +3539,5 @@
 {"id":218,"name":"Выхлопная труба грузовика","t":1796812270734,"sale":166.02,"ref":205,"profit":18.48,"roi":11.13,"bo":8,"so":19,"buy":166.01,"act":3,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":587,"name":"Светофор","t":1796812850326,"sale":181.62,"ref":215,"profit":11.88,"roi":6.54,"bo":2,"so":28,"buy":181.15,"act":1,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":420,"name":"Гнездо","t":1796813449474,"sale":380.76,"ref":449.99,"profit":24.23,"roi":6.36,"bo":21,"so":12,"buy":380.12,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":625,"name":"Затворник (пов.)","t":1796816452847,"sale":160,"ref":197.96,"profit":18.16,"roi":11.35,"bo":11,"so":27,"buy":157.02,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":168,"name":"Танкутка","t":1796816452847,"sale":91,"ref":115.87,"profit":13.28,"roi":14.6,"bo":3,"so":30,"buy":90.02,"act":6,"liq":55,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
