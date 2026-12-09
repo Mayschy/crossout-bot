@@ -3534,3 +3534,4 @@
 {"id":1048,"name":"Сажа","t":1796803281887,"sale":88.45,"ref":116.08,"profit":16.02,"roi":18.11,"bo":1,"so":3,"buy":81.06,"act":1,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":430,"name":"Запал","t":1796804456262,"sale":136,"ref":167.99,"profit":15.19,"roi":11.17,"bo":0,"so":24,"buy":0,"act":2,"liq":10,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":313,"name":"Буря","t":1796807447045,"sale":132.66,"ref":168.98,"profit":19.42,"roi":14.64,"bo":19,"so":16,"buy":132.62,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":580,"name":"Знак такси","t":1796809850214,"sale":177.86,"ref":218.99,"profit":19.23,"roi":10.81,"bo":1,"so":19,"buy":170.34,"act":3,"liq":45,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
