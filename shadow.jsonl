@@ -3560,3 +3560,5 @@
 {"id":3780,"name":"Буран (тюн.) (заготовка)","t":1796832646408,"sale":111.44,"ref":142.71,"profit":17,"roi":15.25,"bo":2,"so":54,"buy":111.43,"act":1,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":646,"name":"Атом","t":1796834453440,"sale":267.12,"ref":315.24,"profit":16.6,"roi":6.21,"bo":4,"so":84,"buy":265.62,"act":8,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":495,"name":"Фалко","t":1796835048222,"sale":83.08,"ref":107.19,"profit":13.39,"roi":16.12,"bo":15,"so":6,"buy":83.06,"act":3,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":625,"name":"Затворник (пов.)","t":1796835688167,"sale":156.15,"ref":196.25,"profit":20.47,"roi":13.11,"bo":17,"so":33,"buy":156.14,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":3743,"name":"Паломник","t":1796835688167,"sale":750,"ref":851.05,"profit":15.94,"roi":2.13,"bo":17,"so":13,"buy":700,"act":3,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
