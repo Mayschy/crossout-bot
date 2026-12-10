@@ -3609,3 +3609,6 @@
 {"id":336,"name":"Деструктор","t":1796903451374,"sale":1067,"ref":1199.99,"profit":12.99,"roi":1.22,"bo":19,"so":10,"buy":1066,"act":2,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":364,"name":"П-38 Егоза","t":1796904090935,"sale":285,"ref":338.99,"profit":20.09,"roi":7.05,"bo":16,"so":24,"buy":283,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":295,"name":"АП64 Джоуль","t":1796904650738,"sale":840,"ref":956.99,"profit":21.29,"roi":2.53,"bo":29,"so":28,"buy":835,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":635,"name":"Колесо багги (пов.)","t":1796905253338,"sale":172.26,"ref":209.99,"profit":16.73,"roi":9.71,"bo":12,"so":22,"buy":171.92,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":189,"name":"Четкий","t":1796905253338,"sale":186.89,"ref":226,"profit":16.51,"roi":8.83,"bo":0,"so":21,"buy":0,"act":7,"liq":25,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":677,"name":"Панцирь","t":1796905253338,"sale":289.17,"ref":333.3,"profit":10.8,"roi":3.73,"bo":1,"so":1,"buy":286.12,"act":2,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
