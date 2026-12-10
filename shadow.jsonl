@@ -3583,3 +3583,4 @@
 {"id":625,"name":"Затворник (пов.)","t":1796851867477,"sale":158.9,"ref":196.99,"profit":18.39,"roi":11.57,"bo":26,"so":25,"buy":158.88,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":280,"name":"Яогуай","t":1796853683859,"sale":281.11,"ref":339.95,"profit":24.84,"roi":8.84,"bo":3,"so":12,"buy":281,"act":2,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":646,"name":"Атом","t":1796854849898,"sale":251.86,"ref":300,"profit":18.14,"roi":7.2,"bo":6,"so":83,"buy":251,"act":3,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":646,"name":"Атом","t":1796860890054,"sale":250,"ref":300,"profit":20,"roi":8,"bo":0,"so":90,"buy":0,"act":3,"liq":20,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
