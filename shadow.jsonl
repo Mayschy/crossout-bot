@@ -3630,3 +3630,6 @@
 {"id":196,"name":"Двойной выхлоп","t":1796918483578,"sale":172.64,"ref":209.17,"profit":15.61,"roi":9.04,"bo":14,"so":12,"buy":172.6,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":253,"name":"ЗИС-46 Мамонт","t":1796919050801,"sale":1651,"ref":1860.23,"profit":23.21,"roi":1.41,"bo":8,"so":2,"buy":1650,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":481,"name":"Темпура","t":1796919050801,"sale":61.87,"ref":81.18,"profit":11.19,"roi":18.09,"bo":12,"so":8,"buy":61.58,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":369,"name":"Просветление","t":1796920852434,"sale":251.2,"ref":295.86,"profit":15.07,"roi":6,"bo":3,"so":8,"buy":251.14,"act":3,"liq":45,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":605,"name":"Титан","t":1796920852434,"sale":94.03,"ref":117.9,"profit":12.08,"roi":12.85,"bo":7,"so":7,"buy":94.02,"act":2,"liq":50,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":1210,"name":"Огненное кольцо","t":1796920852434,"sale":26.52,"ref":42.49,"profit":11.72,"roi":44.2,"bo":0,"so":7,"buy":0,"act":2,"liq":10,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
