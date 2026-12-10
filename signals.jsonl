@@ -2328,3 +2328,5 @@
 {"id":3785,"name":"Арес","t":1796928653287,"sale":500.31,"ref":596.95,"profit":36.95,"roi":7.38,"bo":15,"so":39,"buy":500.3,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null}
 {"id":575,"name":"Гусеница танковая","t":1796929292552,"sale":709.01,"ref":838.99,"profit":46.08,"roi":6.5,"bo":7,"so":21,"buy":709,"act":5,"liq":60,"med":null,"below":null,"gone":null,"dem":null}
 {"id":623,"name":"Виджет (пов.)","t":1796929293993,"sale":420.01,"ref":500,"profit":29.99,"roi":7.14,"bo":13,"so":34,"buy":420,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null}
+{"id":3795,"name":"Спектральный анализ","t":1796934674472,"sale":1700,"ref":5457.19,"profit":3211.47,"roi":188.91,"bo":0,"so":2,"buy":0,"act":4,"liq":20,"med":null,"below":null,"gone":null,"dem":null}
+{"id":710,"name":"Расширение склада","t":1796934675992,"sale":254.96,"ref":332.07,"profit":43.9,"roi":17.22,"bo":23,"so":20,"buy":253.16,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null}
