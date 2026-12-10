@@ -3635,3 +3635,5 @@
 {"id":1210,"name":"Огненное кольцо","t":1796920852434,"sale":26.52,"ref":42.49,"profit":11.72,"roi":44.2,"bo":0,"so":7,"buy":0,"act":2,"liq":10,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":704,"name":"Хранилище чертежей","t":1796921448390,"sale":158.02,"ref":198.79,"profit":20.89,"roi":13.22,"bo":37,"so":21,"buy":158,"act":11,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":1449,"name":"Гиена","t":1796921448390,"sale":930,"ref":1049.89,"profit":14.9,"roi":1.6,"bo":21,"so":38,"buy":916.25,"act":3,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":568,"name":"Верификатор","t":1796922096740,"sale":141.64,"ref":183,"profit":23.06,"roi":16.28,"bo":7,"so":36,"buy":140.5,"act":7,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":1210,"name":"Огненное кольцо","t":1796922096740,"sale":25.5,"ref":42.49,"profit":12.74,"roi":49.96,"bo":0,"so":8,"buy":0,"act":3,"liq":20,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
