@@ -3615,3 +3615,5 @@
 {"id":506,"name":"Максвелл","t":1796905871293,"sale":111.02,"ref":141.8,"profit":16.6,"roi":14.95,"bo":20,"so":14,"buy":108,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":464,"name":"Коготь","t":1796906449407,"sale":91.85,"ref":119.19,"profit":15.42,"roi":16.79,"bo":6,"so":16,"buy":90.85,"act":4,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":1167,"name":"Треугольная рампа 6×24×6","t":1796907047564,"sale":7.39,"ref":25,"profit":15.11,"roi":204.47,"bo":0,"so":19,"buy":0,"act":3,"liq":20,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":454,"name":"Спойлер","t":1796907687349,"sale":162.02,"ref":199.96,"profit":17.94,"roi":11.08,"bo":2,"so":17,"buy":162.01,"act":7,"liq":55,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":568,"name":"Верификатор","t":1796907687349,"sale":144.01,"ref":175.59,"profit":14.02,"roi":9.74,"bo":1,"so":34,"buy":144,"act":4,"liq":45,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
