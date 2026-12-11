@@ -3690,3 +3690,5 @@
 {"id":53,"name":"Бивень","t":1796971845394,"sale":1400,"ref":1569.99,"profit":12.99,"roi":0.93,"bo":3,"so":6,"buy":1265.98,"act":2,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":500,"name":"РД-3 Филин","t":1796972483407,"sale":182.01,"ref":220,"profit":15.99,"roi":8.79,"bo":8,"so":14,"buy":182,"act":3,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":562,"name":"Гироскоп","t":1796973648776,"sale":332.04,"ref":389.99,"profit":18.95,"roi":5.71,"bo":38,"so":25,"buy":332.03,"act":3,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":1420,"name":"Желтый хищник","t":1796974267489,"sale":45,"ref":63.85,"profit":12.47,"roi":27.7,"bo":0,"so":2,"buy":0,"act":1,"liq":10,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":486,"name":"Ампер","t":1796974267489,"sale":79.13,"ref":99.98,"profit":10.85,"roi":13.71,"bo":6,"so":22,"buy":78.79,"act":2,"liq":50,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
