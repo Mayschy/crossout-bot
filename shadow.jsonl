@@ -3716,3 +3716,6 @@
 {"id":348,"name":"Гремлин","t":1797004249247,"sale":95.23,"ref":117.49,"profit":10.51,"roi":11.04,"bo":35,"so":16,"buy":95.2,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":1208,"name":"Автокатапульта","t":1797006048585,"sale":22.01,"ref":43.77,"profit":17.38,"roi":78.98,"bo":4,"so":7,"buy":21.26,"act":2,"liq":50,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":182,"name":"Крылья надежды","t":1797007249460,"sale":85.27,"ref":108.5,"profit":12.38,"roi":14.52,"bo":1,"so":5,"buy":84,"act":1,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":133,"name":"Короткая красная лампа","t":1797007847713,"sale":69.21,"ref":100,"profit":20.79,"roi":30.04,"bo":1,"so":4,"buy":69.2,"act":2,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":147,"name":"Длинная фиолетовая лампа","t":1797007847713,"sale":74.83,"ref":104.9,"profit":19.58,"roi":26.17,"bo":0,"so":10,"buy":0,"act":2,"liq":10,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":635,"name":"Колесо багги (пов.)","t":1797007847713,"sale":169.15,"ref":199.78,"profit":10.65,"roi":6.3,"bo":12,"so":35,"buy":169.14,"act":8,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
