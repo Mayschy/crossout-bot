@@ -3675,3 +3675,5 @@
 {"id":3781,"name":"Оковы","t":1796959870683,"sale":109.87,"ref":144.79,"profit":20.44,"roi":18.6,"bo":0,"so":3,"buy":0,"act":1,"liq":10,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":1316,"name":"Дыхание тьмы","t":1796959870683,"sale":51.37,"ref":74.6,"profit":15.77,"roi":30.7,"bo":1,"so":2,"buy":11.8,"act":1,"liq":25,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":1306,"name":"Огненная саламандра","t":1796959870683,"sale":100.97,"ref":128.97,"profit":15.1,"roi":14.96,"bo":0,"so":3,"buy":0,"act":1,"liq":10,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":1297,"name":"Палитра","t":1796960449210,"sale":32.44,"ref":54.7,"profit":16.79,"roi":51.76,"bo":0,"so":9,"buy":0,"act":1,"liq":10,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":237,"name":"Пряник","t":1796960449210,"sale":166,"ref":198.87,"profit":12.98,"roi":7.82,"bo":3,"so":9,"buy":152.81,"act":2,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
