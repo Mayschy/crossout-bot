@@ -2340,3 +2340,5 @@
 {"id":3795,"name":"Спектральный анализ","t":1796962856201,"sale":2000,"ref":5457.19,"profit":2911.47,"roi":145.57,"bo":0,"so":2,"buy":0,"act":2,"liq":10,"med":null,"below":null,"gone":null,"dem":null}
 {"id":710,"name":"Расширение склада","t":1796965288589,"sale":258.72,"ref":316.37,"profit":26.01,"roi":10.05,"bo":26,"so":48,"buy":253.2,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null}
 {"id":561,"name":"Гармонизатор","t":1796970668944,"sale":650.01,"ref":787.3,"profit":58.56,"roi":9.01,"bo":7,"so":13,"buy":631.51,"act":2,"liq":50,"med":null,"below":null,"gone":null,"dem":null}
+{"id":1448,"name":"Инквизитор","t":1796982049858,"sale":1350.08,"ref":1597.14,"profit":87.35,"roi":6.47,"bo":7,"so":15,"buy":1350.07,"act":4,"liq":60,"med":null,"below":null,"gone":null,"dem":null}
+{"id":1464,"name":"Икар I","t":1796982051340,"sale":508.04,"ref":624.96,"profit":54.42,"roi":10.71,"bo":48,"so":38,"buy":508.03,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null}
