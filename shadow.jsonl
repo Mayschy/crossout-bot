@@ -3695,3 +3695,5 @@
 {"id":44,"name":"Агрессор","t":1796976654287,"sale":377.1,"ref":434.08,"profit":13.57,"roi":3.6,"bo":14,"so":6,"buy":367.77,"act":1,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":387,"name":"Хвостовой плавник","t":1796977253244,"sale":200,"ref":237.99,"profit":14.19,"roi":7.1,"bo":6,"so":6,"buy":160,"act":3,"liq":50,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":610,"name":"Увабаки (пов.)","t":1796979684629,"sale":177.73,"ref":215.06,"profit":15.82,"roi":8.9,"bo":8,"so":12,"buy":174,"act":2,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":453,"name":"Мириада","t":1796981466569,"sale":392.01,"ref":459.21,"profit":21.28,"roi":5.43,"bo":7,"so":13,"buy":392,"act":5,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":440,"name":"Фламинго","t":1796981466569,"sale":84.65,"ref":113.5,"profit":17.5,"roi":20.67,"bo":11,"so":9,"buy":84.49,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
