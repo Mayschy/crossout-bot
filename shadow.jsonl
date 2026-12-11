@@ -3661,3 +3661,6 @@
 {"id":169,"name":"Шароутка","t":1796946646402,"sale":355.32,"ref":421.89,"profit":24.38,"roi":6.86,"bo":26,"so":7,"buy":350.01,"act":2,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":954,"name":"Белый конь","t":1796946646402,"sale":3.78,"ref":23.41,"profit":17.29,"roi":457.38,"bo":0,"so":5,"buy":0,"act":1,"liq":10,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":147,"name":"Длинная фиолетовая лампа","t":1796947282455,"sale":80.96,"ref":104.89,"profit":13.44,"roi":16.6,"bo":0,"so":10,"buy":0,"act":1,"liq":10,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":623,"name":"Виджет (пов.)","t":1796948451438,"sale":420.01,"ref":488.89,"profit":19.99,"roi":4.76,"bo":9,"so":32,"buy":420,"act":3,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":390,"name":"Паучок","t":1796948451438,"sale":80.2,"ref":108.8,"profit":17.72,"roi":22.09,"bo":0,"so":3,"buy":0,"act":1,"liq":10,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":463,"name":"Отшельник","t":1796948451438,"sale":599.95,"ref":679.99,"profit":12.04,"roi":2.01,"bo":48,"so":26,"buy":583,"act":8,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
