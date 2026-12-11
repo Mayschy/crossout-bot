@@ -30352,3 +30352,11 @@
 {"id":180,"t":1797013253177,"h":10,"at":1797013800000,"s":1599.99,"b":1371.12,"so":13,"bo":4,"ask":40,"instant":-165.98,"taken":true,"shadow":false,"roi":2.86,"capital":1399.99,"late":false}
 {"id":3780,"t":1797012080883,"h":20,"at":1797013200000,"s":137.5,"b":112,"so":49,"bo":9,"ask":11.68,"instant":-11.27,"taken":true,"shadow":true,"roi":10.42,"capital":112.07,"late":false}
 {"id":619,"t":1797013252205,"h":10,"at":1797013800000,"s":237.8,"b":195.55,"so":73,"bo":11,"ask":19.01,"instant":-19.01,"taken":true,"shadow":true,"roi":9.75,"capital":195.01,"late":false}
+{"id":1377,"t":1797007250006,"h":120,"at":1797014400000,"s":826.8,"b":632.86,"so":3,"bo":1,"ask":42.4,"instant":-132.15,"taken":true,"shadow":false,"roi":6.04,"capital":701.72,"late":false}
+{"id":1397,"t":1797010851435,"h":60,"at":1797014400000,"s":136.73,"b":0,"so":3,"bo":0,"ask":29.35,"instant":null,"taken":true,"shadow":false,"roi":31.32,"capital":93.71,"late":false}
+{"id":93,"t":1797010853005,"h":60,"at":1797014400000,"s":243.99,"b":0,"so":10,"bo":0,"ask":20.32,"instant":null,"taken":true,"shadow":false,"roi":10.2,"capital":199.27,"late":false}
+{"id":180,"t":1797013253177,"h":20,"at":1797014400000,"s":1599.99,"b":1371.11,"so":13,"bo":4,"ask":40,"instant":-165.99,"taken":true,"shadow":false,"roi":2.86,"capital":1399.99,"late":false}
+{"id":182,"t":1797007249460,"h":120,"at":1797014400000,"s":85.27,"b":84,"so":6,"bo":1,"ask":-8.53,"instant":-9.67,"taken":false,"shadow":true,"roi":-10,"capital":85.27,"late":false}
+{"id":455,"t":1797010850117,"h":60,"at":1797014400000,"s":162,"b":134.16,"so":11,"bo":32,"ask":9.78,"instant":-15.28,"taken":true,"shadow":true,"roi":7.19,"capital":136.02,"late":false}
+{"id":3780,"t":1797012080883,"h":30,"at":1797013800000,"s":137.5,"b":112,"so":49,"bo":9,"ask":11.68,"instant":-11.27,"taken":true,"shadow":true,"roi":10.42,"capital":112.07,"late":false}
+{"id":619,"t":1797013252205,"h":20,"at":1797014400000,"s":237.99,"b":195.55,"so":68,"bo":11,"ask":19.18,"instant":-19.01,"taken":true,"shadow":true,"roi":9.84,"capital":195.01,"late":false}
