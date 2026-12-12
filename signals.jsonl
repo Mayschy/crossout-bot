@@ -2411,3 +2411,5 @@
 {"id":580,"name":"Знак такси","t":1797115252695,"sale":175,"ref":231.81,"profit":33.63,"roi":19.22,"bo":5,"so":17,"buy":173,"act":2,"liq":50,"med":null,"below":null,"gone":null,"dem":null}
 {"id":1100,"name":"Леденец","t":1797118849434,"sale":845,"ref":1065.96,"profit":114.36,"roi":13.53,"bo":5,"so":3,"buy":817,"act":1,"liq":50,"med":null,"below":null,"gone":null,"dem":null}
 {"id":169,"name":"Шароутка","t":1797118851025,"sale":401,"ref":490.12,"profit":40.11,"roi":10,"bo":32,"so":10,"buy":400.01,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null}
+{"id":259,"name":"Компилятор","t":1797119447086,"sale":3200,"ref":3700,"profit":130,"roi":4.06,"bo":9,"so":10,"buy":3087.01,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null}
+{"id":425,"name":"Икар IV","t":1797119448572,"sale":1000,"ref":1214.59,"profit":93.13,"roi":9.31,"bo":16,"so":12,"buy":904.6,"act":2,"liq":60,"med":null,"below":null,"gone":null,"dem":null}
