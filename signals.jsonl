@@ -2409,3 +2409,5 @@
 {"id":504,"name":"Аннигилятор","t":1797108050449,"sale":1001.07,"ref":1199.99,"profit":78.92,"roi":7.88,"bo":5,"so":8,"buy":1001,"act":4,"liq":60,"med":null,"below":null,"gone":null,"dem":null}
 {"id":22,"name":"Каталина","t":1797108051847,"sale":1499.95,"ref":1697.99,"profit":28.24,"roi":1.88,"bo":23,"so":12,"buy":1406,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null}
 {"id":580,"name":"Знак такси","t":1797115252695,"sale":175,"ref":231.81,"profit":33.63,"roi":19.22,"bo":5,"so":17,"buy":173,"act":2,"liq":50,"med":null,"below":null,"gone":null,"dem":null}
+{"id":1100,"name":"Леденец","t":1797118849434,"sale":845,"ref":1065.96,"profit":114.36,"roi":13.53,"bo":5,"so":3,"buy":817,"act":1,"liq":50,"med":null,"below":null,"gone":null,"dem":null}
+{"id":169,"name":"Шароутка","t":1797118851025,"sale":401,"ref":490.12,"profit":40.11,"roi":10,"bo":32,"so":10,"buy":400.01,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null}
