@@ -3794,3 +3794,5 @@
 {"id":312,"name":"Эмили","t":1797102651601,"sale":80.27,"ref":104.66,"profit":13.92,"roi":17.35,"bo":14,"so":10,"buy":80.21,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":646,"name":"Атом","t":1797103247256,"sale":234.99,"ref":280.06,"profit":17.06,"roi":7.26,"bo":26,"so":21,"buy":231,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":446,"name":"Биграмма","t":1797103867921,"sale":352.9,"ref":408.3,"profit":14.57,"roi":4.13,"bo":15,"so":31,"buy":351,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":462,"name":"Шабаш","t":1797105677542,"sale":300,"ref":357.14,"profit":21.43,"roi":7.14,"bo":26,"so":7,"buy":274,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":440,"name":"Фламинго","t":1797105677542,"sale":91.76,"ref":119.69,"profit":15.96,"roi":17.39,"bo":6,"so":10,"buy":90.1,"act":4,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
