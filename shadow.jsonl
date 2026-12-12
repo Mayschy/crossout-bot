@@ -3765,3 +3765,5 @@
 {"id":580,"name":"Знак такси","t":1797074448212,"sale":186.96,"ref":232,"profit":21.84,"roi":11.68,"bo":5,"so":8,"buy":168.21,"act":4,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":453,"name":"Мириада","t":1797075067443,"sale":413,"ref":477,"profit":16.3,"roi":3.95,"bo":7,"so":21,"buy":392.02,"act":2,"liq":50,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":667,"name":"Зеница","t":1797075067443,"sale":61.02,"ref":80,"profit":10.98,"roi":17.99,"bo":2,"so":18,"buy":61,"act":5,"liq":45,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":382,"name":"Варун","t":1797076883103,"sale":439.08,"ref":510.02,"profit":19.94,"roi":4.54,"bo":17,"so":15,"buy":439.07,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":348,"name":"Гремлин","t":1797076883103,"sale":103,"ref":131.55,"profit":15.4,"roi":14.95,"bo":30,"so":4,"buy":102.6,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
