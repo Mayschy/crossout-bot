@@ -2401,3 +2401,5 @@
 {"id":461,"name":"Зубья","t":1797098490658,"sale":165,"ref":212.87,"profit":26.58,"roi":16.11,"bo":0,"so":2,"buy":0,"act":1,"liq":10,"med":null,"below":null,"gone":null,"dem":null}
 {"id":278,"name":"Артемида","t":1797100267145,"sale":1260,"ref":1444.3,"profit":39.87,"roi":3.16,"bo":1,"so":22,"buy":1200,"act":5,"liq":45,"med":null,"below":null,"gone":null,"dem":null}
 {"id":583,"name":"Файер «Энергия Ци»","t":1797100268803,"sale":180.43,"ref":241.99,"profit":37.36,"roi":20.71,"bo":1,"so":4,"buy":180.3,"act":1,"liq":35,"med":null,"below":null,"gone":null,"dem":null}
+{"id":504,"name":"Аннигилятор","t":1797100848083,"sale":1002,"ref":1199.99,"profit":77.99,"roi":7.78,"bo":6,"so":7,"buy":1001,"act":2,"liq":50,"med":null,"below":null,"gone":null,"dem":null}
+{"id":149,"name":"Вакидатэ","t":1797100849515,"sale":165.04,"ref":225,"profit":37.46,"roi":22.7,"bo":4,"so":5,"buy":165.03,"act":3,"liq":60,"med":null,"below":null,"gone":null,"dem":null}
