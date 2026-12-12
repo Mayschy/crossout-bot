@@ -3756,3 +3756,5 @@
 {"id":544,"name":"НА-11 «Шарик»","t":1797064262434,"sale":195.75,"ref":234.99,"profit":15.74,"roi":8.04,"bo":1,"so":17,"buy":181.86,"act":3,"liq":45,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":335,"name":"Триггер","t":1797066648914,"sale":188.02,"ref":223.97,"profit":13.55,"roi":7.21,"bo":10,"so":11,"buy":185,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":4,"name":"Холодильник","t":1797068450961,"sale":670,"ref":765.42,"profit":18.88,"roi":2.82,"bo":28,"so":5,"buy":632.1,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":440,"name":"Фламинго","t":1797070855561,"sale":88.46,"ref":112,"profit":12.34,"roi":13.95,"bo":3,"so":13,"buy":84.49,"act":4,"liq":45,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":16,"name":"Оборотень","t":1797070855561,"sale":214.66,"ref":250,"profit":10.34,"roi":4.82,"bo":7,"so":27,"buy":205,"act":3,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
