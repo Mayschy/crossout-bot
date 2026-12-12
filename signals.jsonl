@@ -2406,3 +2406,5 @@
 {"id":118,"name":"Циклоп","t":1797103868874,"sale":2517,"ref":2845,"profit":43.5,"roi":1.73,"bo":8,"so":22,"buy":2505.1,"act":3,"liq":70,"med":null,"below":null,"gone":null,"dem":null}
 {"id":1446,"name":"Мясник","t":1797105678038,"sale":1617.18,"ref":1995.91,"profit":179.14,"roi":11.08,"bo":22,"so":8,"buy":1617.17,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null}
 {"id":55,"name":"Эхо","t":1797106248095,"sale":433,"ref":554.37,"profit":65.93,"roi":15.23,"bo":11,"so":14,"buy":432.37,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null}
+{"id":504,"name":"Аннигилятор","t":1797108050449,"sale":1001.07,"ref":1199.99,"profit":78.92,"roi":7.88,"bo":5,"so":8,"buy":1001,"act":4,"liq":60,"med":null,"below":null,"gone":null,"dem":null}
+{"id":22,"name":"Каталина","t":1797108051847,"sale":1499.95,"ref":1697.99,"profit":28.24,"roi":1.88,"bo":23,"so":12,"buy":1406,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null}
