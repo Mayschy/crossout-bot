@@ -2387,3 +2387,5 @@
 {"id":671,"name":"Крепыш","t":1797067865834,"sale":2953.15,"ref":3371.5,"profit":81.2,"roi":2.75,"bo":0,"so":2,"buy":0,"act":1,"liq":10,"med":null,"below":null,"gone":null,"dem":null}
 {"id":329,"name":"Мандрагора","t":1797068451689,"sale":1980.5,"ref":2275.95,"profit":67.86,"roi":3.43,"bo":16,"so":12,"buy":1910,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null}
 {"id":1446,"name":"Мясник","t":1797068453242,"sale":1666.67,"ref":1880,"profit":25.33,"roi":1.52,"bo":24,"so":8,"buy":1545.01,"act":8,"liq":80,"med":null,"below":null,"gone":null,"dem":null}
+{"id":236,"name":"Блок питания","t":1797075068112,"sale":270,"ref":333.29,"profit":29.96,"roi":11.1,"bo":8,"so":29,"buy":260.62,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null}
+{"id":438,"name":"РН-М Дино","t":1797075069493,"sale":1101,"ref":1252.97,"profit":26.67,"roi":2.42,"bo":10,"so":21,"buy":1100,"act":3,"liq":70,"med":null,"below":null,"gone":null,"dem":null}
