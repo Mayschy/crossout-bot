@@ -3788,3 +3788,7 @@
 {"id":1207,"name":"Измельчитель","t":1797100266413,"sale":16.25,"ref":43.2,"profit":22.63,"roi":139.26,"bo":1,"so":7,"buy":16.24,"act":2,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":177,"name":"Орел","t":1797100266413,"sale":45.03,"ref":68.66,"profit":16.76,"roi":37.23,"bo":0,"so":5,"buy":0,"act":1,"liq":10,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":49,"name":"Квант","t":1797101447265,"sale":310,"ref":358.99,"profit":13.09,"roi":4.22,"bo":7,"so":34,"buy":308.06,"act":7,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":9,"name":"Джаннаби","t":1797102651601,"sale":300,"ref":357.95,"profit":22.15,"roi":7.38,"bo":4,"so":16,"buy":286.5,"act":4,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":503,"name":"Аргус","t":1797102651601,"sale":415.66,"ref":483.27,"profit":19.28,"roi":4.64,"bo":1,"so":3,"buy":407.21,"act":4,"liq":45,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":565,"name":"Хамелеон","t":1797102651601,"sale":78.29,"ref":103.69,"profit":15.03,"roi":19.2,"bo":1,"so":36,"buy":76.61,"act":6,"liq":55,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":312,"name":"Эмили","t":1797102651601,"sale":80.27,"ref":104.66,"profit":13.92,"roi":17.35,"bo":14,"so":10,"buy":80.21,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
