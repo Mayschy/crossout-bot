@@ -3782,3 +3782,5 @@
 {"id":576,"name":"Гусеница малая","t":1797089462695,"sale":164.69,"ref":198.99,"profit":14.4,"roi":8.74,"bo":18,"so":72,"buy":164.6,"act":3,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":1377,"name":"Отблеск севера","t":1797090644729,"sale":740,"ref":845,"profit":20.5,"roi":2.77,"bo":3,"so":5,"buy":636.36,"act":3,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":303,"name":"П-29 Заступник","t":1797092447339,"sale":250,"ref":289,"profit":10.1,"roi":4.04,"bo":14,"so":7,"buy":225.11,"act":2,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":300,"name":"П-26 Заградитель","t":1797099045955,"sale":226,"ref":276.47,"profit":22.82,"roi":10.1,"bo":17,"so":39,"buy":225,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":410,"name":"Машины судного дня","t":1797099045955,"sale":42.92,"ref":58.95,"profit":10.14,"roi":23.61,"bo":0,"so":8,"buy":0,"act":2,"liq":10,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
