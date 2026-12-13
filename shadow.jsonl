@@ -3873,3 +3873,6 @@
 {"id":1153,"name":"Квадратная платформа 12×12×6","t":1797185446922,"sale":14.75,"ref":36.56,"profit":18.15,"roi":123.08,"bo":0,"so":8,"buy":0,"act":2,"liq":10,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":117,"name":"КА-2 Маховик","t":1797187252452,"sale":162.01,"ref":195.97,"profit":14.36,"roi":8.87,"bo":29,"so":34,"buy":162,"act":8,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":309,"name":"Синус-0","t":1797188481836,"sale":105,"ref":128,"profit":10.2,"roi":9.71,"bo":11,"so":11,"buy":99.61,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":3764,"name":"Громила","t":1797189048627,"sale":450,"ref":519.25,"profit":17.32,"roi":3.85,"bo":14,"so":31,"buy":444.44,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":464,"name":"Коготь","t":1797189048627,"sale":91.9,"ref":114,"profit":10.7,"roi":11.64,"bo":6,"so":22,"buy":82.53,"act":8,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":306,"name":"Гунгнир","t":1797189048627,"sale":305,"ref":350.2,"profit":10.18,"roi":3.34,"bo":16,"so":24,"buy":304,"act":2,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
