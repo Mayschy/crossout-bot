@@ -3864,3 +3864,6 @@
 {"id":646,"name":"Атом","t":1797180647198,"sale":234.99,"ref":279.93,"profit":16.95,"roi":7.21,"bo":38,"so":36,"buy":231,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":455,"name":"Боеукладка","t":1797180647198,"sale":123.01,"ref":149.61,"profit":11.64,"roi":9.46,"bo":4,"so":30,"buy":123,"act":4,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":631,"name":"Бигфут (пов.)","t":1797181280830,"sale":178.01,"ref":213.99,"profit":14.58,"roi":8.19,"bo":26,"so":30,"buy":178,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":320,"name":"ПУ13 Уравнитель","t":1797181849085,"sale":256.06,"ref":299.99,"profit":13.93,"roi":5.44,"bo":14,"so":28,"buy":250,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":394,"name":"Комбайн","t":1797181849085,"sale":1600,"ref":1793,"profit":13.7,"roi":0.86,"bo":6,"so":28,"buy":1540.03,"act":10,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":384,"name":"Дзюбокко","t":1797181849085,"sale":1277,"ref":1433,"profit":12.7,"roi":0.99,"bo":6,"so":3,"buy":1112,"act":3,"liq":50,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
