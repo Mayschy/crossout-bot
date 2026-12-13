@@ -3855,3 +3855,4 @@
 {"id":536,"name":"Мясорубка","t":1797165652190,"sale":284,"ref":328.65,"profit":11.78,"roi":4.15,"bo":19,"so":21,"buy":276.01,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":56,"name":"Омнибокс","t":1797166245426,"sale":335.01,"ref":399.28,"profit":24.34,"roi":7.27,"bo":7,"so":9,"buy":330,"act":6,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":635,"name":"Колесо багги (пов.)","t":1797171736893,"sale":164.56,"ref":206.69,"profit":21.46,"roi":13.04,"bo":21,"so":19,"buy":164.02,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":704,"name":"Хранилище чертежей","t":1797172851404,"sale":151.01,"ref":184.67,"profit":15.19,"roi":10.06,"bo":31,"so":33,"buy":150,"act":9,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
