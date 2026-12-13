@@ -3890,3 +3890,6 @@
 {"id":3780,"name":"Буран (тюн.) (заготовка)","t":1797201066404,"sale":109,"ref":133.17,"profit":10.85,"roi":9.96,"bo":13,"so":23,"buy":108,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":1388,"name":"Северная сказка","t":1797202879217,"sale":106.6,"ref":138.99,"profit":18.49,"roi":17.35,"bo":0,"so":4,"buy":0,"act":1,"liq":10,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":1316,"name":"Дыхание тьмы","t":1797202879217,"sale":48.59,"ref":68.69,"profit":13.23,"roi":27.23,"bo":1,"so":3,"buy":11.8,"act":1,"liq":25,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":324,"name":"Буран","t":1797203448126,"sale":794,"ref":900,"profit":16,"roi":2.02,"bo":2,"so":13,"buy":750,"act":5,"liq":45,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":1088,"name":"Красная Луна","t":1797203448126,"sale":38.27,"ref":55.97,"profit":12.1,"roi":31.63,"bo":0,"so":9,"buy":0,"act":1,"liq":10,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":1314,"name":"Лазурный дракон","t":1797203448126,"sale":50.36,"ref":68.92,"profit":11.67,"roi":23.17,"bo":0,"so":3,"buy":0,"act":2,"liq":10,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
