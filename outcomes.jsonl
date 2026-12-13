@@ -31698,3 +31698,8 @@
 {"id":233,"t":1797192078560,"h":120,"at":1797199200000,"s":222,"b":0,"so":6,"bo":0,"ask":-22.2,"instant":null,"taken":false,"shadow":true,"roi":-10,"capital":222,"late":false}
 {"id":300,"t":1797197470541,"h":20,"at":1797198600000,"s":259.96,"b":223.09,"so":48,"bo":7,"ask":10.86,"instant":-22.32,"taken":true,"shadow":true,"roi":4.87,"capital":223.1,"late":false}
 {"id":300,"t":1797197470541,"h":30,"at":1797199200000,"s":259.96,"b":223.09,"so":48,"bo":7,"ask":10.86,"instant":-22.32,"taken":true,"shadow":true,"roi":4.87,"capital":223.1,"late":false}
+{"id":337,"t":1797192079086,"h":120,"at":1797199200000,"s":1900,"b":1701,"so":34,"bo":8,"ask":7.1,"instant":-172,"taken":true,"shadow":false,"roi":0.42,"capital":1702.9,"late":false}
+{"id":295,"t":1797192080534,"h":120,"at":1797199200000,"s":879,"b":800,"so":38,"bo":40,"ask":11.1,"instant":-60,"taken":true,"shadow":false,"roi":1.42,"capital":780,"late":false}
+{"id":496,"t":1797195686392,"h":60,"at":1797199200000,"s":418.5,"b":325.22,"so":19,"bo":5,"ask":51.34,"instant":-32.61,"taken":true,"shadow":false,"roi":15.78,"capital":325.31,"late":false}
+{"id":561,"t":1797195685442,"h":60,"at":1797199200000,"s":776.97,"b":640.03,"so":13,"bo":5,"ask":24.27,"instant":-98.97,"taken":true,"shadow":true,"roi":3.6,"capital":675,"late":false}
+{"id":168,"t":1797195685442,"h":60,"at":1797199200000,"s":137.87,"b":0,"so":54,"bo":0,"ask":10.91,"instant":null,"taken":true,"shadow":true,"roi":9.64,"capital":113.17,"late":false}
