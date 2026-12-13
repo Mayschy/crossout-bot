@@ -31271,3 +31271,11 @@
 {"id":1288,"t":1797151245312,"h":120,"at":1797158400000,"s":42.27,"b":25,"so":1,"bo":3,"ask":11.93,"instant":-3.61,"taken":true,"shadow":true,"roi":45.7,"capital":26.11,"late":false}
 {"id":531,"t":1797154846513,"h":60,"at":1797158400000,"s":78.77,"b":0,"so":7,"bo":0,"ask":-7.88,"instant":null,"taken":false,"shadow":true,"roi":-10,"capital":78.77,"late":false}
 {"id":646,"t":1797157245668,"h":20,"at":1797158400000,"s":279.99,"b":235,"so":23,"bo":45,"ask":11.84,"instant":-28.65,"taken":true,"shadow":true,"roi":4.93,"capital":240.15,"late":false}
+{"id":462,"t":1797151847607,"h":120,"at":1797159000000,"s":339.69,"b":263.37,"so":14,"bo":10,"ask":39.44,"instant":-29.25,"taken":true,"shadow":false,"roi":14.81,"capital":266.28,"late":false}
+{"id":34,"t":1797157246409,"h":30,"at":1797159000000,"s":2120,"b":1616.25,"so":7,"bo":9,"ask":144,"instant":-309.38,"taken":true,"shadow":false,"roi":8.16,"capital":1764,"late":false}
+{"id":332,"t":1797157873812,"h":20,"at":1797159000000,"s":2028.99,"b":1667,"so":13,"bo":8,"ask":76.09,"instant":-249.7,"taken":true,"shadow":false,"roi":4.35,"capital":1750,"late":false}
+{"id":332,"t":1797157873812,"h":30,"at":1797159600000,"s":2028.98,"b":1667,"so":14,"bo":8,"ask":76.08,"instant":-249.7,"taken":true,"shadow":false,"roi":4.35,"capital":1750,"late":false}
+{"id":541,"t":1797155445281,"h":60,"at":1797159000000,"s":37.35,"b":22.61,"so":14,"bo":2,"ask":7.22,"instant":-6.05,"taken":true,"shadow":true,"roi":27.33,"capital":26.4,"late":false}
+{"id":1297,"t":1797156077004,"h":60,"at":1797159600000,"s":30.84,"b":0,"so":9,"bo":0,"ask":-3.08,"instant":null,"taken":false,"shadow":true,"roi":-10,"capital":30.84,"late":false}
+{"id":646,"t":1797157245668,"h":30,"at":1797159000000,"s":279.99,"b":235,"so":23,"bo":45,"ask":11.84,"instant":-28.65,"taken":true,"shadow":true,"roi":4.93,"capital":240.15,"late":false}
+{"id":1288,"t":1797159044850,"h":10,"at":1797159600000,"s":25.01,"b":25,"so":2,"bo":3,"ask":-2.5,"instant":-2.51,"taken":false,"shadow":true,"roi":-10,"capital":25.01,"late":false}
