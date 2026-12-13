@@ -3820,3 +3820,5 @@
 {"id":606,"name":"Титан (пов.)","t":1797136847440,"sale":191.28,"ref":236.45,"profit":21.53,"roi":11.25,"bo":2,"so":33,"buy":182.16,"act":2,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":3784,"name":"Атлас","t":1797136847440,"sale":2500,"ref":2799.82,"profit":19.84,"roi":0.79,"bo":2,"so":13,"buy":2391.02,"act":1,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":1165,"name":"Рампа с платформой 6×12×3","t":1797137448014,"sale":15.25,"ref":39,"profit":19.85,"roi":130.16,"bo":0,"so":24,"buy":0,"act":7,"liq":25,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":93,"name":"Онгаку","t":1797139860366,"sale":204.22,"ref":248.98,"profit":19.86,"roi":9.73,"bo":0,"so":14,"buy":0,"act":3,"liq":20,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":9,"name":"Джаннаби","t":1797139860366,"sale":300.02,"ref":349.95,"profit":14.94,"roi":4.98,"bo":5,"so":23,"buy":300.01,"act":3,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
