@@ -3834,3 +3834,4 @@
 {"id":371,"name":"Синтез","t":1797147065172,"sale":76.3,"ref":99.98,"profit":13.68,"roi":17.93,"bo":0,"so":22,"buy":0,"act":3,"liq":20,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":484,"name":"ЭУ-1 Заряд","t":1797147065172,"sale":93.03,"ref":116.8,"profit":12.09,"roi":13,"bo":1,"so":24,"buy":92,"act":4,"liq":45,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":271,"name":"АП43 Рапира","t":1797147065172,"sale":20.43,"ref":34.05,"profit":10.21,"roi":50,"bo":6,"so":22,"buy":20.26,"act":9,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":506,"name":"Максвелл","t":1797149449387,"sale":99,"ref":121.16,"profit":10.04,"roi":10.15,"bo":3,"so":28,"buy":91.03,"act":8,"liq":55,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
