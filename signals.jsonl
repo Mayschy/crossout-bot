@@ -2470,3 +2470,5 @@
 {"id":94,"name":"Зов свободы","t":1797193867782,"sale":223.95,"ref":285,"profit":32.55,"roi":14.53,"bo":1,"so":2,"buy":221.7,"act":1,"liq":35,"med":null,"below":null,"gone":null,"dem":null}
 {"id":496,"name":"СВ-2 Буревестник","t":1797195686392,"sale":325.31,"ref":418.97,"profit":51.76,"roi":15.91,"bo":5,"so":17,"buy":325.22,"act":3,"liq":60,"med":null,"below":null,"gone":null,"dem":null}
 {"id":52,"name":"Грифон","t":1797197471611,"sale":1875.01,"ref":2222.08,"profit":124.86,"roi":6.66,"bo":4,"so":11,"buy":1875,"act":2,"liq":50,"med":null,"below":null,"gone":null,"dem":null}
+{"id":259,"name":"Компилятор","t":1797202879711,"sale":3201.01,"ref":3712.43,"profit":140.18,"roi":4.38,"bo":6,"so":15,"buy":3201,"act":6,"liq":70,"med":null,"below":null,"gone":null,"dem":null}
+{"id":689,"name":"Контейнер разведчика","t":1797202881149,"sale":359.13,"ref":429.9,"profit":27.78,"roi":7.74,"bo":15,"so":72,"buy":355.01,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null}
