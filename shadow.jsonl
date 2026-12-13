@@ -3849,3 +3849,6 @@
 {"id":541,"name":"СП-1 Горизонт","t":1797160846980,"sale":22.19,"ref":37.35,"profit":11.43,"roi":51.49,"bo":0,"so":23,"buy":0,"act":7,"liq":25,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":704,"name":"Хранилище чертежей","t":1797161462794,"sale":156,"ref":184.67,"profit":10.2,"roi":6.54,"bo":35,"so":35,"buy":154,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":1105,"name":"Белое солнце","t":1797162047199,"sale":83.16,"ref":107.2,"profit":13.32,"roi":16.02,"bo":0,"so":4,"buy":0,"act":2,"liq":10,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":24,"name":"Инферно","t":1797163279673,"sale":939,"ref":1067,"profit":21.3,"roi":2.27,"bo":10,"so":20,"buy":880.1,"act":9,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":444,"name":"МН-Л 200","t":1797163279673,"sale":359.99,"ref":422.98,"profit":20.69,"roi":5.75,"bo":23,"so":62,"buy":356.67,"act":8,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":578,"name":"Гусеница укрепленная","t":1797163279673,"sale":132.03,"ref":163.3,"profit":14.94,"roi":11.32,"bo":18,"so":51,"buy":132.02,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
