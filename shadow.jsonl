@@ -3826,3 +3826,5 @@
 {"id":40,"name":"Пилигрим","t":1797142248601,"sale":88.83,"ref":114.34,"profit":14.08,"roi":15.85,"bo":6,"so":24,"buy":87.77,"act":4,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":486,"name":"Ампер","t":1797142248601,"sale":69.66,"ref":92.29,"profit":13.4,"roi":19.24,"bo":0,"so":20,"buy":0,"act":5,"liq":20,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":605,"name":"Титан","t":1797143465815,"sale":95.34,"ref":117.98,"profit":10.84,"roi":11.37,"bo":6,"so":10,"buy":95.05,"act":3,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":335,"name":"Триггер","t":1797144645879,"sale":187.69,"ref":221.98,"profit":12.09,"roi":6.44,"bo":10,"so":18,"buy":185.01,"act":1,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":44,"name":"Агрессор","t":1797144645879,"sale":350,"ref":400,"profit":10,"roi":2.86,"bo":4,"so":11,"buy":342,"act":4,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
