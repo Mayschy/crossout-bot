@@ -32001,3 +32001,11 @@
 {"id":488,"t":1797249684153,"h":20,"at":1797250800000,"s":4680,"b":4100,"so":23,"bo":5,"ask":12,"instant":-510,"taken":true,"shadow":true,"roi":0.29,"capital":4200,"late":false}
 {"id":1377,"t":1797249684153,"h":20,"at":1797250800000,"s":792.8,"b":666,"so":5,"bo":5,"ask":13.52,"instant":-100.6,"taken":true,"shadow":true,"roi":1.93,"capital":700,"late":false}
 {"id":116,"t":1797249684153,"h":20,"at":1797250800000,"s":60,"b":41.19,"so":11,"bo":1,"ask":12,"instant":-4.93,"taken":true,"shadow":true,"roi":28.57,"capital":42,"late":false}
+{"id":324,"t":1797247867448,"h":60,"at":1797251400000,"s":899.86,"b":734,"so":13,"bo":5,"ask":74.8,"instant":-74.47,"taken":true,"shadow":false,"roi":10.18,"capital":735.07,"late":false}
+{"id":3744,"t":1797248448522,"h":60,"at":1797252000000,"s":2827.07,"b":2271.2,"so":13,"bo":1,"ask":96.36,"instant":-403.92,"taken":true,"shadow":false,"roi":3.94,"capital":2448,"late":false}
+{"id":3784,"t":1797249691415,"h":30,"at":1797251400000,"s":2669.97,"b":2189.28,"so":11,"bo":1,"ask":102.96,"instant":-329.66,"taken":true,"shadow":false,"roi":4.48,"capital":2300.01,"late":false}
+{"id":704,"t":1797248447702,"h":60,"at":1797252000000,"s":179,"b":143.6,"so":37,"bo":42,"ask":16.1,"instant":-15.76,"taken":true,"shadow":true,"roi":11.1,"capital":145,"late":false}
+{"id":536,"t":1797248447702,"h":60,"at":1797252000000,"s":295.99,"b":273.34,"so":13,"bo":23,"ask":-29.6,"instant":-49.98,"taken":false,"shadow":true,"roi":-10,"capital":295.99,"late":false}
+{"id":488,"t":1797249684153,"h":30,"at":1797251400000,"s":4679.99,"b":4100,"so":24,"bo":5,"ask":11.99,"instant":-510,"taken":true,"shadow":true,"roi":0.29,"capital":4200,"late":false}
+{"id":1377,"t":1797249684153,"h":30,"at":1797251400000,"s":792.8,"b":666,"so":5,"bo":5,"ask":13.52,"instant":-100.6,"taken":true,"shadow":true,"roi":1.93,"capital":700,"late":false}
+{"id":116,"t":1797249684153,"h":30,"at":1797251400000,"s":60,"b":41.19,"so":11,"bo":1,"ask":12,"instant":-4.93,"taken":true,"shadow":true,"roi":28.57,"capital":42,"late":false}
