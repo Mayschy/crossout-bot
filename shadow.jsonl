@@ -3949,3 +3949,4 @@
 {"id":1161,"name":"Большая рампа 6×30×15","t":1797273647478,"sale":34.59,"ref":57.66,"profit":17.3,"roi":50.03,"bo":5,"so":5,"buy":34.57,"act":1,"liq":50,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":1153,"name":"Квадратная платформа 12×12×6","t":1797273647478,"sale":18.93,"ref":33.33,"profit":11.07,"roi":58.46,"bo":0,"so":22,"buy":0,"act":2,"liq":10,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":494,"name":"НВ-2 Клён","t":1797275449485,"sale":549.99,"ref":629.99,"profit":17,"roi":3.09,"bo":7,"so":18,"buy":530.04,"act":6,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":465,"name":"Счетчик урона","t":1797276049463,"sale":248.94,"ref":289,"profit":11.16,"roi":4.48,"bo":0,"so":26,"buy":0,"act":2,"liq":10,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
