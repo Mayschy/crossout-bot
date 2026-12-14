@@ -3916,3 +3916,5 @@
 {"id":440,"name":"Фламинго","t":1797239456560,"sale":87.78,"ref":111.11,"profit":12.22,"roi":13.92,"bo":1,"so":24,"buy":87.48,"act":6,"liq":55,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":1301,"name":"Темное золото","t":1797241252734,"sale":112.39,"ref":152.08,"profit":24.48,"roi":21.78,"bo":2,"so":4,"buy":109.13,"act":2,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":464,"name":"Коготь","t":1797247248525,"sale":93.96,"ref":120.66,"profit":14.63,"roi":15.57,"bo":23,"so":9,"buy":90.78,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":704,"name":"Хранилище чертежей","t":1797248447702,"sale":145,"ref":179.99,"profit":16.99,"roi":11.72,"bo":50,"so":35,"buy":144.22,"act":9,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":536,"name":"Мясорубка","t":1797248447702,"sale":295.99,"ref":340,"profit":10.01,"roi":3.38,"bo":27,"so":14,"buy":273.34,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
