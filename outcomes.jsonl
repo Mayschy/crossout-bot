@@ -32194,3 +32194,11 @@
 {"id":653,"t":1797270649078,"h":10,"at":1797271200000,"s":91.8,"b":0,"so":2,"bo":0,"ask":-9.18,"instant":null,"taken":false,"shadow":true,"roi":-10,"capital":91.8,"late":false}
 {"id":605,"t":1797270649078,"h":10,"at":1797271200000,"s":116.22,"b":92.13,"so":3,"bo":3,"ask":9.6,"instant":-12.08,"taken":true,"shadow":true,"roi":10.1,"capital":95,"late":false}
 {"id":616,"t":1797270649078,"h":10,"at":1797271200000,"s":180.01,"b":180,"so":15,"bo":10,"ask":-18,"instant":-18.01,"taken":false,"shadow":true,"roi":-10,"capital":180.01,"late":false}
+{"id":280,"t":1797267698581,"h":60,"at":1797271200000,"s":355,"b":279.86,"so":11,"bo":4,"ask":39.5,"instant":-28.13,"taken":true,"shadow":false,"roi":14.11,"capital":280,"late":false}
+{"id":3764,"t":1797270649817,"h":20,"at":1797271800000,"s":450.33,"b":423,"so":14,"bo":7,"ask":-18.03,"instant":-42.63,"taken":true,"shadow":false,"roi":-4.26,"capital":423.33,"late":false}
+{"id":485,"t":1797264089150,"h":120,"at":1797271200000,"s":884.87,"b":763,"so":31,"bo":20,"ask":15.6,"instant":-94.08,"taken":true,"shadow":true,"roi":2,"capital":780.78,"late":false}
+{"id":631,"t":1797264089150,"h":120,"at":1797271200000,"s":214.85,"b":181.01,"so":35,"bo":26,"ask":12.36,"instant":-18.1,"taken":true,"shadow":true,"roi":6.83,"capital":181.01,"late":false}
+{"id":335,"t":1797270047762,"h":30,"at":1797271800000,"s":200,"b":190.01,"so":4,"bo":12,"ask":-20,"instant":-28.99,"taken":false,"shadow":true,"roi":-10,"capital":200,"late":false}
+{"id":653,"t":1797270649078,"h":20,"at":1797271800000,"s":91.8,"b":0,"so":2,"bo":0,"ask":-9.18,"instant":null,"taken":false,"shadow":true,"roi":-10,"capital":91.8,"late":false}
+{"id":605,"t":1797270649078,"h":20,"at":1797271800000,"s":116.22,"b":92.13,"so":3,"bo":3,"ask":9.6,"instant":-12.08,"taken":true,"shadow":true,"roi":10.1,"capital":95,"late":false}
+{"id":616,"t":1797270649078,"h":20,"at":1797271800000,"s":211.47,"b":180,"so":13,"bo":9,"ask":10.31,"instant":-18.01,"taken":true,"shadow":true,"roi":5.73,"capital":180.01,"late":false}
