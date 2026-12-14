@@ -3939,3 +3939,6 @@
 {"id":293,"name":"Шкуродер","t":1797265253778,"sale":209.4,"ref":245,"profit":11.1,"roi":5.3,"bo":6,"so":19,"buy":209.37,"act":8,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":482,"name":"Мигалка","t":1797268252570,"sale":229.2,"ref":281.97,"profit":24.57,"roi":10.72,"bo":1,"so":4,"buy":206.58,"act":1,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":335,"name":"Триггер","t":1797270047762,"sale":200,"ref":234.12,"profit":10.71,"roi":5.35,"bo":12,"so":4,"buy":190.01,"act":2,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":653,"name":"Парящая душа","t":1797270649078,"sale":91.8,"ref":117.85,"profit":14.27,"roi":15.54,"bo":0,"so":2,"buy":0,"act":1,"liq":10,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":605,"name":"Титан","t":1797270649078,"sale":95,"ref":118.76,"profit":11.88,"roi":12.51,"bo":3,"so":5,"buy":92.13,"act":3,"liq":45,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":616,"name":"Гренадер","t":1797270649078,"sale":180.01,"ref":211.48,"profit":10.32,"roi":5.73,"bo":10,"so":14,"buy":180,"act":2,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
