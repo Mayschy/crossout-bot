@@ -3918,3 +3918,6 @@
 {"id":464,"name":"Коготь","t":1797247248525,"sale":93.96,"ref":120.66,"profit":14.63,"roi":15.57,"bo":23,"so":9,"buy":90.78,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":704,"name":"Хранилище чертежей","t":1797248447702,"sale":145,"ref":179.99,"profit":16.99,"roi":11.72,"bo":50,"so":35,"buy":144.22,"act":9,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":536,"name":"Мясорубка","t":1797248447702,"sale":295.99,"ref":340,"profit":10.01,"roi":3.38,"bo":27,"so":14,"buy":273.34,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":488,"name":"Тор-6С","t":1797249684153,"sale":4200,"ref":4690,"profit":21,"roi":0.5,"bo":5,"so":23,"buy":4100,"act":5,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":1377,"name":"Отблеск севера","t":1797249684153,"sale":700,"ref":792.8,"profit":13.52,"roi":1.93,"bo":5,"so":6,"buy":666,"act":4,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":116,"name":"«Че такой серьезный?»","t":1797249684153,"sale":42,"ref":60,"profit":12,"roi":28.57,"bo":1,"so":12,"buy":41.19,"act":1,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
