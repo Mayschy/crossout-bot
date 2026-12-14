@@ -3962,3 +3962,4 @@
 {"id":115,"name":"«Из лесу, вестимо»","t":1797287466994,"sale":235.45,"ref":282.7,"profit":18.98,"roi":8.06,"bo":4,"so":2,"buy":216.66,"act":2,"liq":50,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":1208,"name":"Автокатапульта","t":1797287466994,"sale":27.19,"ref":42.95,"profit":11.46,"roi":42.17,"bo":2,"so":10,"buy":25.02,"act":3,"liq":45,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":321,"name":"Мельник","t":1797288046886,"sale":385,"ref":439.66,"profit":10.69,"roi":2.78,"bo":19,"so":15,"buy":355.52,"act":9,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":457,"name":"Снабжение","t":1797290445584,"sale":79.11,"ref":99.64,"profit":10.57,"roi":13.36,"bo":6,"so":20,"buy":79,"act":5,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
