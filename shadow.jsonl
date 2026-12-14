@@ -3934,3 +3934,5 @@
 {"id":292,"name":"ПТУР Кларнет-С","t":1797260490148,"sale":335,"ref":387.98,"profit":14.18,"roi":4.23,"bo":9,"so":10,"buy":300.04,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":379,"name":"Гравастар","t":1797262270371,"sale":357.05,"ref":424,"profit":24.55,"roi":6.88,"bo":6,"so":26,"buy":357.04,"act":4,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":630,"name":"Бигфут","t":1797263448852,"sale":115.4,"ref":139.95,"profit":10.55,"roi":9.15,"bo":6,"so":65,"buy":115.37,"act":6,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":485,"name":"Бутстрэп","t":1797264089150,"sale":780.78,"ref":890,"profit":20.22,"roi":2.59,"bo":21,"so":30,"buy":762.01,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":631,"name":"Бигфут (пов.)","t":1797264089150,"sale":181.01,"ref":214.89,"profit":12.39,"roi":6.85,"bo":28,"so":45,"buy":181,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
