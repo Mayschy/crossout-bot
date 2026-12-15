@@ -3965,3 +3965,4 @@
 {"id":457,"name":"Снабжение","t":1797290445584,"sale":79.11,"ref":99.64,"profit":10.57,"roi":13.36,"bo":6,"so":20,"buy":79,"act":5,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":68,"name":"Огнёвка","t":1797295248503,"sale":80.21,"ref":101.1,"profit":10.78,"roi":13.44,"bo":8,"so":18,"buy":79,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":19,"name":"Ермак","t":1797296483091,"sale":253,"ref":308.82,"profit":24.94,"roi":9.86,"bo":11,"so":16,"buy":252.07,"act":2,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":321,"name":"Мельник","t":1797297049764,"sale":355.62,"ref":410,"profit":13.38,"roi":3.76,"bo":33,"so":16,"buy":355.6,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
