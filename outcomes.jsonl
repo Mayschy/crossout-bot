@@ -32900,3 +32900,11 @@
 {"id":430,"t":1797364237097,"h":20,"at":1797365400000,"s":120,"b":118.01,"so":21,"bo":5,"ask":-12,"instant":-13.79,"taken":false,"shadow":true,"roi":-10,"capital":120,"late":false}
 {"id":569,"t":1797364237097,"h":20,"at":1797365400000,"s":118.96,"b":96.05,"so":24,"bo":6,"ask":10.85,"instant":-9.77,"taken":true,"shadow":true,"roi":11.28,"capital":96.21,"late":false}
 {"id":3763,"t":1797361844918,"h":60,"at":1797365400000,"s":580.99,"b":440,"so":55,"bo":27,"ask":26.86,"instant":-100.03,"taken":true,"shadow":false,"roi":5.42,"capital":496.03,"late":false}
+{"id":439,"t":1797366034863,"h":10,"at":1797366600000,"s":860,"b":810,"so":27,"bo":36,"ask":-36.02,"instant":-81.02,"taken":true,"shadow":false,"roi":-4.45,"capital":810.02,"late":false}
+{"id":615,"t":1797358836954,"h":120,"at":1797366000000,"s":116.92,"b":90.76,"so":28,"bo":4,"ask":14.48,"instant":-9.07,"taken":true,"shadow":true,"roi":15.95,"capital":90.75,"late":false}
+{"id":578,"t":1797358836954,"h":120,"at":1797366000000,"s":156.99,"b":133.02,"so":26,"bo":37,"ask":8.29,"instant":-13.28,"taken":true,"shadow":true,"roi":6.23,"capital":133,"late":false}
+{"id":113,"t":1797362443521,"h":60,"at":1797366000000,"s":192.96,"b":0,"so":46,"bo":0,"ask":21.67,"instant":null,"taken":true,"shadow":true,"roi":14.26,"capital":151.99,"late":false}
+{"id":430,"t":1797364237097,"h":30,"at":1797366000000,"s":151.18,"b":118.5,"so":20,"bo":7,"ask":16.06,"instant":-13.35,"taken":true,"shadow":true,"roi":13.39,"capital":120,"late":false}
+{"id":569,"t":1797364237097,"h":30,"at":1797366000000,"s":118.94,"b":96.05,"so":29,"bo":6,"ask":10.84,"instant":-9.77,"taken":true,"shadow":true,"roi":11.26,"capital":96.21,"late":false}
+{"id":1461,"t":1797366034177,"h":10,"at":1797366600000,"s":69.16,"b":65.67,"so":2,"bo":1,"ask":-6.92,"instant":-10.06,"taken":false,"shadow":true,"roi":-10,"capital":69.16,"late":false}
+{"id":495,"t":1797366034177,"h":10,"at":1797366600000,"s":114.5,"b":89.55,"so":7,"bo":9,"ask":12.96,"instant":-9.5,"taken":true,"shadow":true,"roi":14.39,"capital":90.09,"late":false}
