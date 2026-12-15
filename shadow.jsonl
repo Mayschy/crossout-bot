@@ -3998,3 +3998,5 @@
 {"id":419,"name":"Пламя","t":1797340836485,"sale":346.35,"ref":410.5,"profit":23.1,"roi":6.67,"bo":13,"so":79,"buy":346.34,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":317,"name":"Дамка","t":1797340836485,"sale":1510,"ref":1691.99,"profit":12.79,"roi":0.85,"bo":12,"so":7,"buy":1422.01,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":704,"name":"Хранилище чертежей","t":1797341449861,"sale":146,"ref":179.96,"profit":15.96,"roi":10.93,"bo":61,"so":20,"buy":144.14,"act":9,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":172,"name":"Зимутка","t":1797342036437,"sale":160,"ref":195.56,"profit":16,"roi":10,"bo":18,"so":3,"buy":151.03,"act":3,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":254,"name":"ЗИС-33 Верзила","t":1797342036437,"sale":80.28,"ref":104.02,"profit":13.34,"roi":16.61,"bo":4,"so":4,"buy":77.08,"act":7,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
