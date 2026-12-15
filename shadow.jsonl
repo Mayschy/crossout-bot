@@ -3995,3 +3995,5 @@
 {"id":410,"name":"Машины судного дня","t":1797339660424,"sale":40.41,"ref":57.94,"profit":11.74,"roi":29.04,"bo":0,"so":14,"buy":0,"act":1,"liq":10,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":354,"name":"Фафнир","t":1797339660424,"sale":190.23,"ref":223,"profit":10.47,"roi":5.5,"bo":17,"so":5,"buy":190.02,"act":3,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":196,"name":"Двойной выхлоп","t":1797340245339,"sale":200.04,"ref":234.24,"profit":10.78,"roi":5.39,"bo":10,"so":8,"buy":200,"act":3,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":419,"name":"Пламя","t":1797340836485,"sale":346.35,"ref":410.5,"profit":23.1,"roi":6.67,"bo":13,"so":79,"buy":346.34,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":317,"name":"Дамка","t":1797340836485,"sale":1510,"ref":1691.99,"profit":12.79,"roi":0.85,"bo":12,"so":7,"buy":1422.01,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
