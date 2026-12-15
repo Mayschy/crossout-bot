@@ -4001,3 +4001,5 @@
 {"id":172,"name":"Зимутка","t":1797342036437,"sale":160,"ref":195.56,"profit":16,"roi":10,"bo":18,"so":3,"buy":151.03,"act":3,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":254,"name":"ЗИС-33 Верзила","t":1797342036437,"sale":80.28,"ref":104.02,"profit":13.34,"roi":16.61,"bo":4,"so":4,"buy":77.08,"act":7,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":625,"name":"Затворник (пов.)","t":1797342635124,"sale":166.14,"ref":197.29,"profit":11.42,"roi":6.87,"bo":25,"so":21,"buy":154.02,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":487,"name":"Газген","t":1797343267998,"sale":329,"ref":389.99,"profit":21.99,"roi":6.68,"bo":16,"so":16,"buy":328.3,"act":11,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":496,"name":"СВ-2 Буревестник","t":1797343267998,"sale":329,"ref":389.41,"profit":21.47,"roi":6.53,"bo":1,"so":21,"buy":321.5,"act":4,"liq":45,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
