@@ -3986,3 +3986,5 @@
 {"id":605,"name":"Титан","t":1797323465914,"sale":90.62,"ref":113.38,"profit":11.42,"roi":12.6,"bo":2,"so":1,"buy":90.5,"act":1,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":236,"name":"Блок питания","t":1797324634032,"sale":232.54,"ref":279.97,"profit":19.43,"roi":8.36,"bo":0,"so":50,"buy":0,"act":3,"liq":20,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":419,"name":"Пламя","t":1797325844648,"sale":355,"ref":410.56,"profit":14.5,"roi":4.09,"bo":18,"so":78,"buy":353.19,"act":8,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":254,"name":"ЗИС-33 Верзила","t":1797326440194,"sale":77.08,"ref":98.68,"profit":11.73,"roi":15.22,"bo":5,"so":17,"buy":76.55,"act":6,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":619,"name":"Омни","t":1797326440194,"sale":200.16,"ref":233.95,"profit":10.4,"roi":5.19,"bo":28,"so":33,"buy":200.06,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
