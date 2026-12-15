@@ -3977,3 +3977,5 @@
 {"id":363,"name":"П-37 Шило","t":1797316266505,"sale":108.03,"ref":135,"profit":13.47,"roi":12.47,"bo":16,"so":7,"buy":108.01,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":264,"name":"АП72 Вихрь","t":1797316843846,"sale":275.07,"ref":333.3,"profit":24.9,"roi":9.05,"bo":19,"so":24,"buy":275.06,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":433,"name":"Ланселот","t":1797316843846,"sale":250,"ref":298.97,"profit":19.07,"roi":7.63,"bo":32,"so":14,"buy":249.22,"act":3,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":339,"name":"Корво","t":1797317454491,"sale":248.21,"ref":299.96,"profit":21.75,"roi":8.76,"bo":6,"so":11,"buy":246.08,"act":2,"liq":50,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":605,"name":"Титан","t":1797317454491,"sale":90.62,"ref":113.38,"profit":11.42,"roi":12.6,"bo":2,"so":3,"buy":90.5,"act":1,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
