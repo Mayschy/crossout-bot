@@ -4032,3 +4032,5 @@
 {"id":615,"name":"Прихвостень","t":1797358836954,"sale":90.75,"ref":119.99,"profit":17.24,"roi":19,"bo":3,"so":22,"buy":89.52,"act":4,"liq":45,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":578,"name":"Гусеница укрепленная","t":1797358836954,"sale":133,"ref":163.69,"profit":14.32,"roi":10.77,"bo":24,"so":43,"buy":132.12,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":421,"name":"Тромбон","t":1797360042451,"sale":550,"ref":630,"profit":17,"roi":3.09,"bo":28,"so":39,"buy":541,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":117,"name":"КА-2 Маховик","t":1797361261668,"sale":150,"ref":186.45,"profit":17.81,"roi":11.87,"bo":10,"so":25,"buy":146.03,"act":9,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":326,"name":"Вальс","t":1797361261668,"sale":1400,"ref":1573,"profit":15.7,"roi":1.12,"bo":5,"so":17,"buy":1380.01,"act":6,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
