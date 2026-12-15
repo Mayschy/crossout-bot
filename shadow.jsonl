@@ -4037,3 +4037,5 @@
 {"id":113,"name":"Терзатель","t":1797362443521,"sale":151.99,"ref":193,"profit":21.71,"roi":14.28,"bo":0,"so":51,"buy":0,"act":3,"liq":20,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":93,"name":"Онгаку","t":1797363054087,"sale":210,"ref":248.99,"profit":14.09,"roi":6.71,"bo":3,"so":5,"buy":205.01,"act":4,"liq":45,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":484,"name":"ЭУ-1 Заряд","t":1797363054087,"sale":95,"ref":118.96,"profit":12.06,"roi":12.7,"bo":4,"so":4,"buy":90.29,"act":7,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":430,"name":"Запал","t":1797364237097,"sale":120,"ref":151.18,"profit":16.06,"roi":13.39,"bo":6,"so":21,"buy":118.01,"act":8,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":569,"name":"Окулус VI","t":1797364237097,"sale":96.21,"ref":119,"profit":10.89,"roi":11.32,"bo":6,"so":26,"buy":96.05,"act":4,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
