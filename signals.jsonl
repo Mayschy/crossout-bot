@@ -2548,3 +2548,5 @@
 {"id":317,"name":"Дамка","t":1797353441328,"sale":1450,"ref":1799,"profit":169.1,"roi":11.66,"bo":11,"so":5,"buy":1423,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null}
 {"id":190,"name":"Пегас","t":1797354638706,"sale":5000,"ref":5618.61,"profit":56.75,"roi":1.13,"bo":5,"so":4,"buy":4501.01,"act":1,"liq":50,"med":null,"below":null,"gone":null,"dem":null}
 {"id":420,"name":"Гнездо","t":1797355243565,"sale":369,"ref":441.76,"profit":28.58,"roi":7.75,"bo":18,"so":8,"buy":368,"act":10,"liq":80,"med":null,"below":null,"gone":null,"dem":null}
+{"id":1054,"name":"Шаблон: Шахматы","t":1797355852475,"sale":12222,"ref":13799.99,"profit":197.99,"roi":1.62,"bo":3,"so":3,"buy":9100,"act":2,"liq":25,"med":null,"below":null,"gone":null,"dem":null}
+{"id":1062,"name":"Материал: Золото","t":1797355853884,"sale":800,"ref":929.99,"profit":36.99,"roi":4.62,"bo":4,"so":6,"buy":720.59,"act":2,"liq":50,"med":null,"below":null,"gone":null,"dem":null}
