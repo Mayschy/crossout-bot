@@ -32501,3 +32501,11 @@
 {"id":619,"t":1797326440194,"h":10,"at":1797327000000,"s":233,"b":200.06,"so":33,"bo":26,"ask":9.54,"instant":-20.11,"taken":true,"shadow":true,"roi":4.77,"capital":200.16,"late":false}
 {"id":569,"t":1797319864289,"h":120,"at":1797327000000,"s":126.67,"b":98.63,"so":12,"bo":12,"ask":15.37,"instant":-9.86,"taken":true,"shadow":true,"roi":15.59,"capital":98.63,"late":false}
 {"id":605,"t":1797323465914,"h":60,"at":1797327000000,"s":110,"b":90.5,"so":4,"bo":2,"ask":8.38,"instant":-9.17,"taken":true,"shadow":true,"roi":9.25,"capital":90.62,"late":false}
+{"id":3785,"t":1797327060762,"h":10,"at":1797327600000,"s":569.99,"b":470,"so":15,"bo":10,"ask":42.99,"instant":-47,"taken":true,"shadow":false,"roi":9.15,"capital":470,"late":false}
+{"id":487,"t":1797320448572,"h":120,"at":1797327600000,"s":394,"b":360,"so":12,"bo":15,"ask":14.6,"instant":-16,"taken":true,"shadow":true,"roi":4.29,"capital":340,"late":false}
+{"id":236,"t":1797324634032,"h":60,"at":1797328200000,"s":279.9,"b":232.54,"so":50,"bo":1,"ask":19.37,"instant":-23.25,"taken":true,"shadow":true,"roi":8.33,"capital":232.54,"late":false}
+{"id":419,"t":1797325844648,"h":30,"at":1797327600000,"s":410.5,"b":346.35,"so":79,"bo":17,"ask":14.45,"instant":-43.28,"taken":true,"shadow":true,"roi":4.07,"capital":355,"late":false}
+{"id":254,"t":1797326440194,"h":20,"at":1797327600000,"s":77.08,"b":76.55,"so":18,"bo":5,"ask":-7.71,"instant":-8.19,"taken":false,"shadow":true,"roi":-10,"capital":77.08,"late":false}
+{"id":254,"t":1797326440194,"h":30,"at":1797328200000,"s":77.08,"b":76.55,"so":18,"bo":5,"ask":-7.71,"instant":-8.19,"taken":false,"shadow":true,"roi":-10,"capital":77.08,"late":false}
+{"id":619,"t":1797326440194,"h":20,"at":1797327600000,"s":233.33,"b":200.05,"so":30,"bo":24,"ask":9.84,"instant":-20.11,"taken":true,"shadow":true,"roi":4.91,"capital":200.16,"late":false}
+{"id":619,"t":1797326440194,"h":30,"at":1797328200000,"s":233.33,"b":201,"so":30,"bo":25,"ask":9.84,"instant":-19.26,"taken":true,"shadow":true,"roi":4.91,"capital":200.16,"late":false}
