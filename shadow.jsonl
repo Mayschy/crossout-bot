@@ -4026,3 +4026,6 @@
 {"id":226,"name":"Надувной Аполлон","t":1797357036123,"sale":270.22,"ref":319,"profit":16.88,"roi":6.25,"bo":1,"so":6,"buy":256.62,"act":1,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":465,"name":"Счетчик урона","t":1797357036123,"sale":236.4,"ref":279,"profit":14.7,"roi":6.22,"bo":1,"so":22,"buy":236.13,"act":2,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":407,"name":"Проблема","t":1797357666871,"sale":51.58,"ref":69.17,"profit":10.67,"roi":20.69,"bo":8,"so":3,"buy":31,"act":2,"liq":50,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":605,"name":"Титан","t":1797358239960,"sale":93.41,"ref":122.77,"profit":17.08,"roi":18.29,"bo":11,"so":6,"buy":91.52,"act":3,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":676,"name":"Зубодробитель","t":1797358239960,"sale":63.09,"ref":84,"profit":12.51,"roi":19.83,"bo":20,"so":8,"buy":61.6,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":3780,"name":"Буран (тюн.) (заготовка)","t":1797358239960,"sale":94.01,"ref":117.23,"profit":11.5,"roi":12.23,"bo":25,"so":19,"buy":94,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
