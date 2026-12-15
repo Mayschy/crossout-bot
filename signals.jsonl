@@ -2524,3 +2524,4 @@
 {"id":1165,"name":"Рампа с платформой 6×12×3","t":1797304856803,"sale":16.78,"ref":64,"profit":40.82,"roi":243.27,"bo":0,"so":35,"buy":0,"act":11,"liq":25,"med":null,"below":null,"gone":null,"dem":null}
 {"id":240,"name":"Забойщик","t":1797309650023,"sale":1474.94,"ref":1674.99,"profit":32.55,"roi":2.21,"bo":8,"so":8,"buy":1360.01,"act":1,"liq":60,"med":null,"below":null,"gone":null,"dem":null}
 {"id":60,"name":"РУН-1А","t":1797312670964,"sale":750,"ref":900,"profit":60,"roi":8,"bo":12,"so":11,"buy":710.02,"act":2,"liq":60,"med":null,"below":null,"gone":null,"dem":null}
+{"id":265,"name":"Смерч","t":1797315642073,"sale":1805.01,"ref":2066,"profit":54.39,"roi":3.01,"bo":12,"so":25,"buy":1805,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null}
