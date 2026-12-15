@@ -3982,3 +3982,4 @@
 {"id":457,"name":"Снабжение","t":1797319252579,"sale":78.52,"ref":99.95,"profit":11.44,"roi":14.56,"bo":5,"so":16,"buy":77.54,"act":6,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":569,"name":"Окулус VI","t":1797319864289,"sale":98.63,"ref":126.72,"profit":15.42,"roi":15.63,"bo":13,"so":5,"buy":98.05,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":487,"name":"Газген","t":1797320448572,"sale":340,"ref":398,"profit":18.2,"roi":5.35,"bo":14,"so":8,"buy":320.03,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":379,"name":"Гравастар","t":1797322250978,"sale":360.01,"ref":415,"profit":13.49,"roi":3.75,"bo":5,"so":19,"buy":360,"act":2,"liq":50,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
