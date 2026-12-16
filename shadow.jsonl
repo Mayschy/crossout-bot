@@ -4053,3 +4053,6 @@
 {"id":363,"name":"П-37 Шило","t":1797400237000,"sale":102.28,"ref":129.97,"profit":14.69,"roi":14.37,"bo":1,"so":16,"buy":101.64,"act":1,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":335,"name":"Триггер","t":1797400861119,"sale":181.87,"ref":222.22,"profit":18.13,"roi":9.97,"bo":1,"so":18,"buy":181.02,"act":1,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":185,"name":"Жесткач","t":1797400861119,"sale":71.11,"ref":94,"profit":13.49,"roi":18.97,"bo":0,"so":21,"buy":0,"act":7,"liq":25,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":556,"name":"Фатум","t":1797402619504,"sale":434.02,"ref":509.99,"profit":24.97,"roi":5.75,"bo":31,"so":25,"buy":434.01,"act":2,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":506,"name":"Максвелл","t":1797402619504,"sale":85.8,"ref":117.04,"profit":19.54,"roi":22.77,"bo":0,"so":14,"buy":0,"act":3,"liq":20,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":612,"name":"Колесо двойное (пов.)","t":1797402619504,"sale":41.38,"ref":58.35,"profit":11.13,"roi":26.91,"bo":2,"so":8,"buy":41,"act":7,"liq":55,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
