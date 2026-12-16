@@ -4085,3 +4085,5 @@
 {"id":430,"name":"Запал","t":1797432039845,"sale":113.42,"ref":144.92,"profit":17.01,"roi":15,"bo":0,"so":28,"buy":0,"act":7,"liq":25,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":518,"name":"Оберег","t":1797432039845,"sale":340,"ref":388.93,"profit":10.04,"roi":2.95,"bo":13,"so":38,"buy":327,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":710,"name":"Расширение склада","t":1797432646739,"sale":249.32,"ref":302.23,"profit":22.69,"roi":9.1,"bo":54,"so":14,"buy":221.02,"act":9,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":65,"name":"Сверчок","t":1797435638853,"sale":350.1,"ref":405.82,"profit":15.14,"roi":4.32,"bo":31,"so":53,"buy":350,"act":10,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":484,"name":"ЭУ-1 Заряд","t":1797435638853,"sale":86.63,"ref":109.68,"profit":12.08,"roi":13.95,"bo":15,"so":25,"buy":86.62,"act":9,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
