@@ -4109,3 +4109,5 @@
 {"id":6,"name":"Мейнфрейм","t":1797454859275,"sale":2970,"ref":3322.83,"profit":20.55,"roi":0.69,"bo":3,"so":14,"buy":2702,"act":4,"liq":45,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":1161,"name":"Большая рампа 6×30×15","t":1797458455501,"sale":31.62,"ref":57.63,"profit":20.25,"roi":64.03,"bo":0,"so":5,"buy":0,"act":2,"liq":10,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":497,"name":"Колибри","t":1797459035795,"sale":372,"ref":440,"profit":24,"roi":6.45,"bo":10,"so":9,"buy":371.02,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":114,"name":"Стартер","t":1797460247871,"sale":825.03,"ref":935,"profit":16.47,"roi":2,"bo":3,"so":33,"buy":782.92,"act":10,"liq":55,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":1165,"name":"Рампа с платформой 6×12×3","t":1797460247871,"sale":50,"ref":67,"profit":10.3,"roi":20.6,"bo":0,"so":69,"buy":0,"act":9,"liq":25,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
