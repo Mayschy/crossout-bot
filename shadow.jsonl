@@ -4049,3 +4049,4 @@
 {"id":1301,"name":"Темное золото","t":1797391844477,"sale":112.46,"ref":152.08,"profit":24.41,"roi":21.71,"bo":0,"so":3,"buy":0,"act":1,"liq":10,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":300,"name":"П-26 Заградитель","t":1797394241945,"sale":208.17,"ref":258.98,"profit":24.91,"roi":11.97,"bo":21,"so":30,"buy":208.16,"act":2,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":276,"name":"Циклон","t":1797396634582,"sale":331.03,"ref":390.98,"profit":20.85,"roi":6.3,"bo":16,"so":5,"buy":331.01,"act":3,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":576,"name":"Гусеница малая","t":1797399041776,"sale":178.6,"ref":222.23,"profit":21.41,"roi":11.99,"bo":32,"so":17,"buy":177.77,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
