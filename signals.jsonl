@@ -2597,3 +2597,5 @@
 {"id":534,"name":"Мучитель","t":1797439250309,"sale":430,"ref":514.3,"profit":32.87,"roi":7.64,"bo":8,"so":6,"buy":395.01,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null}
 {"id":494,"name":"НВ-2 Клён","t":1797442252484,"sale":501.07,"ref":620,"profit":56.93,"roi":11.36,"bo":10,"so":13,"buy":501.05,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null}
 {"id":498,"name":"Импеллер","t":1797442254109,"sale":900,"ref":1060,"profit":54,"roi":6,"bo":11,"so":33,"buy":876.07,"act":10,"liq":80,"med":null,"below":null,"gone":null,"dem":null}
+{"id":32,"name":"Фотон","t":1797448238062,"sale":320.17,"ref":399.95,"profit":39.78,"roi":12.43,"bo":1,"so":30,"buy":315.75,"act":5,"liq":45,"med":null,"below":null,"gone":null,"dem":null}
+{"id":498,"name":"Импеллер","t":1797448239455,"sale":900,"ref":1041.68,"profit":37.51,"roi":4.17,"bo":10,"so":33,"buy":876.07,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null}
