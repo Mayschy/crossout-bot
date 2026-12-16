@@ -4116,3 +4116,4 @@
 {"id":1356,"name":"Золотой тигр","t":1797463235157,"sale":111.11,"ref":135.99,"profit":11.28,"roi":10.15,"bo":0,"so":5,"buy":0,"act":1,"liq":10,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":3763,"name":"МВП Флагман","t":1797463235157,"sale":491.03,"ref":557.99,"profit":11.16,"roi":2.27,"bo":30,"so":28,"buy":490.99,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":236,"name":"Блок питания","t":1797465035836,"sale":230,"ref":276,"profit":18.4,"roi":8,"bo":4,"so":29,"buy":229,"act":3,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":457,"name":"Снабжение","t":1797465519859,"sale":85.06,"ref":106.91,"profit":11.16,"roi":13.12,"bo":26,"so":18,"buy":85,"act":3,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
