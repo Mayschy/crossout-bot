@@ -4105,3 +4105,5 @@
 {"id":1056,"name":"Материал: Хром","t":1797450638882,"sale":508.99,"ref":592.28,"profit":24.06,"roi":4.73,"bo":1,"so":2,"buy":359.66,"act":4,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":172,"name":"Зимутка","t":1797453638019,"sale":169.77,"ref":200,"profit":10.23,"roi":6.03,"bo":12,"so":27,"buy":162,"act":9,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":289,"name":"Дробитель","t":1797454236944,"sale":288.05,"ref":334.45,"profit":12.95,"roi":4.5,"bo":15,"so":30,"buy":288.04,"act":3,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":363,"name":"П-37 Шило","t":1797454859275,"sale":98.53,"ref":135.9,"profit":23.78,"roi":24.13,"bo":0,"so":12,"buy":0,"act":4,"liq":20,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":6,"name":"Мейнфрейм","t":1797454859275,"sale":2970,"ref":3322.83,"profit":20.55,"roi":0.69,"bo":3,"so":14,"buy":2702,"act":4,"liq":45,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
