@@ -2567,3 +2567,5 @@
 {"id":357,"name":"Молотобой","t":1797376238317,"sale":881.01,"ref":1094.97,"profit":104.46,"roi":11.86,"bo":14,"so":20,"buy":881,"act":2,"liq":60,"med":null,"below":null,"gone":null,"dem":null}
 {"id":575,"name":"Гусеница танковая","t":1797378645076,"sale":754.82,"ref":936.98,"profit":88.46,"roi":11.72,"bo":4,"so":15,"buy":750,"act":2,"liq":50,"med":null,"below":null,"gone":null,"dem":null}
 {"id":58,"name":"МВП Торпеда","t":1797379838987,"sale":858,"ref":998.76,"profit":40.88,"roi":4.77,"bo":5,"so":34,"buy":853.05,"act":2,"liq":50,"med":null,"below":null,"gone":null,"dem":null}
+{"id":439,"name":"Драйвер","t":1797391246031,"sale":800,"ref":934.73,"profit":41.26,"roi":5.16,"bo":31,"so":27,"buy":790,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null}
+{"id":463,"name":"Отшельник","t":1797391247613,"sale":500.01,"ref":599.93,"profit":39.93,"roi":7.99,"bo":6,"so":45,"buy":500,"act":6,"liq":70,"med":null,"below":null,"gone":null,"dem":null}
