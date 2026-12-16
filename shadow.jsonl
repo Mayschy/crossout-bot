@@ -4113,3 +4113,5 @@
 {"id":1165,"name":"Рампа с платформой 6×12×3","t":1797460247871,"sale":50,"ref":67,"profit":10.3,"roi":20.6,"bo":0,"so":69,"buy":0,"act":9,"liq":25,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":1165,"name":"Рампа с платформой 6×12×3","t":1797460834051,"sale":45,"ref":65,"profit":13.5,"roi":30,"bo":20,"so":90,"buy":44.93,"act":9,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":391,"name":"Старая кассета","t":1797462061206,"sale":58.97,"ref":80.91,"profit":13.85,"roi":23.48,"bo":0,"so":2,"buy":0,"act":1,"liq":10,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":1356,"name":"Золотой тигр","t":1797463235157,"sale":111.11,"ref":135.99,"profit":11.28,"roi":10.15,"bo":0,"so":5,"buy":0,"act":1,"liq":10,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":3763,"name":"МВП Флагман","t":1797463235157,"sale":491.03,"ref":557.99,"profit":11.16,"roi":2.27,"bo":30,"so":28,"buy":490.99,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
