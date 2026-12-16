@@ -4062,3 +4062,4 @@
 {"id":457,"name":"Снабжение","t":1797411034767,"sale":83.53,"ref":107.17,"profit":12.92,"roi":15.47,"bo":13,"so":6,"buy":82.28,"act":9,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":577,"name":"Гусеница бронированная","t":1797411663125,"sale":320,"ref":369.97,"profit":12.97,"roi":4.05,"bo":25,"so":28,"buy":307.82,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":592,"name":"Панджи","t":1797413454850,"sale":550,"ref":635.89,"profit":22.3,"roi":4.05,"bo":2,"so":12,"buy":516,"act":4,"liq":45,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":586,"name":"Слейпнир","t":1797414645527,"sale":300,"ref":350,"profit":15,"roi":5,"bo":30,"so":17,"buy":290,"act":2,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
