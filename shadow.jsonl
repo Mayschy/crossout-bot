@@ -4275,3 +4275,5 @@
 {"id":462,"name":"Шабаш","t":1797529238760,"sale":249.91,"ref":305,"profit":24.59,"roi":9.84,"bo":1,"so":31,"buy":244.45,"act":5,"liq":45,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":534,"name":"Мучитель","t":1797529238760,"sale":365.42,"ref":430,"profit":21.58,"roi":5.91,"bo":1,"so":29,"buy":365.41,"act":8,"liq":55,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":179,"name":"Саврас","t":1797529842052,"sale":113,"ref":140,"profit":13,"roi":11.5,"bo":7,"so":30,"buy":111.04,"act":11,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":154,"name":"Теплообмен","t":1797530478513,"sale":37.56,"ref":53.9,"profit":10.95,"roi":29.15,"bo":11,"so":8,"buy":34.2,"act":3,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":605,"name":"Титан","t":1797530478513,"sale":97.59,"ref":119.98,"profit":10.39,"roi":10.65,"bo":14,"so":15,"buy":97.57,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
