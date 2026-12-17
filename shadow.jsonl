@@ -4130,3 +4130,6 @@
 {"id":592,"name":"Панджи","t":1797493277963,"sale":535,"ref":614.99,"profit":18.49,"roi":3.46,"bo":6,"so":10,"buy":530,"act":2,"liq":50,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":243,"name":"ШМ-5 Лавина","t":1797493842681,"sale":2135,"ref":2399.99,"profit":24.99,"roi":1.17,"bo":8,"so":17,"buy":2100.11,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":1464,"name":"Икар I","t":1797493842681,"sale":461.19,"ref":540,"profit":24.81,"roi":5.38,"bo":6,"so":63,"buy":459.25,"act":6,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":236,"name":"Блок питания","t":1797494464397,"sale":240,"ref":290,"profit":21,"roi":8.75,"bo":2,"so":19,"buy":229,"act":5,"liq":45,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":568,"name":"Верификатор","t":1797494464397,"sale":132,"ref":168.69,"profit":19.82,"roi":15.02,"bo":4,"so":14,"buy":131,"act":6,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":1377,"name":"Отблеск севера","t":1797494464397,"sale":693.48,"ref":792,"profit":19.32,"roi":2.79,"bo":3,"so":3,"buy":527.98,"act":2,"liq":25,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
