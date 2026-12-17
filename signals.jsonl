@@ -2616,3 +2616,9 @@
 {"id":46,"name":"Марс","t":1797492035435,"sale":3400,"ref":4058.69,"profit":252.82,"roi":7.44,"bo":0,"so":2,"buy":0,"act":1,"liq":10,"med":null,"below":null,"gone":null,"dem":null}
 {"id":259,"name":"Компилятор","t":1797492651974,"sale":2922.75,"ref":3676.3,"profit":385.92,"roi":13.2,"bo":0,"so":28,"buy":0,"act":2,"liq":10,"med":null,"below":null,"gone":null,"dem":null}
 {"id":22,"name":"Каталина","t":1797492653398,"sale":1500,"ref":1786.72,"profit":108.05,"roi":7.2,"bo":7,"so":1,"buy":1412,"act":3,"liq":60,"med":null,"below":null,"gone":null,"dem":null}
+{"id":174,"name":"Веснутка","t":1797493279455,"sale":3500,"ref":6583.53,"profit":2425.18,"roi":69.29,"bo":13,"so":47,"buy":3001.11,"act":6,"liq":70,"med":null,"below":null,"gone":null,"dem":null}
+{"id":3797,"name":"Предмет #3797","t":1797493286534,"sale":45999.94,"ref":52525.25,"profit":1272.78,"roi":2.77,"bo":40,"so":2,"buy":23000,"act":5,"liq":60,"med":null,"below":null,"gone":null,"dem":null}
+{"id":1427,"name":"Урановая руда x100","t":1797493288024,"sale":5800,"ref":6931.95,"profit":438.76,"roi":7.56,"bo":0,"so":46,"buy":0,"act":6,"liq":25,"med":null,"below":null,"gone":null,"dem":null}
+{"id":1426,"name":"Урановая руда x10","t":1797493289753,"sale":544.16,"ref":697,"profit":83.14,"roi":15.28,"bo":31,"so":260,"buy":533.03,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null}
+{"id":3744,"name":"Покров","t":1797493291228,"sale":2470,"ref":2794.98,"profit":45.48,"roi":1.84,"bo":5,"so":16,"buy":2355.21,"act":5,"liq":60,"med":null,"below":null,"gone":null,"dem":null}
+{"id":236,"name":"Блок питания","t":1797493292557,"sale":229.04,"ref":285,"profit":27.46,"roi":11.99,"bo":2,"so":21,"buy":229,"act":2,"liq":35,"med":null,"below":null,"gone":null,"dem":null}
