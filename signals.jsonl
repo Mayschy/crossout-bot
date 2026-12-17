@@ -2735,3 +2735,5 @@
 {"id":635,"name":"Колесо багги (пов.)","t":1797523261894,"sale":169.56,"ref":219.45,"profit":27.94,"roi":16.48,"bo":0,"so":35,"buy":0,"act":8,"liq":25,"med":null,"below":null,"gone":null,"dem":null}
 {"id":1467,"name":"АП64 Джоуль (тюн.) (заготовка)","t":1797523263387,"sale":179.65,"ref":229.95,"profit":27.3,"roi":15.2,"bo":0,"so":31,"buy":0,"act":2,"liq":10,"med":null,"below":null,"gone":null,"dem":null}
 {"id":610,"name":"Увабаки (пов.)","t":1797523264896,"sale":135.88,"ref":179.99,"profit":26.11,"roi":19.22,"bo":0,"so":55,"buy":0,"act":10,"liq":25,"med":null,"below":null,"gone":null,"dem":null}
+{"id":344,"name":"Потрошитель","t":1797523840435,"sale":22222.23,"ref":27000,"profit":2077.77,"roi":9.35,"bo":1,"so":7,"buy":21162.42,"act":7,"liq":55,"med":null,"below":null,"gone":null,"dem":null}
+{"id":1445,"name":"Ягуар","t":1797523842404,"sale":2500,"ref":2850,"profit":65,"roi":2.6,"bo":2,"so":21,"buy":2388.16,"act":7,"liq":55,"med":null,"below":null,"gone":null,"dem":null}
