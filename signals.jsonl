@@ -2725,3 +2725,5 @@
 {"id":305,"name":"П-25 Опекун","t":1797519670009,"sale":98,"ref":150,"profit":37,"roi":37.76,"bo":0,"so":135,"buy":0,"act":6,"liq":25,"med":null,"below":null,"gone":null,"dem":null}
 {"id":1449,"name":"Гиена","t":1797520240306,"sale":819,"ref":960,"profit":45,"roi":5.49,"bo":6,"so":67,"buy":794.17,"act":6,"liq":70,"med":null,"below":null,"gone":null,"dem":null}
 {"id":251,"name":"Райдзин","t":1797520241805,"sale":800,"ref":919.65,"profit":27.68,"roi":3.46,"bo":4,"so":12,"buy":770,"act":6,"liq":70,"med":null,"below":null,"gone":null,"dem":null}
+{"id":3764,"name":"Громила","t":1797520846941,"sale":400,"ref":495.46,"profit":45.91,"roi":11.48,"bo":1,"so":40,"buy":385.94,"act":7,"liq":55,"med":null,"below":null,"gone":null,"dem":null}
+{"id":321,"name":"Мельник","t":1797520848398,"sale":381,"ref":469.99,"profit":41.99,"roi":11.02,"bo":22,"so":38,"buy":380.02,"act":10,"liq":80,"med":null,"below":null,"gone":null,"dem":null}
