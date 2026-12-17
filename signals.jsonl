@@ -2766,3 +2766,5 @@
 {"id":136,"name":"Оранжевая лампа","t":1797535852565,"sale":5.15,"ref":54.49,"profit":43.89,"roi":852.25,"bo":2,"so":6,"buy":5.14,"act":1,"liq":35,"med":null,"below":null,"gone":null,"dem":null}
 {"id":341,"name":"Сплит","t":1797536439766,"sale":2000,"ref":2280,"profit":52,"roi":2.6,"bo":7,"so":35,"buy":1862,"act":11,"liq":70,"med":null,"below":null,"gone":null,"dem":null}
 {"id":501,"name":"АД-13 Ястреб","t":1797536441355,"sale":171.35,"ref":222.33,"profit":28.75,"roi":16.78,"bo":26,"so":2,"buy":120.21,"act":11,"liq":70,"med":null,"below":null,"gone":null,"dem":null}
+{"id":60,"name":"РУН-1А","t":1797537059338,"sale":645.84,"ref":835.9,"profit":106.47,"roi":16.49,"bo":4,"so":24,"buy":623,"act":11,"liq":70,"med":null,"below":null,"gone":null,"dem":null}
+{"id":24,"name":"Инферно","t":1797537060882,"sale":900,"ref":1064.71,"profit":58.24,"roi":6.47,"bo":11,"so":32,"buy":880.01,"act":10,"liq":80,"med":null,"below":null,"gone":null,"dem":null}
