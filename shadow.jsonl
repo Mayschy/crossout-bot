@@ -4215,3 +4215,7 @@
 {"id":485,"name":"Бутстрэп","t":1797516052689,"sale":670,"ref":756,"profit":10.4,"roi":1.55,"bo":5,"so":31,"buy":661.3,"act":7,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":305,"name":"П-25 Опекун","t":1797516644590,"sale":150,"ref":190,"profit":21,"roi":14,"bo":0,"so":134,"buy":0,"act":8,"liq":25,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":368,"name":"Астрей","t":1797516644590,"sale":273.41,"ref":323.56,"profit":17.79,"roi":6.51,"bo":1,"so":28,"buy":271.62,"act":11,"liq":55,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":196,"name":"Двойной выхлоп","t":1797517243742,"sale":222.01,"ref":266.55,"profit":17.89,"roi":8.06,"bo":12,"so":13,"buy":222,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":646,"name":"Атом","t":1797517243742,"sale":180.93,"ref":220,"profit":17.07,"roi":9.43,"bo":0,"so":79,"buy":0,"act":3,"liq":20,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":1426,"name":"Урановая руда x10","t":1797517243742,"sale":570.99,"ref":649.45,"profit":13.52,"roi":2.37,"bo":74,"so":233,"buy":521,"act":11,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":246,"name":"Палач 88мм","t":1797517243742,"sale":344.99,"ref":398.13,"profit":13.33,"roi":3.86,"bo":26,"so":16,"buy":315.99,"act":10,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
