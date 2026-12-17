@@ -4183,3 +4183,6 @@
 {"id":353,"name":"Самопал","t":1797508855987,"sale":150,"ref":189.43,"profit":20.49,"roi":13.66,"bo":5,"so":11,"buy":127.02,"act":6,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":625,"name":"Затворник (пов.)","t":1797509435975,"sale":151.38,"ref":190,"profit":19.62,"roi":12.96,"bo":1,"so":35,"buy":148,"act":7,"liq":55,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":310,"name":"Вектор","t":1797510038972,"sale":30.44,"ref":51.3,"profit":15.73,"roi":51.68,"bo":53,"so":4,"buy":25.2,"act":8,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":462,"name":"Шабаш","t":1797510648582,"sale":260,"ref":316.51,"profit":24.86,"roi":9.56,"bo":6,"so":39,"buy":250,"act":4,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":168,"name":"Танкутка","t":1797510648582,"sale":419.62,"ref":488,"profit":19.58,"roi":4.67,"bo":10,"so":63,"buy":240,"act":11,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":458,"name":"Резерв","t":1797510648582,"sale":29.1,"ref":44,"profit":10.5,"roi":36.08,"bo":41,"so":12,"buy":27.25,"act":10,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}

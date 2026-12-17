@@ -2694,3 +2694,6 @@
 {"id":567,"name":"Йети","t":1797510050333,"sale":3301,"ref":3987.9,"profit":288.11,"roi":8.73,"bo":2,"so":11,"buy":3200,"act":5,"liq":45,"med":null,"below":null,"gone":null,"dem":null}
 {"id":169,"name":"Шароутка","t":1797510051855,"sale":435,"ref":608.56,"profit":112.7,"roi":25.91,"bo":1,"so":13,"buy":371.7,"act":11,"liq":45,"med":null,"below":null,"gone":null,"dem":null}
 {"id":168,"name":"Танкутка","t":1797510053226,"sale":487,"ref":575.46,"profit":30.91,"roi":6.35,"bo":10,"so":75,"buy":240,"act":11,"liq":70,"med":null,"below":null,"gone":null,"dem":null}
+{"id":176,"name":"Ниндзютка","t":1797510650339,"sale":1540.93,"ref":1900,"profit":169.07,"roi":10.97,"bo":46,"so":53,"buy":1456,"act":11,"liq":80,"med":null,"below":null,"gone":null,"dem":null}
+{"id":425,"name":"Икар IV","t":1797510651844,"sale":845.18,"ref":998.99,"profit":53.91,"roi":6.38,"bo":1,"so":38,"buy":845,"act":7,"liq":55,"med":null,"below":null,"gone":null,"dem":null}
+{"id":303,"name":"П-29 Заступник","t":1797510653402,"sale":650,"ref":761.35,"profit":35.22,"roi":5.42,"bo":23,"so":6,"buy":325.25,"act":5,"liq":60,"med":null,"below":null,"gone":null,"dem":null}
