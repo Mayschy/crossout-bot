@@ -4332,3 +4332,5 @@
 {"id":163,"name":"Ливнутка","t":1797547857899,"sale":451.03,"ref":512.99,"profit":10.66,"roi":2.36,"bo":29,"so":65,"buy":451,"act":11,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":353,"name":"Самопал","t":1797547857899,"sale":132.44,"ref":158.5,"profit":10.21,"roi":7.71,"bo":2,"so":38,"buy":102.76,"act":6,"liq":45,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":462,"name":"Шабаш","t":1797549042681,"sale":231.84,"ref":283,"profit":22.86,"roi":9.86,"bo":0,"so":25,"buy":0,"act":4,"liq":20,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":569,"name":"Окулус VI","t":1797549640298,"sale":93.53,"ref":119.99,"profit":14.46,"roi":15.46,"bo":3,"so":6,"buy":90.4,"act":4,"liq":45,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":270,"name":"АП50 Шторм","t":1797549640298,"sale":80.01,"ref":101.52,"profit":11.36,"roi":14.2,"bo":13,"so":9,"buy":80,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
