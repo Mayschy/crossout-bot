@@ -4277,3 +4277,6 @@
 {"id":179,"name":"Саврас","t":1797529842052,"sale":113,"ref":140,"profit":13,"roi":11.5,"bo":7,"so":30,"buy":111.04,"act":11,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":154,"name":"Теплообмен","t":1797530478513,"sale":37.56,"ref":53.9,"profit":10.95,"roi":29.15,"bo":11,"so":8,"buy":34.2,"act":3,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":605,"name":"Титан","t":1797530478513,"sale":97.59,"ref":119.98,"profit":10.39,"roi":10.65,"bo":14,"so":15,"buy":97.57,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":379,"name":"Гравастар","t":1797531037678,"sale":340.15,"ref":395,"profit":15.35,"roi":4.51,"bo":4,"so":24,"buy":337.46,"act":5,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":3780,"name":"Буран (тюн.) (заготовка)","t":1797531037678,"sale":84.01,"ref":107.41,"profit":12.66,"roi":15.07,"bo":28,"so":25,"buy":84,"act":3,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":313,"name":"Буря","t":1797531037678,"sale":108.66,"ref":134.1,"profit":12.03,"roi":11.07,"bo":3,"so":30,"buy":105.53,"act":4,"liq":45,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
