@@ -4161,3 +4161,6 @@
 {"id":169,"name":"Шароутка","t":1797501657462,"sale":341.97,"ref":400,"profit":18.03,"roi":5.27,"bo":0,"so":24,"buy":0,"act":10,"liq":25,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":683,"name":"Утиный клад","t":1797502240649,"sale":150.75,"ref":185,"profit":15.75,"roi":10.45,"bo":25,"so":36,"buy":150,"act":9,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":710,"name":"Расширение склада","t":1797502240649,"sale":229.1,"ref":271.31,"profit":15.08,"roi":6.58,"bo":48,"so":27,"buy":227.04,"act":10,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":3787,"name":"Герион","t":1797502838097,"sale":1700,"ref":1909.99,"profit":18.99,"roi":1.12,"bo":3,"so":15,"buy":1679.99,"act":4,"liq":45,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":534,"name":"Мучитель","t":1797502838097,"sale":391.06,"ref":450,"profit":13.94,"roi":3.56,"bo":2,"so":32,"buy":390.01,"act":4,"liq":45,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":668,"name":"Рык","t":1797502838097,"sale":31.32,"ref":49.9,"profit":13.59,"roi":43.39,"bo":39,"so":3,"buy":30.3,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
