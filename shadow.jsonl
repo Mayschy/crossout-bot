@@ -4301,3 +4301,8 @@
 {"id":493,"name":"СВ-1 Чайка","t":1797535235055,"sale":28.49,"ref":43.24,"profit":10.43,"roi":36.6,"bo":13,"so":3,"buy":28.05,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":1287,"name":"Гнев Кагуцути","t":1797536439044,"sale":41.53,"ref":69.13,"profit":20.69,"roi":49.81,"bo":1,"so":3,"buy":37,"act":3,"liq":45,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":1292,"name":"Камуфляж: Болото","t":1797536439044,"sale":52.35,"ref":70.15,"profit":10.79,"roi":20.6,"bo":0,"so":5,"buy":0,"act":3,"liq":20,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":704,"name":"Хранилище чертежей","t":1797537662539,"sale":150,"ref":188,"profit":19.2,"roi":12.8,"bo":43,"so":11,"buy":141,"act":9,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":368,"name":"Астрей","t":1797537662539,"sale":238.16,"ref":284,"profit":17.44,"roi":7.32,"bo":0,"so":35,"buy":0,"act":11,"liq":25,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":681,"name":"Виверна","t":1797537662539,"sale":32.02,"ref":51.97,"profit":14.75,"roi":46.07,"bo":26,"so":3,"buy":31.63,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":93,"name":"Онгаку","t":1797537662539,"sale":230,"ref":271.48,"profit":14.33,"roi":6.23,"bo":4,"so":10,"buy":215.5,"act":5,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":529,"name":"Циркулярка","t":1797537662539,"sale":109.48,"ref":132.79,"profit":10.03,"roi":9.16,"bo":20,"so":34,"buy":104.62,"act":9,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
