@@ -2756,3 +2756,5 @@
 {"id":501,"name":"АД-13 Ястреб","t":1797531636719,"sale":150,"ref":222.33,"profit":50.1,"roi":33.4,"bo":26,"so":3,"buy":110.05,"act":9,"liq":70,"med":null,"below":null,"gone":null,"dem":null}
 {"id":273,"name":"В-37-39 Адаптер","t":1797531638097,"sale":412.38,"ref":500,"profit":37.62,"roi":9.12,"bo":16,"so":24,"buy":411.11,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null}
 {"id":391,"name":"Старая кассета","t":1797531639554,"sale":40.01,"ref":80.79,"profit":32.7,"roi":81.73,"bo":2,"so":5,"buy":40,"act":3,"liq":45,"med":null,"below":null,"gone":null,"dem":null}
+{"id":180,"name":"Беркут","t":1797532837894,"sale":1300.01,"ref":1519.99,"profit":67.98,"roi":5.23,"bo":8,"so":16,"buy":1300,"act":9,"liq":80,"med":null,"below":null,"gone":null,"dem":null}
+{"id":280,"name":"Яогуай","t":1797532839358,"sale":290.79,"ref":379.13,"profit":50.43,"roi":17.34,"bo":3,"so":21,"buy":278.65,"act":11,"liq":55,"med":null,"below":null,"gone":null,"dem":null}
