@@ -4153,3 +4153,7 @@
 {"id":579,"name":"Голиаф","t":1797499852981,"sale":1699,"ref":1899.99,"profit":10.99,"roi":0.65,"bo":17,"so":33,"buy":1662,"act":10,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":457,"name":"Снабжение","t":1797499852981,"sale":84.14,"ref":104.99,"profit":10.35,"roi":12.3,"bo":25,"so":15,"buy":84.13,"act":10,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":488,"name":"Тор-6С","t":1797500439933,"sale":4300.02,"ref":4799,"profit":19.08,"roi":0.44,"bo":6,"so":45,"buy":4300,"act":10,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":284,"name":"Панацея","t":1797501037868,"sale":365.11,"ref":427.53,"profit":19.67,"roi":5.39,"bo":16,"so":20,"buy":365.01,"act":3,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":51,"name":"Нетопырь","t":1797501037868,"sale":102.17,"ref":134.99,"profit":19.32,"roi":18.91,"bo":22,"so":8,"buy":100.39,"act":8,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":324,"name":"Буран","t":1797501037868,"sale":700.01,"ref":793.01,"profit":13.7,"roi":1.96,"bo":8,"so":15,"buy":700,"act":1,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":596,"name":"Барьер IX","t":1797501037868,"sale":340,"ref":389.96,"profit":10.96,"roi":3.22,"bo":14,"so":27,"buy":310.04,"act":3,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
