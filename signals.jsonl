@@ -2764,3 +2764,5 @@
 {"id":261,"name":"Б12 Голубка","t":1797535237260,"sale":1200,"ref":1471.9,"profit":124.71,"roi":10.39,"bo":1,"so":17,"buy":1149.1,"act":4,"liq":45,"med":null,"below":null,"gone":null,"dem":null}
 {"id":94,"name":"Зов свободы","t":1797535238680,"sale":224.62,"ref":281,"profit":28.28,"roi":12.59,"bo":2,"so":6,"buy":222.26,"act":3,"liq":45,"med":null,"below":null,"gone":null,"dem":null}
 {"id":136,"name":"Оранжевая лампа","t":1797535852565,"sale":5.15,"ref":54.49,"profit":43.89,"roi":852.25,"bo":2,"so":6,"buy":5.14,"act":1,"liq":35,"med":null,"below":null,"gone":null,"dem":null}
+{"id":341,"name":"Сплит","t":1797536439766,"sale":2000,"ref":2280,"profit":52,"roi":2.6,"bo":7,"so":35,"buy":1862,"act":11,"liq":70,"med":null,"below":null,"gone":null,"dem":null}
+{"id":501,"name":"АД-13 Ястреб","t":1797536441355,"sale":171.35,"ref":222.33,"profit":28.75,"roi":16.78,"bo":26,"so":2,"buy":120.21,"act":11,"liq":70,"med":null,"below":null,"gone":null,"dem":null}
