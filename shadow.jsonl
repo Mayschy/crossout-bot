@@ -4317,3 +4317,6 @@
 {"id":368,"name":"Астрей","t":1797541835846,"sale":238.59,"ref":279.99,"profit":13.4,"roi":5.62,"bo":1,"so":32,"buy":235.16,"act":8,"liq":55,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":169,"name":"Шароутка","t":1797541835846,"sale":635.15,"ref":720,"profit":12.85,"roi":2.02,"bo":21,"so":24,"buy":635.05,"act":10,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":704,"name":"Хранилище чертежей","t":1797543055170,"sale":144.92,"ref":183.81,"profit":20.51,"roi":14.15,"bo":53,"so":15,"buy":142,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":305,"name":"П-25 Опекун","t":1797543644133,"sale":67.24,"ref":96.96,"profit":20.02,"roi":29.78,"bo":0,"so":123,"buy":0,"act":7,"liq":25,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":175,"name":"Пляжутка","t":1797543644133,"sale":700,"ref":800,"profit":20,"roi":2.86,"bo":29,"so":43,"buy":690,"act":11,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":1200,"name":"Парковые ворота","t":1797543644133,"sale":15.05,"ref":32.72,"profit":14.4,"roi":95.67,"bo":4,"so":5,"buy":2.4,"act":1,"liq":40,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
