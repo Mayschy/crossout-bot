@@ -4231,3 +4231,7 @@
 {"id":254,"name":"ЗИС-33 Верзила","t":1797519668709,"sale":84.11,"ref":107.58,"profit":12.71,"roi":15.11,"bo":9,"so":2,"buy":82.53,"act":9,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":49,"name":"Квант","t":1797519668709,"sale":400,"ref":456.36,"profit":10.72,"roi":2.68,"bo":31,"so":9,"buy":360.54,"act":10,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":179,"name":"Саврас","t":1797519668709,"sale":120,"ref":144.83,"profit":10.35,"roi":8.62,"bo":15,"so":26,"buy":114,"act":9,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":565,"name":"Хамелеон","t":1797520239246,"sale":83.16,"ref":113.63,"profit":19.11,"roi":22.98,"bo":18,"so":2,"buy":82.03,"act":8,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":24,"name":"Инферно","t":1797520239246,"sale":886.47,"ref":1001,"profit":14.43,"roi":1.63,"bo":8,"so":42,"buy":884.47,"act":10,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":606,"name":"Титан (пов.)","t":1797520239246,"sale":179.28,"ref":214,"profit":13.32,"roi":7.43,"bo":4,"so":20,"buy":179.27,"act":5,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":278,"name":"Артемида","t":1797520239246,"sale":1049,"ref":1179,"profit":12.1,"roi":1.15,"bo":3,"so":22,"buy":1021,"act":6,"liq":55,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
