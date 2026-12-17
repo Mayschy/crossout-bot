@@ -4140,3 +4140,5 @@
 {"id":94,"name":"Зов свободы","t":1797496246420,"sale":254.99,"ref":296.01,"profit":11.42,"roi":4.48,"bo":0,"so":2,"buy":0,"act":7,"liq":25,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":577,"name":"Гусеница бронированная","t":1797496838888,"sale":250.98,"ref":300,"profit":19.02,"roi":7.58,"bo":3,"so":41,"buy":248.48,"act":10,"liq":55,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":402,"name":"Шаровая молния","t":1797496838888,"sale":50,"ref":67.67,"profit":10.9,"roi":21.81,"bo":0,"so":10,"buy":0,"act":1,"liq":10,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":372,"name":"Прометей V","t":1797497435455,"sale":359.1,"ref":417.98,"profit":17.08,"roi":4.76,"bo":10,"so":32,"buy":350.1,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":646,"name":"Атом","t":1797497435455,"sale":195,"ref":235,"profit":16.5,"roi":8.46,"bo":1,"so":67,"buy":191.67,"act":5,"liq":45,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
