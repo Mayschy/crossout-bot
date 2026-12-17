@@ -4309,3 +4309,6 @@
 {"id":1105,"name":"Белое солнце","t":1797538243450,"sale":83.06,"ref":109.95,"profit":15.89,"roi":19.14,"bo":1,"so":5,"buy":9.25,"act":2,"liq":25,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":610,"name":"Увабаки (пов.)","t":1797538243450,"sale":140,"ref":166.7,"profit":10.03,"roi":7.16,"bo":6,"so":57,"buy":130.1,"act":7,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":462,"name":"Шабаш","t":1797539449476,"sale":250,"ref":300,"profit":20,"roi":8,"bo":3,"so":38,"buy":244.45,"act":4,"liq":45,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":305,"name":"П-25 Опекун","t":1797540037673,"sale":67.24,"ref":96.98,"profit":20.04,"roi":29.81,"bo":4,"so":127,"buy":67.23,"act":7,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":270,"name":"АП50 Шторм","t":1797540037673,"sale":80.52,"ref":105,"profit":13.98,"roi":17.36,"bo":16,"so":10,"buy":80.5,"act":8,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":3785,"name":"Арес","t":1797540037673,"sale":472.04,"ref":539,"profit":13.06,"roi":2.77,"bo":14,"so":54,"buy":472.03,"act":9,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
