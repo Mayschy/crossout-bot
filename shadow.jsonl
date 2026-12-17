@@ -4174,3 +4174,5 @@
 {"id":187,"name":"Работяга","t":1797505259228,"sale":72,"ref":95.67,"profit":14.1,"roi":19.59,"bo":7,"so":26,"buy":71.7,"act":8,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":1301,"name":"Темное золото","t":1797505836350,"sale":110,"ref":141.83,"profit":17.65,"roi":16.04,"bo":0,"so":2,"buy":0,"act":1,"liq":10,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":576,"name":"Гусеница малая","t":1797505836350,"sale":181.65,"ref":220.99,"profit":17.24,"roi":9.49,"bo":56,"so":1,"buy":176,"act":10,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":568,"name":"Верификатор","t":1797506437548,"sale":126.48,"ref":167.13,"profit":23.94,"roi":18.93,"bo":2,"so":18,"buy":124.89,"act":4,"liq":45,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":455,"name":"Боеукладка","t":1797506437548,"sale":117.47,"ref":147.12,"profit":14.94,"roi":12.72,"bo":3,"so":43,"buy":115.35,"act":6,"liq":55,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
