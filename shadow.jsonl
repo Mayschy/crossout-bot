@@ -4133,3 +4133,5 @@
 {"id":236,"name":"Блок питания","t":1797494464397,"sale":240,"ref":290,"profit":21,"roi":8.75,"bo":2,"so":19,"buy":229,"act":5,"liq":45,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":568,"name":"Верификатор","t":1797494464397,"sale":132,"ref":168.69,"profit":19.82,"roi":15.02,"bo":4,"so":14,"buy":131,"act":6,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":1377,"name":"Отблеск севера","t":1797494464397,"sale":693.48,"ref":792,"profit":19.32,"roi":2.79,"bo":3,"so":3,"buy":527.98,"act":2,"liq":25,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":445,"name":"Геррида I","t":1797495037158,"sale":693.85,"ref":795,"profit":21.65,"roi":3.12,"bo":0,"so":54,"buy":0,"act":9,"liq":25,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":299,"name":"Гибрид","t":1797495037158,"sale":2111,"ref":2365,"profit":17.5,"roi":0.83,"bo":0,"so":9,"buy":0,"act":3,"liq":20,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
