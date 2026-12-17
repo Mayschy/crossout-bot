@@ -4178,3 +4178,5 @@
 {"id":455,"name":"Боеукладка","t":1797506437548,"sale":117.47,"ref":147.12,"profit":14.94,"roi":12.72,"bo":3,"so":43,"buy":115.35,"act":6,"liq":55,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":464,"name":"Коготь","t":1797507059849,"sale":91.04,"ref":117.2,"profit":14.44,"roi":15.86,"bo":0,"so":49,"buy":0,"act":7,"liq":25,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":348,"name":"Гремлин","t":1797507059849,"sale":104.71,"ref":128.96,"profit":11.35,"roi":10.84,"bo":13,"so":42,"buy":102.12,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":625,"name":"Затворник (пов.)","t":1797508234384,"sale":160,"ref":192.99,"profit":13.69,"roi":8.56,"bo":1,"so":33,"buy":148,"act":4,"liq":45,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":371,"name":"Синтез","t":1797508234384,"sale":75.78,"ref":98.71,"profit":13.06,"roi":17.23,"bo":15,"so":12,"buy":75,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
