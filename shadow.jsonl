@@ -4272,3 +4272,5 @@
 {"id":497,"name":"Колибри","t":1797528037190,"sale":360,"ref":421.03,"profit":18.93,"roi":5.26,"bo":7,"so":23,"buy":350.01,"act":6,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":467,"name":"Коробка конфетти","t":1797528037190,"sale":48,"ref":65.07,"profit":10.56,"roi":22.01,"bo":0,"so":3,"buy":0,"act":4,"liq":20,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":577,"name":"Гусеница бронированная","t":1797528652012,"sale":269,"ref":317.87,"profit":17.08,"roi":6.35,"bo":25,"so":24,"buy":255.56,"act":9,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":462,"name":"Шабаш","t":1797529238760,"sale":249.91,"ref":305,"profit":24.59,"roi":9.84,"bo":1,"so":31,"buy":244.45,"act":5,"liq":45,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":534,"name":"Мучитель","t":1797529238760,"sale":365.42,"ref":430,"profit":21.58,"roi":5.91,"bo":1,"so":29,"buy":365.41,"act":8,"liq":55,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
