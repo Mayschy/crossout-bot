@@ -4142,3 +4142,5 @@
 {"id":402,"name":"Шаровая молния","t":1797496838888,"sale":50,"ref":67.67,"profit":10.9,"roi":21.81,"bo":0,"so":10,"buy":0,"act":1,"liq":10,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":372,"name":"Прометей V","t":1797497435455,"sale":359.1,"ref":417.98,"profit":17.08,"roi":4.76,"bo":10,"so":32,"buy":350.1,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":646,"name":"Атом","t":1797497435455,"sale":195,"ref":235,"profit":16.5,"roi":8.46,"bo":1,"so":67,"buy":191.67,"act":5,"liq":45,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":710,"name":"Расширение склада","t":1797498059371,"sale":250,"ref":295,"profit":15.5,"roi":6.2,"bo":47,"so":22,"buy":226.02,"act":9,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":683,"name":"Утиный клад","t":1797498059371,"sale":155.76,"ref":188,"profit":13.44,"roi":8.63,"bo":27,"so":26,"buy":155.75,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}

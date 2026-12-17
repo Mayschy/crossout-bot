@@ -2643,3 +2643,5 @@
 {"id":279,"name":"Иглобрюх","t":1797496841224,"sale":781.2,"ref":933.51,"profit":58.96,"roi":7.55,"bo":13,"so":80,"buy":751.61,"act":3,"liq":70,"med":null,"below":null,"gone":null,"dem":null}
 {"id":592,"name":"Панджи","t":1797496842740,"sale":517.01,"ref":614.99,"profit":36.48,"roi":7.06,"bo":3,"so":9,"buy":517,"act":3,"liq":45,"med":null,"below":null,"gone":null,"dem":null}
 {"id":439,"name":"Драйвер","t":1797497436029,"sale":800,"ref":934.71,"profit":41.24,"roi":5.15,"bo":17,"so":29,"buy":792.08,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null}
+{"id":3797,"name":"Предмет #3797","t":1797498066394,"sale":44400,"ref":67676.76,"profit":16509.08,"roi":37.18,"bo":24,"so":5,"buy":35000,"act":11,"liq":70,"med":null,"below":null,"gone":null,"dem":null}
+{"id":336,"name":"Деструктор","t":1797498067878,"sale":1076.22,"ref":1250,"profit":48.78,"roi":4.53,"bo":10,"so":13,"buy":1076.11,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null}
