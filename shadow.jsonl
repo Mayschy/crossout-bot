@@ -4328,3 +4328,6 @@
 {"id":371,"name":"Синтез","t":1797546056079,"sale":70.67,"ref":95,"profit":14.83,"roi":20.98,"bo":13,"so":14,"buy":70.35,"act":9,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":571,"name":"Генезис","t":1797546056079,"sale":113.15,"ref":139.98,"profit":12.83,"roi":11.34,"bo":13,"so":19,"buy":113.13,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":179,"name":"Саврас","t":1797547535921,"sale":104.91,"ref":139.26,"profit":20.42,"roi":19.47,"bo":3,"so":34,"buy":104.9,"act":9,"liq":55,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":365,"name":"П-39 Черт","t":1797547857899,"sale":1921.03,"ref":2150.01,"profit":13.98,"roi":0.73,"bo":7,"so":39,"buy":1921.02,"act":5,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":163,"name":"Ливнутка","t":1797547857899,"sale":451.03,"ref":512.99,"profit":10.66,"roi":2.36,"bo":29,"so":65,"buy":451,"act":11,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":353,"name":"Самопал","t":1797547857899,"sale":132.44,"ref":158.5,"profit":10.21,"roi":7.71,"bo":2,"so":38,"buy":102.76,"act":6,"liq":45,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
