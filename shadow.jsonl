@@ -4321,3 +4321,6 @@
 {"id":175,"name":"Пляжутка","t":1797543644133,"sale":700,"ref":800,"profit":20,"roi":2.86,"bo":29,"so":43,"buy":690,"act":11,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":1200,"name":"Парковые ворота","t":1797543644133,"sale":15.05,"ref":32.72,"profit":14.4,"roi":95.67,"bo":4,"so":5,"buy":2.4,"act":1,"liq":40,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":168,"name":"Танкутка","t":1797544855945,"sale":259,"ref":298.91,"profit":10.02,"roi":3.87,"bo":7,"so":190,"buy":258.01,"act":10,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":419,"name":"Пламя","t":1797545439884,"sale":323.06,"ref":375,"profit":14.44,"roi":4.47,"bo":13,"so":42,"buy":323.05,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":501,"name":"АД-13 Ястреб","t":1797545439884,"sale":127.21,"ref":156.99,"profit":14.08,"roi":11.07,"bo":19,"so":20,"buy":125.01,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":226,"name":"Надувной Аполлон","t":1797545439884,"sale":256.62,"ref":299.89,"profit":13.28,"roi":5.18,"bo":0,"so":7,"buy":0,"act":4,"liq":20,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
