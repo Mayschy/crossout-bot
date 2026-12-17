@@ -2752,3 +2752,7 @@
 {"id":562,"name":"Гироскоп","t":1797529239574,"sale":274.5,"ref":360,"profit":49.5,"roi":18.03,"bo":0,"so":7,"buy":0,"act":5,"liq":20,"med":null,"below":null,"gone":null,"dem":null}
 {"id":642,"name":"Низкий просвет (пов.)","t":1797529842913,"sale":750,"ref":885.07,"profit":46.56,"roi":6.21,"bo":0,"so":22,"buy":0,"act":4,"liq":20,"med":null,"below":null,"gone":null,"dem":null}
 {"id":244,"name":"Нарвал","t":1797531038346,"sale":4001.01,"ref":4624.99,"profit":161.48,"roi":4.04,"bo":9,"so":20,"buy":4001,"act":10,"liq":80,"med":null,"below":null,"gone":null,"dem":null}
+{"id":39,"name":"Кокпит","t":1797531635293,"sale":1570.76,"ref":1950.83,"profit":184.99,"roi":11.78,"bo":1,"so":15,"buy":1567,"act":10,"liq":55,"med":null,"below":null,"gone":null,"dem":null}
+{"id":501,"name":"АД-13 Ястреб","t":1797531636719,"sale":150,"ref":222.33,"profit":50.1,"roi":33.4,"bo":26,"so":3,"buy":110.05,"act":9,"liq":70,"med":null,"below":null,"gone":null,"dem":null}
+{"id":273,"name":"В-37-39 Адаптер","t":1797531638097,"sale":412.38,"ref":500,"profit":37.62,"roi":9.12,"bo":16,"so":24,"buy":411.11,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null}
+{"id":391,"name":"Старая кассета","t":1797531639554,"sale":40.01,"ref":80.79,"profit":32.7,"roi":81.73,"bo":2,"so":5,"buy":40,"act":3,"liq":45,"med":null,"below":null,"gone":null,"dem":null}
