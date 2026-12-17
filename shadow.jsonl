@@ -4263,3 +4263,7 @@
 {"id":40,"name":"Пилигрим","t":1797526241819,"sale":86.65,"ref":114.33,"profit":16.25,"roi":18.75,"bo":17,"so":4,"buy":86.08,"act":8,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":117,"name":"КА-2 Маховик","t":1797526241819,"sale":131.18,"ref":159.99,"profit":12.81,"roi":9.77,"bo":5,"so":39,"buy":127.01,"act":10,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":4,"name":"Холодильник","t":1797526241819,"sale":636.36,"ref":719.99,"profit":11.63,"roi":1.83,"bo":12,"so":27,"buy":610.01,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":562,"name":"Гироскоп","t":1797526875891,"sale":279.64,"ref":337.99,"profit":24.55,"roi":8.78,"bo":0,"so":13,"buy":0,"act":2,"liq":10,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":174,"name":"Веснутка","t":1797526875891,"sale":999.9,"ref":1134,"profit":20.7,"roi":2.07,"bo":18,"so":241,"buy":900,"act":11,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":457,"name":"Снабжение","t":1797526875891,"sale":72.15,"ref":95.97,"profit":14.22,"roi":19.71,"bo":1,"so":35,"buy":71.7,"act":11,"liq":55,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":68,"name":"Огнёвка","t":1797526875891,"sale":145,"ref":175.99,"profit":13.39,"roi":9.24,"bo":15,"so":31,"buy":141,"act":11,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
