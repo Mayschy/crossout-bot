@@ -4324,3 +4324,6 @@
 {"id":419,"name":"Пламя","t":1797545439884,"sale":323.06,"ref":375,"profit":14.44,"roi":4.47,"bo":13,"so":42,"buy":323.05,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":501,"name":"АД-13 Ястреб","t":1797545439884,"sale":127.21,"ref":156.99,"profit":14.08,"roi":11.07,"bo":19,"so":20,"buy":125.01,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":226,"name":"Надувной Аполлон","t":1797545439884,"sale":256.62,"ref":299.89,"profit":13.28,"roi":5.18,"bo":0,"so":7,"buy":0,"act":4,"liq":20,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":555,"name":"Бум","t":1797546056079,"sale":115.3,"ref":144.92,"profit":15.13,"roi":13.12,"bo":14,"so":23,"buy":114.18,"act":9,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":371,"name":"Синтез","t":1797546056079,"sale":70.67,"ref":95,"profit":14.83,"roi":20.98,"bo":13,"so":14,"buy":70.35,"act":9,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":571,"name":"Генезис","t":1797546056079,"sale":113.15,"ref":139.98,"profit":12.83,"roi":11.34,"bo":13,"so":19,"buy":113.13,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
