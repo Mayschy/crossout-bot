@@ -4176,3 +4176,5 @@
 {"id":576,"name":"Гусеница малая","t":1797505836350,"sale":181.65,"ref":220.99,"profit":17.24,"roi":9.49,"bo":56,"so":1,"buy":176,"act":10,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":568,"name":"Верификатор","t":1797506437548,"sale":126.48,"ref":167.13,"profit":23.94,"roi":18.93,"bo":2,"so":18,"buy":124.89,"act":4,"liq":45,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":455,"name":"Боеукладка","t":1797506437548,"sale":117.47,"ref":147.12,"profit":14.94,"roi":12.72,"bo":3,"so":43,"buy":115.35,"act":6,"liq":55,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":464,"name":"Коготь","t":1797507059849,"sale":91.04,"ref":117.2,"profit":14.44,"roi":15.86,"bo":0,"so":49,"buy":0,"act":7,"liq":25,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":348,"name":"Гремлин","t":1797507059849,"sale":104.71,"ref":128.96,"profit":11.35,"roi":10.84,"bo":13,"so":42,"buy":102.12,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
