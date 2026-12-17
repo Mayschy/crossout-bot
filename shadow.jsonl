@@ -4164,3 +4164,5 @@
 {"id":3787,"name":"Герион","t":1797502838097,"sale":1700,"ref":1909.99,"profit":18.99,"roi":1.12,"bo":3,"so":15,"buy":1679.99,"act":4,"liq":45,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":534,"name":"Мучитель","t":1797502838097,"sale":391.06,"ref":450,"profit":13.94,"roi":3.56,"bo":2,"so":32,"buy":390.01,"act":4,"liq":45,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":668,"name":"Рык","t":1797502838097,"sale":31.32,"ref":49.9,"profit":13.59,"roi":43.39,"bo":39,"so":3,"buy":30.3,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":3769,"name":"Смог-15","t":1797503444923,"sale":230,"ref":281.9,"profit":23.71,"roi":10.31,"bo":12,"so":3,"buy":220.01,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":269,"name":"Медиана","t":1797503444923,"sale":69.99,"ref":89.69,"profit":10.73,"roi":15.33,"bo":0,"so":39,"buy":0,"act":2,"liq":10,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
