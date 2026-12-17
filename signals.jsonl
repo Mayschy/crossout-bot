@@ -2650,3 +2650,5 @@
 {"id":710,"name":"Расширение склада","t":1797498643661,"sale":229.55,"ref":295,"profit":35.95,"roi":15.66,"bo":47,"so":23,"buy":226.03,"act":9,"liq":80,"med":null,"below":null,"gone":null,"dem":null}
 {"id":339,"name":"Корво","t":1797498644978,"sale":230,"ref":289.97,"profit":30.97,"roi":13.47,"bo":1,"so":28,"buy":227.88,"act":4,"liq":45,"med":null,"below":null,"gone":null,"dem":null}
 {"id":7,"name":"Бастион","t":1797499241078,"sale":308.86,"ref":411.46,"profit":61.45,"roi":19.9,"bo":15,"so":1,"buy":303,"act":8,"liq":80,"med":null,"below":null,"gone":null,"dem":null}
+{"id":18,"name":"Долорес","t":1797500441385,"sale":2600.98,"ref":2999.99,"profit":99.01,"roi":3.81,"bo":3,"so":34,"buy":2520.7,"act":5,"liq":45,"med":null,"below":null,"gone":null,"dem":null}
+{"id":114,"name":"Стартер","t":1797500442897,"sale":723.75,"ref":849.96,"profit":41.21,"roi":5.69,"bo":0,"so":35,"buy":0,"act":8,"liq":25,"med":null,"below":null,"gone":null,"dem":null}
