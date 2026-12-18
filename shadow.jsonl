@@ -4406,3 +4406,5 @@
 {"id":576,"name":"Гусеница малая","t":1797597635375,"sale":215,"ref":256.45,"profit":15.81,"roi":7.35,"bo":36,"so":14,"buy":201.01,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":536,"name":"Мясорубка","t":1797597635375,"sale":280,"ref":327,"profit":14.3,"roi":5.11,"bo":17,"so":74,"buy":274.56,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":1151,"name":"Бетонная балка 6×30×6","t":1797599439654,"sale":24,"ref":40,"profit":12,"roi":50,"bo":0,"so":31,"buy":0,"act":3,"liq":20,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":481,"name":"Темпура","t":1797600652820,"sale":92.58,"ref":121.98,"profit":17.2,"roi":18.58,"bo":9,"so":14,"buy":90,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":440,"name":"Фламинго","t":1797600652820,"sale":88.38,"ref":114.41,"profit":14.59,"roi":16.51,"bo":9,"so":10,"buy":87.2,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
