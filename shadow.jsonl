@@ -4378,3 +4378,4 @@
 {"id":300,"name":"П-26 Заградитель","t":1797581444514,"sale":181.71,"ref":220,"profit":16.29,"roi":8.96,"bo":0,"so":47,"buy":0,"act":4,"liq":20,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":610,"name":"Увабаки (пов.)","t":1797581444514,"sale":115.2,"ref":143.81,"profit":14.23,"roi":12.35,"bo":0,"so":74,"buy":0,"act":5,"liq":20,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":457,"name":"Снабжение","t":1797582041312,"sale":61.69,"ref":80,"profit":10.31,"roi":16.71,"bo":2,"so":47,"buy":61.55,"act":8,"liq":55,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":625,"name":"Затворник (пов.)","t":1797582657236,"sale":140.3,"ref":174.99,"profit":17.19,"roi":12.25,"bo":7,"so":32,"buy":140,"act":3,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
