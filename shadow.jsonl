@@ -4383,3 +4383,7 @@
 {"id":440,"name":"Фламинго","t":1797583843307,"sale":88.53,"ref":113,"profit":13.17,"roi":14.88,"bo":5,"so":14,"buy":86.94,"act":2,"liq":50,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":24,"name":"Инферно","t":1797584465074,"sale":807.04,"ref":920,"profit":20.96,"roi":2.6,"bo":16,"so":39,"buy":807.03,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":928,"name":"Круассан","t":1797585043356,"sale":34,"ref":58.28,"profit":18.45,"roi":54.27,"bo":9,"so":2,"buy":15,"act":2,"liq":50,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":1146,"name":"Изогнутая балка 6×12×6","t":1797585650269,"sale":1.85,"ref":19.62,"profit":15.81,"roi":854.49,"bo":2,"so":2,"buy":1.03,"act":1,"liq":25,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":581,"name":"Катушка Атипуса","t":1797585650269,"sale":223.86,"ref":265.54,"profit":15.13,"roi":6.76,"bo":7,"so":17,"buy":210.03,"act":1,"liq":50,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":571,"name":"Генезис","t":1797585650269,"sale":112.14,"ref":139.93,"profit":13.8,"roi":12.3,"bo":6,"so":16,"buy":112.12,"act":7,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":612,"name":"Колесо двойное (пов.)","t":1797585650269,"sale":49.95,"ref":67.76,"profit":11.03,"roi":22.09,"bo":20,"so":2,"buy":49.62,"act":8,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
