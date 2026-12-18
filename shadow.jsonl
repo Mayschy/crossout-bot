@@ -4475,3 +4475,5 @@
 {"id":610,"name":"Увабаки (пов.)","t":1797630640038,"sale":114.41,"ref":150,"profit":20.59,"roi":18,"bo":39,"so":40,"buy":114,"act":9,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":635,"name":"Колесо багги (пов.)","t":1797631276074,"sale":164.03,"ref":199.99,"profit":15.96,"roi":9.73,"bo":3,"so":34,"buy":164.02,"act":3,"liq":45,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":625,"name":"Затворник (пов.)","t":1797631858837,"sale":135.07,"ref":174.99,"profit":22.42,"roi":16.6,"bo":16,"so":32,"buy":135,"act":3,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":1056,"name":"Материал: Хром","t":1797633638848,"sale":515,"ref":588.68,"profit":14.81,"roi":2.88,"bo":4,"so":5,"buy":380.34,"act":4,"liq":50,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":175,"name":"Пляжутка","t":1797633638848,"sale":630,"ref":714.97,"profit":13.47,"roi":2.14,"bo":5,"so":92,"buy":585.5,"act":10,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
