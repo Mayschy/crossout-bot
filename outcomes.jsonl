@@ -35940,3 +35940,11 @@
 {"id":1467,"t":1797586254774,"h":30,"at":1797588000000,"s":180,"b":0,"so":23,"bo":0,"ask":-18,"instant":null,"taken":false,"shadow":true,"roi":-10,"capital":180,"late":false}
 {"id":168,"t":1797586840427,"h":20,"at":1797588000000,"s":260,"b":224.24,"so":190,"bo":9,"ask":-5.99,"instant":-38.17,"taken":true,"shadow":true,"roi":-2.5,"capital":239.99,"late":false}
 {"id":133,"t":1797586840427,"h":20,"at":1797588000000,"s":93.23,"b":38,"so":8,"bo":3,"ask":-9.32,"instant":-59.03,"taken":false,"shadow":true,"roi":-10,"capital":93.23,"late":false}
+{"id":50,"t":1797581444514,"h":120,"at":1797588600000,"s":2399.99,"b":2130,"so":15,"bo":3,"ask":24.99,"instant":-218,"taken":true,"shadow":true,"roi":1.17,"capital":2135,"late":false}
+{"id":368,"t":1797581444514,"h":120,"at":1797588600000,"s":236,"b":199.94,"so":42,"bo":3,"ask":7.4,"instant":-25.05,"taken":true,"shadow":true,"roi":3.61,"capital":205,"late":false}
+{"id":179,"t":1797581444514,"h":120,"at":1797588600000,"s":125,"b":110,"so":35,"bo":22,"ask":5.51,"instant":-7.99,"taken":true,"shadow":true,"roi":5.15,"capital":106.99,"late":false}
+{"id":300,"t":1797581444514,"h":120,"at":1797588600000,"s":219.87,"b":0,"so":48,"bo":0,"ask":16.17,"instant":null,"taken":true,"shadow":true,"roi":8.9,"capital":181.71,"late":false}
+{"id":610,"t":1797581444514,"h":120,"at":1797588600000,"s":125.45,"b":111.11,"so":72,"bo":3,"ask":-2.3,"instant":-15.2,"taken":true,"shadow":true,"roi":-1.99,"capital":115.2,"late":false}
+{"id":928,"t":1797585043356,"h":60,"at":1797588600000,"s":33.99,"b":15,"so":4,"bo":9,"ask":-3.41,"instant":-20.5,"taken":false,"shadow":true,"roi":-10.03,"capital":34,"late":false}
+{"id":168,"t":1797586840427,"h":30,"at":1797588600000,"s":239.98,"b":224.24,"so":196,"bo":9,"ask":-24.01,"instant":-38.17,"taken":false,"shadow":true,"roi":-10,"capital":239.99,"late":false}
+{"id":133,"t":1797586840427,"h":30,"at":1797588600000,"s":93.23,"b":38,"so":8,"bo":3,"ask":-9.32,"instant":-59.03,"taken":false,"shadow":true,"roi":-10,"capital":93.23,"late":false}
