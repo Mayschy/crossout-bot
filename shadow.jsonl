@@ -4457,3 +4457,4 @@
 {"id":1446,"name":"Мясник","t":1797624065113,"sale":1667,"ref":1879.85,"profit":24.87,"roi":1.49,"bo":11,"so":14,"buy":1659.1,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":505,"name":"Доплер","t":1797624065113,"sale":303.03,"ref":363.9,"profit":24.48,"roi":8.08,"bo":12,"so":24,"buy":303.02,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":58,"name":"МВП Торпеда","t":1797624640040,"sale":790.11,"ref":890,"profit":10.89,"roi":1.38,"bo":13,"so":35,"buy":790.1,"act":8,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":114,"name":"Стартер","t":1797625243046,"sale":595,"ref":687.76,"profit":23.98,"roi":4.03,"bo":6,"so":45,"buy":594,"act":6,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
