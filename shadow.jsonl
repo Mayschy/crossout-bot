@@ -4370,3 +4370,5 @@
 {"id":428,"name":"Перехватчик","t":1797577253680,"sale":300,"ref":349.94,"profit":14.95,"roi":4.98,"bo":1,"so":11,"buy":278,"act":1,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":610,"name":"Увабаки (пов.)","t":1797577253680,"sale":116.85,"ref":143.81,"profit":12.58,"roi":10.77,"bo":1,"so":81,"buy":115.2,"act":9,"liq":55,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":248,"name":"Обвинитель 76мм","t":1797578442808,"sale":101.43,"ref":125.69,"profit":11.69,"roi":11.53,"bo":9,"so":30,"buy":100.1,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":339,"name":"Корво","t":1797580862325,"sale":220.12,"ref":265.24,"profit":18.6,"roi":8.45,"bo":11,"so":24,"buy":220,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":117,"name":"КА-2 Маховик","t":1797580862325,"sale":118.52,"ref":148.95,"profit":15.54,"roi":13.11,"bo":6,"so":37,"buy":116.08,"act":11,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
