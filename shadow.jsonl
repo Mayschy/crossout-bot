@@ -4434,3 +4434,6 @@
 {"id":179,"name":"Саврас","t":1797615060396,"sale":105.18,"ref":130,"profit":11.82,"roi":11.24,"bo":17,"so":35,"buy":104.96,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":544,"name":"НА-11 «Шарик»","t":1797615648944,"sale":218,"ref":267.99,"profit":23.19,"roi":10.64,"bo":1,"so":15,"buy":200.01,"act":1,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":568,"name":"Верификатор","t":1797615648944,"sale":111.84,"ref":137.9,"profit":12.27,"roi":10.97,"bo":13,"so":16,"buy":110,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":555,"name":"Бум","t":1797616243377,"sale":108.84,"ref":139.9,"profit":17.07,"roi":15.68,"bo":7,"so":46,"buy":94.14,"act":7,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":3763,"name":"МВП Флагман","t":1797616243377,"sale":436.98,"ref":497,"profit":10.32,"roi":2.36,"bo":33,"so":32,"buy":435.71,"act":8,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":369,"name":"Просветление","t":1797616243377,"sale":241.41,"ref":279.64,"profit":10.27,"roi":4.25,"bo":0,"so":14,"buy":0,"act":3,"liq":20,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
