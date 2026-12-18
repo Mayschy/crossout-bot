@@ -4388,3 +4388,5 @@
 {"id":571,"name":"Генезис","t":1797585650269,"sale":112.14,"ref":139.93,"profit":13.8,"roi":12.3,"bo":6,"so":16,"buy":112.12,"act":7,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":612,"name":"Колесо двойное (пов.)","t":1797585650269,"sale":49.95,"ref":67.76,"profit":11.03,"roi":22.09,"bo":20,"so":2,"buy":49.62,"act":8,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":1467,"name":"АП64 Джоуль (тюн.) (заготовка)","t":1797586254774,"sale":180,"ref":225.12,"profit":22.61,"roi":12.56,"bo":0,"so":23,"buy":0,"act":5,"liq":20,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":168,"name":"Танкутка","t":1797586840427,"sale":239.99,"ref":284.99,"profit":16.5,"roi":6.88,"bo":10,"so":193,"buy":224.25,"act":11,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":133,"name":"Короткая красная лампа","t":1797586840427,"sale":93.23,"ref":120.99,"profit":15.66,"roi":16.8,"bo":3,"so":8,"buy":38,"act":2,"liq":25,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
