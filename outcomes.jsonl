@@ -36041,3 +36041,11 @@
 {"id":419,"t":1797591665265,"h":20,"at":1797592800000,"s":372.94,"b":330,"so":46,"bo":19,"ask":10.84,"instant":-27.81,"taken":true,"shadow":true,"roi":3.34,"capital":324.81,"late":false}
 {"id":29,"t":1797592244204,"h":10,"at":1797592800000,"s":1832.96,"b":1556,"so":11,"bo":9,"ask":16.7,"instant":-232.56,"taken":true,"shadow":true,"roi":1.02,"capital":1632.96,"late":false}
 {"id":29,"t":1797592244204,"h":20,"at":1797593400000,"s":1832.96,"b":1556,"so":12,"bo":9,"ask":16.7,"instant":-232.56,"taken":true,"shadow":true,"roi":1.02,"capital":1632.96,"late":false}
+{"id":3779,"t":1797590443859,"h":60,"at":1797594000000,"s":2400,"b":2180,"so":17,"bo":7,"ask":-21.01,"instant":-219.01,"taken":true,"shadow":false,"roi":-0.96,"capital":2181.01,"late":false}
+{"id":564,"t":1797592841499,"h":20,"at":1797594000000,"s":621,"b":550,"so":18,"bo":2,"ask":38.9,"instant":-25,"taken":true,"shadow":false,"roi":7.48,"capital":520,"late":false}
+{"id":273,"t":1797592842900,"h":20,"at":1797594000000,"s":542.97,"b":452.01,"so":16,"bo":35,"ask":36.66,"instant":-45.2,"taken":true,"shadow":false,"roi":8.11,"capital":452.01,"late":false}
+{"id":168,"t":1797586840427,"h":120,"at":1797594000000,"s":216.17,"b":211.88,"so":191,"bo":2,"ask":-45.44,"instant":-49.3,"taken":false,"shadow":true,"roi":-18.93,"capital":239.99,"late":false}
+{"id":133,"t":1797586840427,"h":120,"at":1797594000000,"s":93.23,"b":38,"so":8,"bo":3,"ask":-9.32,"instant":-59.03,"taken":false,"shadow":true,"roi":-10,"capital":93.23,"late":false}
+{"id":157,"t":1797590443315,"h":60,"at":1797594000000,"s":75.87,"b":30,"so":5,"bo":1,"ask":-7.59,"instant":-48.87,"taken":false,"shadow":true,"roi":-10,"capital":75.87,"late":false}
+{"id":419,"t":1797591665265,"h":30,"at":1797593400000,"s":372.94,"b":331,"so":46,"bo":20,"ask":10.84,"instant":-26.91,"taken":true,"shadow":true,"roi":3.34,"capital":324.81,"late":false}
+{"id":29,"t":1797592244204,"h":30,"at":1797594000000,"s":1832.96,"b":1600,"so":12,"bo":10,"ask":16.7,"instant":-192.96,"taken":true,"shadow":true,"roi":1.02,"capital":1632.96,"late":false}
