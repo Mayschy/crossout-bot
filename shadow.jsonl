@@ -4444,3 +4444,7 @@
 {"id":606,"name":"Титан (пов.)","t":1797618658936,"sale":168,"ref":200,"profit":12,"roi":7.14,"bo":20,"so":23,"buy":160.92,"act":3,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":576,"name":"Гусеница малая","t":1797619241276,"sale":224.95,"ref":276.99,"profit":24.34,"roi":10.82,"bo":29,"so":8,"buy":216,"act":8,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":177,"name":"Орел","t":1797619241276,"sale":36.6,"ref":54.23,"profit":12.21,"roi":33.35,"bo":7,"so":13,"buy":36.57,"act":5,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":1467,"name":"АП64 Джоуль (тюн.) (заготовка)","t":1797621041377,"sale":170.63,"ref":209.98,"profit":18.35,"roi":10.76,"bo":1,"so":27,"buy":169.13,"act":1,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":605,"name":"Титан","t":1797621041377,"sale":89.91,"ref":119.11,"profit":17.29,"roi":19.23,"bo":5,"so":14,"buy":87,"act":7,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":453,"name":"Мириада","t":1797621041377,"sale":333,"ref":384.89,"profit":13.4,"roi":4.02,"bo":30,"so":44,"buy":322,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":444,"name":"МН-Л 200","t":1797621041377,"sale":303.03,"ref":348.46,"profit":10.58,"roi":3.49,"bo":25,"so":70,"buy":301.03,"act":10,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
