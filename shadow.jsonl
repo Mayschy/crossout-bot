@@ -4403,3 +4403,5 @@
 {"id":29,"name":"Торреро","t":1797592244204,"sale":1632.96,"ref":1832.96,"profit":16.7,"roi":1.02,"bo":10,"so":13,"buy":1557,"act":8,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":312,"name":"Эмили","t":1797594044782,"sale":74.43,"ref":94.89,"profit":10.97,"roi":14.74,"bo":3,"so":20,"buy":72.56,"act":3,"liq":45,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":436,"name":"LED «Джек»","t":1797595260347,"sale":214.04,"ref":264,"profit":23.56,"roi":11.01,"bo":5,"so":12,"buy":212.08,"act":6,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":576,"name":"Гусеница малая","t":1797597635375,"sale":215,"ref":256.45,"profit":15.81,"roi":7.35,"bo":36,"so":14,"buy":201.01,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":536,"name":"Мясорубка","t":1797597635375,"sale":280,"ref":327,"profit":14.3,"roi":5.11,"bo":17,"so":74,"buy":274.56,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
