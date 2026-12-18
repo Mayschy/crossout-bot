@@ -2812,3 +2812,5 @@
 {"id":4,"name":"Холодильник","t":1797577886556,"sale":565.09,"ref":690.66,"profit":56.5,"roi":10,"bo":0,"so":33,"buy":0,"act":5,"liq":20,"med":null,"below":null,"gone":null,"dem":null}
 {"id":45,"name":"Мунин","t":1797578443705,"sale":1712,"ref":2172.99,"profit":243.69,"roi":14.23,"bo":0,"so":12,"buy":0,"act":3,"liq":20,"med":null,"below":null,"gone":null,"dem":null}
 {"id":49,"name":"Квант","t":1797579055173,"sale":374.38,"ref":479.75,"profit":57.4,"roi":15.33,"bo":14,"so":21,"buy":360.5,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null}
+{"id":189,"name":"Четкий","t":1797583247965,"sale":192.33,"ref":245.29,"profit":28.43,"roi":14.78,"bo":6,"so":31,"buy":190.01,"act":8,"liq":70,"med":null,"below":null,"gone":null,"dem":null}
+{"id":168,"name":"Танкутка","t":1797583249363,"sale":230,"ref":284,"profit":25.6,"roi":11.13,"bo":6,"so":199,"buy":225,"act":11,"liq":70,"med":null,"below":null,"gone":null,"dem":null}
