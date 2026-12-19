@@ -4567,3 +4567,4 @@
 {"id":504,"name":"Аннигилятор","t":1797694840939,"sale":1020,"ref":1149.9,"profit":14.91,"roi":1.46,"bo":5,"so":12,"buy":1011,"act":1,"liq":50,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":584,"name":"Файер «Новогодний»","t":1797695446863,"sale":232.83,"ref":277.78,"profit":17.17,"roi":7.38,"bo":1,"so":15,"buy":217.02,"act":4,"liq":45,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":335,"name":"Триггер","t":1797697239806,"sale":179.01,"ref":211.08,"profit":10.96,"roi":6.12,"bo":11,"so":17,"buy":179,"act":3,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":555,"name":"Бум","t":1797697860063,"sale":100.43,"ref":132.98,"profit":19.25,"roi":19.17,"bo":10,"so":44,"buy":98.53,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
