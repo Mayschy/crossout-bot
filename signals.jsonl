@@ -2920,3 +2920,5 @@
 {"id":418,"name":"Ураган","t":1797696639518,"sale":2350,"ref":2771.98,"profit":144.78,"roi":6.16,"bo":5,"so":15,"buy":2315,"act":2,"liq":50,"med":null,"below":null,"gone":null,"dem":null}
 {"id":419,"name":"Пламя","t":1797696640904,"sale":340.21,"ref":445.35,"profit":60.61,"roi":17.81,"bo":39,"so":28,"buy":333.48,"act":10,"liq":80,"med":null,"below":null,"gone":null,"dem":null}
 {"id":444,"name":"МН-Л 200","t":1797696642299,"sale":310,"ref":381.98,"profit":33.78,"roi":10.9,"bo":41,"so":73,"buy":305,"act":11,"liq":80,"med":null,"below":null,"gone":null,"dem":null}
+{"id":499,"name":"Тыква-фонарь","t":1797699043942,"sale":190,"ref":277.44,"profit":59.7,"roi":31.42,"bo":9,"so":8,"buy":189.74,"act":2,"liq":60,"med":null,"below":null,"gone":null,"dem":null}
+{"id":428,"name":"Перехватчик","t":1797699045513,"sale":279.8,"ref":360,"profit":44.2,"roi":15.8,"bo":5,"so":16,"buy":277,"act":2,"liq":50,"med":null,"below":null,"gone":null,"dem":null}
