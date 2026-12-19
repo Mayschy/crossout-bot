@@ -2902,3 +2902,5 @@
 {"id":498,"name":"Импеллер","t":1797679864420,"sale":971.03,"ref":1134.9,"profit":50.38,"roi":5.19,"bo":9,"so":10,"buy":900.03,"act":8,"liq":80,"med":null,"below":null,"gone":null,"dem":null}
 {"id":465,"name":"Счетчик урона","t":1797679865829,"sale":256.93,"ref":314.98,"profit":26.55,"roi":10.33,"bo":1,"so":5,"buy":244.81,"act":2,"liq":35,"med":null,"below":null,"gone":null,"dem":null}
 {"id":453,"name":"Мириада","t":1797682244827,"sale":303.1,"ref":364.98,"profit":25.38,"roi":8.37,"bo":26,"so":27,"buy":303.01,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null}
+{"id":27,"name":"Машинист","t":1797686446610,"sale":3585,"ref":4097.26,"profit":102.53,"roi":2.86,"bo":5,"so":4,"buy":3502,"act":2,"liq":50,"med":null,"below":null,"gone":null,"dem":null}
+{"id":35,"name":"Призрак","t":1797686448248,"sale":517.23,"ref":619.92,"profit":40.7,"roi":7.87,"bo":0,"so":24,"buy":0,"act":3,"liq":20,"med":null,"below":null,"gone":null,"dem":null}
