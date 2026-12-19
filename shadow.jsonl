@@ -4521,3 +4521,5 @@
 {"id":236,"name":"Блок питания","t":1797674460199,"sale":250.7,"ref":289.98,"profit":10.28,"roi":4.1,"bo":6,"so":33,"buy":241.1,"act":8,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":464,"name":"Коготь","t":1797675043183,"sale":77.57,"ref":99,"profit":11.53,"roi":14.86,"bo":0,"so":83,"buy":0,"act":8,"liq":25,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":270,"name":"АП50 Шторм","t":1797675043183,"sale":79,"ref":99.99,"profit":10.99,"roi":13.91,"bo":3,"so":11,"buy":68,"act":9,"liq":45,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":484,"name":"ЭУ-1 Заряд","t":1797675638181,"sale":102.07,"ref":133.12,"profit":17.74,"roi":17.38,"bo":19,"so":11,"buy":100.9,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":512,"name":"Р-2 Стужа","t":1797675638181,"sale":28.96,"ref":44.72,"profit":11.29,"roi":38.98,"bo":10,"so":19,"buy":28.95,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
