@@ -4495,3 +4495,7 @@
 {"id":181,"name":"Гепард","t":1797654038962,"sale":109.32,"ref":133.94,"profit":11.23,"roi":10.27,"bo":34,"so":22,"buy":109.29,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":117,"name":"КА-2 Маховик","t":1797657039601,"sale":128.18,"ref":156.09,"profit":12.3,"roi":9.6,"bo":26,"so":30,"buy":128,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":242,"name":"Коммит","t":1797658261091,"sale":1482.93,"ref":1675,"profit":24.57,"roi":1.66,"bo":5,"so":18,"buy":1412.5,"act":4,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":175,"name":"Пляжутка","t":1797659436692,"sale":620,"ref":712.9,"profit":21.61,"roi":3.49,"bo":20,"so":92,"buy":605.71,"act":9,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":482,"name":"Мигалка","t":1797659436692,"sale":206.27,"ref":250,"profit":18.73,"roi":9.08,"bo":1,"so":8,"buy":192.49,"act":2,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":138,"name":"Желтая лампа","t":1797659436692,"sale":40,"ref":56.03,"profit":10.43,"roi":26.07,"bo":2,"so":4,"buy":39.74,"act":1,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":576,"name":"Гусеница малая","t":1797659436692,"sale":215,"ref":250,"profit":10,"roi":4.65,"bo":26,"so":58,"buy":214.11,"act":1,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
