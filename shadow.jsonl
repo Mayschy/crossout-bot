@@ -4491,3 +4491,5 @@
 {"id":1206,"name":"Стальной мяч","t":1797648651733,"sale":160,"ref":199.19,"profit":19.27,"roi":12.04,"bo":2,"so":30,"buy":133.65,"act":1,"liq":25,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":635,"name":"Колесо багги (пов.)","t":1797649835816,"sale":166.03,"ref":195.95,"profit":10.32,"roi":6.22,"bo":6,"so":19,"buy":163.45,"act":1,"liq":50,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":309,"name":"Синус-0","t":1797651645551,"sale":114,"ref":138.68,"profit":10.81,"roi":9.48,"bo":24,"so":31,"buy":113.01,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":484,"name":"ЭУ-1 Заряд","t":1797654038962,"sale":101.77,"ref":133.34,"profit":18.24,"roi":17.92,"bo":18,"so":2,"buy":100.05,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":181,"name":"Гепард","t":1797654038962,"sale":109.32,"ref":133.94,"profit":11.23,"roi":10.27,"bo":34,"so":22,"buy":109.29,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
