@@ -4508,3 +4508,5 @@
 {"id":565,"name":"Хамелеон","t":1797668438681,"sale":91.87,"ref":121.26,"profit":17.26,"roi":18.79,"bo":18,"so":24,"buy":91.18,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":59,"name":"Мигалка скорой","t":1797669052461,"sale":219.54,"ref":265.18,"profit":19.12,"roi":8.71,"bo":8,"so":8,"buy":210,"act":2,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":184,"name":"Исполин","t":1797669052461,"sale":160,"ref":190.99,"profit":11.89,"roi":7.43,"bo":0,"so":48,"buy":0,"act":7,"liq":25,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":191,"name":"Уткинатор","t":1797669642372,"sale":221.63,"ref":268.98,"profit":20.45,"roi":9.23,"bo":12,"so":14,"buy":218.78,"act":3,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":236,"name":"Блок питания","t":1797669642372,"sale":270,"ref":318.99,"profit":17.09,"roi":6.33,"bo":7,"so":34,"buy":241.1,"act":10,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
