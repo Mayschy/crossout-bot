@@ -4523,3 +4523,5 @@
 {"id":270,"name":"АП50 Шторм","t":1797675043183,"sale":79,"ref":99.99,"profit":10.99,"roi":13.91,"bo":3,"so":11,"buy":68,"act":9,"liq":45,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":484,"name":"ЭУ-1 Заряд","t":1797675638181,"sale":102.07,"ref":133.12,"profit":17.74,"roi":17.38,"bo":19,"so":11,"buy":100.9,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":512,"name":"Р-2 Стужа","t":1797675638181,"sale":28.96,"ref":44.72,"profit":11.29,"roi":38.98,"bo":10,"so":19,"buy":28.95,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":578,"name":"Гусеница укрепленная","t":1797676256283,"sale":145.17,"ref":184.91,"profit":21.25,"roi":14.64,"bo":15,"so":17,"buy":141.74,"act":8,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":440,"name":"Фламинго","t":1797676256283,"sale":96.92,"ref":128.11,"profit":18.38,"roi":18.96,"bo":5,"so":4,"buy":94.65,"act":5,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}

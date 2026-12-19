@@ -2893,3 +2893,5 @@
 {"id":174,"name":"Веснутка","t":1797671445371,"sale":1000,"ref":1200,"profit":80,"roi":8,"bo":15,"so":131,"buy":950,"act":9,"liq":80,"med":null,"below":null,"gone":null,"dem":null}
 {"id":563,"name":"Синхронизатор","t":1797672057389,"sale":280.43,"ref":356.89,"profit":40.77,"roi":14.54,"bo":0,"so":24,"buy":0,"act":10,"liq":25,"med":null,"below":null,"gone":null,"dem":null}
 {"id":41,"name":"Аякс","t":1797672668082,"sale":2009.68,"ref":2269,"profit":32.42,"roi":1.61,"bo":7,"so":36,"buy":2000,"act":6,"liq":70,"med":null,"below":null,"gone":null,"dem":null}
+{"id":336,"name":"Деструктор","t":1797676257184,"sale":953.95,"ref":1209,"profit":134.15,"roi":14.06,"bo":4,"so":12,"buy":953.94,"act":5,"liq":60,"med":null,"below":null,"gone":null,"dem":null}
+{"id":377,"name":"Пульсар","t":1797676258706,"sale":2600.24,"ref":2964,"profit":67.36,"roi":2.59,"bo":5,"so":42,"buy":2600.01,"act":7,"liq":70,"med":null,"below":null,"gone":null,"dem":null}
