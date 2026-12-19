@@ -4608,3 +4608,5 @@
 {"id":625,"name":"Затворник (пов.)","t":1797717671664,"sale":148,"ref":179.89,"profit":13.9,"roi":9.39,"bo":46,"so":28,"buy":142.77,"act":11,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":1298,"name":"Туманные болота","t":1797720042547,"sale":21.69,"ref":40.75,"profit":14.99,"roi":69.09,"bo":2,"so":3,"buy":21.52,"act":1,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":463,"name":"Отшельник","t":1797720042547,"sale":500,"ref":570.73,"profit":13.66,"roi":2.73,"bo":16,"so":21,"buy":445.24,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":457,"name":"Снабжение","t":1797721844890,"sale":60.66,"ref":80.64,"profit":11.92,"roi":19.64,"bo":19,"so":27,"buy":60.12,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":496,"name":"СВ-2 Буревестник","t":1797721844890,"sale":300,"ref":345,"profit":10.5,"roi":3.5,"bo":12,"so":11,"buy":288,"act":2,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
