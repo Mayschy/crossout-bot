@@ -4517,3 +4517,5 @@
 {"id":284,"name":"Панацея","t":1797673247725,"sale":344.77,"ref":401,"profit":16.13,"roi":4.68,"bo":4,"so":26,"buy":322.01,"act":5,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":189,"name":"Четкий","t":1797673837963,"sale":196,"ref":238.7,"profit":18.83,"roi":9.61,"bo":15,"so":37,"buy":195.01,"act":8,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":19,"name":"Ермак","t":1797673837963,"sale":250,"ref":294.9,"profit":15.41,"roi":6.16,"bo":5,"so":11,"buy":230.28,"act":3,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":465,"name":"Счетчик урона","t":1797674460199,"sale":264.09,"ref":314.98,"profit":19.39,"roi":7.34,"bo":1,"so":4,"buy":244.81,"act":3,"liq":45,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":236,"name":"Блок питания","t":1797674460199,"sale":250.7,"ref":289.98,"profit":10.28,"roi":4.1,"bo":6,"so":33,"buy":241.1,"act":8,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
