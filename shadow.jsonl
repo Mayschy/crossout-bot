@@ -4577,3 +4577,7 @@
 {"id":497,"name":"Колибри","t":1797702038744,"sale":322.3,"ref":380,"profit":19.7,"roi":6.11,"bo":0,"so":29,"buy":0,"act":2,"liq":10,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":1048,"name":"Сажа","t":1797702038744,"sale":100.76,"ref":129.99,"profit":16.23,"roi":16.11,"bo":3,"so":3,"buy":40,"act":2,"liq":25,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":9,"name":"Джаннаби","t":1797702038744,"sale":290,"ref":334.82,"profit":11.34,"roi":3.91,"bo":10,"so":18,"buy":278.15,"act":9,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":1464,"name":"Икар I","t":1797702641365,"sale":391,"ref":455.67,"profit":19.1,"roi":4.89,"bo":18,"so":40,"buy":390,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":565,"name":"Хамелеон","t":1797702641365,"sale":91.07,"ref":119.16,"profit":16.17,"roi":17.76,"bo":10,"so":22,"buy":88,"act":8,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":179,"name":"Саврас","t":1797702641365,"sale":114.42,"ref":142.9,"profit":14.19,"roi":12.4,"bo":16,"so":18,"buy":111.01,"act":11,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":503,"name":"Аргус","t":1797702641365,"sale":356.4,"ref":408.4,"profit":11.16,"roi":3.13,"bo":1,"so":14,"buy":352.61,"act":4,"liq":45,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
