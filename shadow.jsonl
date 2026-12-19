@@ -4549,3 +4549,8 @@
 {"id":20,"name":"Вой","t":1797687050532,"sale":1056.02,"ref":1200,"profit":23.98,"roi":2.27,"bo":1,"so":10,"buy":1048,"act":4,"liq":45,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":296,"name":"АП62 Терм","t":1797687050532,"sale":120.48,"ref":152,"profit":16.32,"roi":13.55,"bo":0,"so":83,"buy":0,"act":6,"liq":25,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":138,"name":"Желтая лампа","t":1797687050532,"sale":39.74,"ref":56.03,"profit":10.69,"roi":26.89,"bo":0,"so":5,"buy":0,"act":1,"liq":10,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":176,"name":"Ниндзютка","t":1797687643779,"sale":1688.87,"ref":1900,"profit":21.13,"roi":1.25,"bo":24,"so":7,"buy":1552,"act":11,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":635,"name":"Колесо багги (пов.)","t":1797687643779,"sale":154.66,"ref":189.94,"profit":16.29,"roi":10.53,"bo":1,"so":45,"buy":153.11,"act":7,"liq":55,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":592,"name":"Панджи","t":1797687643779,"sale":435.57,"ref":500,"profit":14.43,"roi":3.31,"bo":0,"so":34,"buy":0,"act":5,"liq":20,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":584,"name":"Файер «Новогодний»","t":1797687643779,"sale":240.84,"ref":280,"profit":11.16,"roi":4.63,"bo":1,"so":14,"buy":217.02,"act":1,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":625,"name":"Затворник (пов.)","t":1797687643779,"sale":137.21,"ref":164.7,"profit":11.02,"roi":8.03,"bo":30,"so":21,"buy":137.2,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
