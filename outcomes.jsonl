@@ -36807,3 +36807,11 @@
 {"id":482,"t":1797659436692,"h":20,"at":1797660600000,"s":206.27,"b":192.49,"so":8,"bo":1,"ask":-20.63,"instant":-33.03,"taken":false,"shadow":true,"roi":-10,"capital":206.27,"late":false}
 {"id":138,"t":1797659436692,"h":20,"at":1797660600000,"s":40,"b":39.74,"so":4,"bo":2,"ask":-4,"instant":-4.23,"taken":false,"shadow":true,"roi":-10,"capital":40,"late":false}
 {"id":576,"t":1797659436692,"h":20,"at":1797660600000,"s":215,"b":214.11,"so":58,"bo":26,"ask":-21.5,"instant":-22.3,"taken":false,"shadow":true,"roi":-10,"capital":215,"late":false}
+{"id":153,"t":1797659437233,"h":30,"at":1797661200000,"s":211.23,"b":209.29,"so":6,"bo":2,"ask":-21.12,"instant":-22.87,"taken":false,"shadow":false,"roi":-10,"capital":211.23,"late":false}
+{"id":95,"t":1797659438688,"h":30,"at":1797661200000,"s":214.05,"b":197.56,"so":4,"bo":6,"ask":-21.41,"instant":-36.25,"taken":false,"shadow":false,"roi":-10,"capital":214.05,"late":false}
+{"id":484,"t":1797654038962,"h":120,"at":1797661200000,"s":132,"b":100.09,"so":4,"bo":19,"ask":17.03,"instant":-11.69,"taken":true,"shadow":true,"roi":16.73,"capital":101.77,"late":false}
+{"id":181,"t":1797654038962,"h":120,"at":1797661200000,"s":130,"b":109.16,"so":24,"bo":34,"ask":7.68,"instant":-11.08,"taken":true,"shadow":true,"roi":7.03,"capital":109.32,"late":false}
+{"id":175,"t":1797659436692,"h":30,"at":1797661200000,"s":699.9,"b":611,"so":95,"bo":21,"ask":9.91,"instant":-70.1,"taken":true,"shadow":true,"roi":1.6,"capital":620,"late":false}
+{"id":482,"t":1797659436692,"h":30,"at":1797661200000,"s":206.27,"b":192.49,"so":8,"bo":1,"ask":-20.63,"instant":-33.03,"taken":false,"shadow":true,"roi":-10,"capital":206.27,"late":false}
+{"id":138,"t":1797659436692,"h":30,"at":1797661200000,"s":56.03,"b":39.74,"so":3,"bo":2,"ask":10.43,"instant":-4.23,"taken":true,"shadow":true,"roi":26.07,"capital":40,"late":false}
+{"id":576,"t":1797659436692,"h":30,"at":1797661200000,"s":215,"b":214.11,"so":58,"bo":26,"ask":-21.5,"instant":-22.3,"taken":false,"shadow":true,"roi":-10,"capital":215,"late":false}
