@@ -4486,3 +4486,5 @@
 {"id":584,"name":"Файер «Новогодний»","t":1797640258569,"sale":227.62,"ref":280.33,"profit":24.68,"roi":10.84,"bo":1,"so":19,"buy":216.95,"act":4,"liq":45,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":625,"name":"Затворник (пов.)","t":1797645050521,"sale":136,"ref":174.33,"profit":20.9,"roi":15.37,"bo":21,"so":30,"buy":135.26,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":106,"name":"«Титаник»","t":1797646838850,"sale":225.86,"ref":273.59,"profit":20.37,"roi":9.02,"bo":3,"so":7,"buy":225.7,"act":1,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":440,"name":"Фламинго","t":1797647449179,"sale":94.65,"ref":120.49,"profit":13.79,"roi":14.57,"bo":4,"so":8,"buy":88,"act":1,"liq":50,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":1155,"name":"Квадратная платформа 30×30×6","t":1797647449179,"sale":20.96,"ref":34.58,"profit":10.16,"roi":48.48,"bo":1,"so":2,"buy":19.83,"act":1,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
