@@ -2917,3 +2917,6 @@
 {"id":1206,"name":"Стальной мяч","t":1797694841869,"sale":125.82,"ref":199.19,"profit":53.45,"roi":42.48,"bo":0,"so":10,"buy":0,"act":3,"liq":20,"med":null,"below":null,"gone":null,"dem":null}
 {"id":261,"name":"Б12 Голубка","t":1797694843568,"sale":1100,"ref":1277.95,"profit":50.15,"roi":4.56,"bo":1,"so":16,"buy":1099.62,"act":3,"liq":45,"med":null,"below":null,"gone":null,"dem":null}
 {"id":687,"name":"Комплект снаряжения У3","t":1797694845182,"sale":212.61,"ref":265.95,"profit":26.74,"roi":12.58,"bo":0,"so":45,"buy":0,"act":6,"liq":25,"med":null,"below":null,"gone":null,"dem":null}
+{"id":418,"name":"Ураган","t":1797696639518,"sale":2350,"ref":2771.98,"profit":144.78,"roi":6.16,"bo":5,"so":15,"buy":2315,"act":2,"liq":50,"med":null,"below":null,"gone":null,"dem":null}
+{"id":419,"name":"Пламя","t":1797696640904,"sale":340.21,"ref":445.35,"profit":60.61,"roi":17.81,"bo":39,"so":28,"buy":333.48,"act":10,"liq":80,"med":null,"below":null,"gone":null,"dem":null}
+{"id":444,"name":"МН-Л 200","t":1797696642299,"sale":310,"ref":381.98,"profit":33.78,"roi":10.9,"bo":41,"so":73,"buy":305,"act":11,"liq":80,"med":null,"below":null,"gone":null,"dem":null}
