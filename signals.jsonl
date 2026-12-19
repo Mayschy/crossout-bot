@@ -2898,3 +2898,6 @@
 {"id":67,"name":"Цикада","t":1797676838682,"sale":1818,"ref":2194.76,"profit":157.28,"roi":8.65,"bo":1,"so":27,"buy":1766.46,"act":5,"liq":45,"med":null,"below":null,"gone":null,"dem":null}
 {"id":563,"name":"Синхронизатор","t":1797676840099,"sale":270.17,"ref":339.99,"profit":35.82,"roi":13.26,"bo":1,"so":34,"buy":270.09,"act":10,"liq":55,"med":null,"below":null,"gone":null,"dem":null}
 {"id":4,"name":"Холодильник","t":1797676841604,"sale":508.07,"ref":594.99,"profit":27.42,"roi":5.4,"bo":1,"so":24,"buy":505.14,"act":6,"liq":55,"med":null,"below":null,"gone":null,"dem":null}
+{"id":3795,"name":"Спектральный анализ","t":1797679862914,"sale":1300,"ref":1983.09,"profit":484.78,"roi":37.29,"bo":0,"so":4,"buy":0,"act":1,"liq":10,"med":null,"below":null,"gone":null,"dem":null}
+{"id":498,"name":"Импеллер","t":1797679864420,"sale":971.03,"ref":1134.9,"profit":50.38,"roi":5.19,"bo":9,"so":10,"buy":900.03,"act":8,"liq":80,"med":null,"below":null,"gone":null,"dem":null}
+{"id":465,"name":"Счетчик урона","t":1797679865829,"sale":256.93,"ref":314.98,"profit":26.55,"roi":10.33,"bo":1,"so":5,"buy":244.81,"act":2,"liq":35,"med":null,"below":null,"gone":null,"dem":null}
