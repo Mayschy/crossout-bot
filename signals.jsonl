@@ -2882,3 +2882,6 @@
 {"id":422,"name":"Рой","t":1797661239627,"sale":3261.34,"ref":3658.99,"profit":31.75,"roi":0.97,"bo":9,"so":21,"buy":3261.24,"act":2,"liq":60,"med":null,"below":null,"gone":null,"dem":null}
 {"id":498,"name":"Импеллер","t":1797662438491,"sale":859.59,"ref":1078.8,"profit":111.33,"roi":12.95,"bo":9,"so":13,"buy":857.03,"act":2,"liq":60,"med":null,"below":null,"gone":null,"dem":null}
 {"id":11,"name":"Мертвец","t":1797664258843,"sale":1129.93,"ref":1299.99,"profit":40.06,"roi":3.55,"bo":0,"so":22,"buy":0,"act":2,"liq":10,"med":null,"below":null,"gone":null,"dem":null}
+{"id":642,"name":"Низкий просвет (пов.)","t":1797666045498,"sale":609.01,"ref":870,"profit":173.99,"roi":28.57,"bo":36,"so":19,"buy":609,"act":3,"liq":70,"med":null,"below":null,"gone":null,"dem":null}
+{"id":645,"name":"Низкий просвет","t":1797666046933,"sale":298.01,"ref":434.99,"profit":93.48,"roi":31.37,"bo":4,"so":13,"buy":298,"act":6,"liq":70,"med":null,"below":null,"gone":null,"dem":null}
+{"id":317,"name":"Дамка","t":1797666048595,"sale":1200.54,"ref":1398,"profit":57.66,"roi":4.8,"bo":5,"so":28,"buy":1200.52,"act":3,"liq":60,"med":null,"below":null,"gone":null,"dem":null}
