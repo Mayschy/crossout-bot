@@ -4541,3 +4541,6 @@
 {"id":368,"name":"Астрей","t":1797684644166,"sale":188,"ref":230,"profit":19,"roi":10.11,"bo":12,"so":29,"buy":187.67,"act":10,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":357,"name":"Молотобой","t":1797685259999,"sale":1090,"ref":1236.41,"profit":22.77,"roi":2.09,"bo":15,"so":5,"buy":1000,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":455,"name":"Боеукладка","t":1797685259999,"sale":110,"ref":133.94,"profit":10.55,"roi":9.59,"bo":17,"so":56,"buy":108.01,"act":10,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":184,"name":"Исполин","t":1797685784461,"sale":150,"ref":188.92,"profit":20.03,"roi":13.35,"bo":1,"so":60,"buy":145,"act":10,"liq":55,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":563,"name":"Синхронизатор","t":1797685784461,"sale":255.08,"ref":300,"profit":14.92,"roi":5.85,"bo":0,"so":39,"buy":0,"act":9,"liq":25,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":555,"name":"Бум","t":1797685784461,"sale":100,"ref":123,"profit":10.7,"roi":10.7,"bo":4,"so":52,"buy":87.64,"act":8,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
