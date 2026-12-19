@@ -4606,3 +4606,5 @@
 {"id":236,"name":"Блок питания","t":1797716444921,"sale":210.83,"ref":260,"profit":23.17,"roi":10.99,"bo":0,"so":38,"buy":0,"act":7,"liq":25,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":631,"name":"Бигфут (пов.)","t":1797717671664,"sale":215.96,"ref":260,"profit":18.04,"roi":8.35,"bo":4,"so":37,"buy":208.01,"act":5,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":625,"name":"Затворник (пов.)","t":1797717671664,"sale":148,"ref":179.89,"profit":13.9,"roi":9.39,"bo":46,"so":28,"buy":142.77,"act":11,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":1298,"name":"Туманные болота","t":1797720042547,"sale":21.69,"ref":40.75,"profit":14.99,"roi":69.09,"bo":2,"so":3,"buy":21.52,"act":1,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":463,"name":"Отшельник","t":1797720042547,"sale":500,"ref":570.73,"profit":13.66,"roi":2.73,"bo":16,"so":21,"buy":445.24,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
