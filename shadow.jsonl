@@ -4499,3 +4499,6 @@
 {"id":482,"name":"Мигалка","t":1797659436692,"sale":206.27,"ref":250,"profit":18.73,"roi":9.08,"bo":1,"so":8,"buy":192.49,"act":2,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":138,"name":"Желтая лампа","t":1797659436692,"sale":40,"ref":56.03,"profit":10.43,"roi":26.07,"bo":2,"so":4,"buy":39.74,"act":1,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":576,"name":"Гусеница малая","t":1797659436692,"sale":215,"ref":250,"profit":10,"roi":4.65,"bo":26,"so":58,"buy":214.11,"act":1,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":9,"name":"Джаннаби","t":1797664257928,"sale":277.02,"ref":334.86,"profit":24.35,"roi":8.79,"bo":8,"so":18,"buy":277.01,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":368,"name":"Астрей","t":1797664257928,"sale":191,"ref":234.43,"profit":19.99,"roi":10.46,"bo":13,"so":28,"buy":190.94,"act":8,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":419,"name":"Пламя","t":1797664257928,"sale":350.89,"ref":409.35,"profit":17.53,"roi":4.99,"bo":27,"so":12,"buy":350,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
