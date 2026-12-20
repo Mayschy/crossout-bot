@@ -2976,3 +2976,5 @@
 {"id":384,"name":"Дзюбокко","t":1797760239446,"sale":1000.03,"ref":1232,"profit":108.77,"roi":10.88,"bo":4,"so":13,"buy":1000,"act":1,"liq":50,"med":null,"below":null,"gone":null,"dem":null}
 {"id":575,"name":"Гусеница танковая","t":1797762045384,"sale":680,"ref":799.98,"profit":39.98,"roi":5.88,"bo":20,"so":19,"buy":652,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null}
 {"id":480,"name":"Тати","t":1797762046772,"sale":276,"ref":339.59,"profit":29.63,"roi":10.74,"bo":6,"so":22,"buy":272.05,"act":4,"liq":60,"med":null,"below":null,"gone":null,"dem":null}
+{"id":7,"name":"Бастион","t":1797763254089,"sale":313.48,"ref":399,"profit":45.62,"roi":14.55,"bo":0,"so":51,"buy":0,"act":9,"liq":25,"med":null,"below":null,"gone":null,"dem":null}
+{"id":326,"name":"Вальс","t":1797763255845,"sale":1448.95,"ref":1648.95,"profit":35.11,"roi":2.42,"bo":16,"so":15,"buy":1285.35,"act":6,"liq":70,"med":null,"below":null,"gone":null,"dem":null}
