@@ -4712,3 +4712,6 @@
 {"id":563,"name":"Синхронизатор","t":1797801041725,"sale":293,"ref":347,"profit":19.3,"roi":6.59,"bo":20,"so":17,"buy":278.02,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":425,"name":"Икар IV","t":1797801638436,"sale":730.01,"ref":829,"profit":16.09,"roi":2.2,"bo":52,"so":25,"buy":730,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":117,"name":"КА-2 Маховик","t":1797801638436,"sale":130,"ref":157.51,"profit":11.76,"roi":9.05,"bo":33,"so":17,"buy":126,"act":9,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":465,"name":"Счетчик урона","t":1797804931387,"sale":244.66,"ref":299,"profit":24.44,"roi":9.99,"bo":0,"so":28,"buy":0,"act":1,"liq":10,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":354,"name":"Фафнир","t":1797804931387,"sale":358.04,"ref":424,"profit":23.56,"roi":6.58,"bo":1,"so":31,"buy":358.03,"act":2,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":1388,"name":"Северная сказка","t":1797804931387,"sale":107.46,"ref":138.26,"profit":16.97,"roi":15.8,"bo":2,"so":7,"buy":71,"act":1,"liq":25,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
