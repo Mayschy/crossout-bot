@@ -4690,3 +4690,6 @@
 {"id":81,"name":"Дамоклов меч","t":1797784252511,"sale":60.1,"ref":77.99,"profit":10.09,"roi":16.79,"bo":0,"so":6,"buy":0,"act":2,"liq":10,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":629,"name":"Колесо броневика (пов.)","t":1797785441514,"sale":50.88,"ref":68.13,"profit":10.44,"roi":20.51,"bo":0,"so":7,"buy":0,"act":7,"liq":25,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":700,"name":"Комплект снаряжения С1","t":1797785441514,"sale":88.66,"ref":109.94,"profit":10.29,"roi":11.6,"bo":3,"so":49,"buy":88.55,"act":3,"liq":45,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":506,"name":"Максвелл","t":1797786057557,"sale":103.91,"ref":140.82,"profit":22.83,"roi":21.97,"bo":10,"so":1,"buy":99.5,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":236,"name":"Блок питания","t":1797786057557,"sale":230,"ref":273.58,"profit":16.22,"roi":7.05,"bo":5,"so":40,"buy":216.42,"act":8,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":637,"name":"Заточка (пов.)","t":1797786057557,"sale":53.68,"ref":71.96,"profit":11.08,"roi":20.65,"bo":13,"so":13,"buy":53.67,"act":3,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
