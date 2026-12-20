@@ -4635,3 +4635,5 @@
 {"id":485,"name":"Бутстрэп","t":1797754843300,"sale":701.05,"ref":800,"profit":18.95,"roi":2.7,"bo":14,"so":21,"buy":701,"act":9,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":272,"name":"Нагваль","t":1797755464704,"sale":532.02,"ref":617.97,"profit":24.15,"roi":4.54,"bo":31,"so":19,"buy":532.01,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":646,"name":"Атом","t":1797756038394,"sale":191.4,"ref":224.99,"profit":11.09,"roi":5.79,"bo":23,"so":54,"buy":190,"act":9,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":1462,"name":"Гоплит","t":1797757260603,"sale":1600,"ref":1800,"profit":20,"roi":1.25,"bo":9,"so":2,"buy":1550,"act":2,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":184,"name":"Исполин","t":1797757260603,"sale":155.01,"ref":184.96,"profit":11.45,"roi":7.39,"bo":10,"so":44,"buy":154.73,"act":10,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
