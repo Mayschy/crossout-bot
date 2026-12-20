@@ -4693,3 +4693,5 @@
 {"id":506,"name":"Максвелл","t":1797786057557,"sale":103.91,"ref":140.82,"profit":22.83,"roi":21.97,"bo":10,"so":1,"buy":99.5,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":236,"name":"Блок питания","t":1797786057557,"sale":230,"ref":273.58,"profit":16.22,"roi":7.05,"bo":5,"so":40,"buy":216.42,"act":8,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":637,"name":"Заточка (пов.)","t":1797786057557,"sale":53.68,"ref":71.96,"profit":11.08,"roi":20.65,"bo":13,"so":13,"buy":53.67,"act":3,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":236,"name":"Блок питания","t":1797786643576,"sale":222.49,"ref":273.58,"profit":23.73,"roi":10.67,"bo":5,"so":41,"buy":216.42,"act":8,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":179,"name":"Саврас","t":1797786643576,"sale":110.03,"ref":134.36,"profit":10.89,"roi":9.9,"bo":9,"so":33,"buy":110,"act":10,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
