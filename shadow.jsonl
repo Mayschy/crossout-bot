@@ -4652,3 +4652,10 @@
 {"id":3780,"name":"Буран (тюн.) (заготовка)","t":1797762649834,"sale":86.01,"ref":110.68,"profit":13.6,"roi":15.81,"bo":29,"so":5,"buy":86,"act":3,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":485,"name":"Бутстрэп","t":1797762649834,"sale":690,"ref":777.78,"profit":10,"roi":1.45,"bo":11,"so":27,"buy":646,"act":9,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":184,"name":"Исполин","t":1797763842168,"sale":150,"ref":179,"profit":11.1,"roi":7.4,"bo":0,"so":43,"buy":0,"act":9,"liq":25,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":518,"name":"Оберег","t":1797764457867,"sale":333.02,"ref":396.98,"profit":24.26,"roi":7.29,"bo":30,"so":44,"buy":333,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":184,"name":"Исполин","t":1797764457867,"sale":140,"ref":179,"profit":21.1,"roi":15.07,"bo":0,"so":44,"buy":0,"act":10,"liq":25,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":622,"name":"Виджет","t":1797764457867,"sale":228,"ref":269.67,"profit":14.7,"roi":6.45,"bo":1,"so":31,"buy":214.28,"act":5,"liq":45,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":555,"name":"Бум","t":1797764457867,"sale":106.2,"ref":133.34,"profit":13.81,"roi":13,"bo":19,"so":38,"buy":105.3,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":44,"name":"Агрессор","t":1797764457867,"sale":320,"ref":370,"profit":13,"roi":4.06,"bo":7,"so":7,"buy":312.59,"act":7,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":440,"name":"Фламинго","t":1797764457867,"sale":90,"ref":112.6,"profit":11.34,"roi":12.6,"bo":5,"so":13,"buy":87.36,"act":8,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":300,"name":"П-26 Заградитель","t":1797764457867,"sale":185.23,"ref":217.76,"profit":10.75,"roi":5.81,"bo":34,"so":43,"buy":185.2,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
