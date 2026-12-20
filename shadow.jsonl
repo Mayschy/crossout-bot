@@ -4638,3 +4638,5 @@
 {"id":1462,"name":"Гоплит","t":1797757260603,"sale":1600,"ref":1800,"profit":20,"roi":1.25,"bo":9,"so":2,"buy":1550,"act":2,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":184,"name":"Исполин","t":1797757260603,"sale":155.01,"ref":184.96,"profit":11.45,"roi":7.39,"bo":10,"so":44,"buy":154.73,"act":10,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":635,"name":"Колесо багги (пов.)","t":1797757838272,"sale":168.19,"ref":204.4,"profit":15.77,"roi":9.38,"bo":3,"so":32,"buy":167.41,"act":4,"liq":45,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":3789,"name":"Фаэтон","t":1797758453793,"sale":435,"ref":499.96,"profit":14.96,"roi":3.44,"bo":21,"so":40,"buy":434.99,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":440,"name":"Фламинго","t":1797758453793,"sale":90,"ref":112.6,"profit":11.34,"roi":12.6,"bo":17,"so":18,"buy":88.44,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
