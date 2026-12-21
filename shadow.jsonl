@@ -4725,3 +4725,6 @@
 {"id":430,"name":"Запал","t":1797818347946,"sale":111.42,"ref":143.99,"profit":18.17,"roi":16.31,"bo":15,"so":7,"buy":108.65,"act":2,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":1316,"name":"Дыхание тьмы","t":1797820252729,"sale":25.05,"ref":40,"profit":10.95,"roi":43.71,"bo":2,"so":3,"buy":12.42,"act":3,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":635,"name":"Колесо багги (пов.)","t":1797822658476,"sale":157.8,"ref":188,"profit":11.4,"roi":7.22,"bo":2,"so":42,"buy":153.11,"act":1,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":335,"name":"Триггер","t":1797823239472,"sale":168.65,"ref":215,"profit":24.85,"roi":14.73,"bo":12,"so":18,"buy":168.5,"act":3,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":184,"name":"Исполин","t":1797823239472,"sale":140,"ref":169.98,"profit":12.98,"roi":9.27,"bo":21,"so":33,"buy":137.67,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":610,"name":"Увабаки (пов.)","t":1797823239472,"sale":115,"ref":138.89,"profit":10,"roi":8.7,"bo":21,"so":20,"buy":114.16,"act":3,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
