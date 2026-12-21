@@ -4767,3 +4767,6 @@
 {"id":321,"name":"Мельник","t":1797864645627,"sale":390,"ref":455.53,"profit":19.98,"roi":5.12,"bo":7,"so":30,"buy":370.66,"act":5,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":453,"name":"Мириада","t":1797865846142,"sale":367.93,"ref":419.96,"profit":10.03,"roi":2.73,"bo":28,"so":28,"buy":365.56,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":494,"name":"НВ-2 Клён","t":1797866463438,"sale":495,"ref":567.66,"profit":15.89,"roi":3.21,"bo":6,"so":7,"buy":480.26,"act":3,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":563,"name":"Синхронизатор","t":1797868240102,"sale":287,"ref":344.98,"profit":23.48,"roi":8.18,"bo":13,"so":14,"buy":279.11,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":496,"name":"СВ-2 Буревестник","t":1797868240102,"sale":291.82,"ref":349.99,"profit":23.17,"roi":7.94,"bo":11,"so":9,"buy":291.62,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":184,"name":"Исполин","t":1797868240102,"sale":137.12,"ref":169.97,"profit":15.85,"roi":11.56,"bo":10,"so":25,"buy":137.11,"act":10,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
