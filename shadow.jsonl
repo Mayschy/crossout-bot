@@ -4733,3 +4733,5 @@
 {"id":318,"name":"Ётун","t":1797830439482,"sale":480.01,"ref":555.99,"profit":20.38,"roi":4.25,"bo":12,"so":20,"buy":480,"act":2,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":1292,"name":"Камуфляж: Болото","t":1797830439482,"sale":49.11,"ref":69.85,"profit":13.75,"roi":28.01,"bo":0,"so":4,"buy":0,"act":1,"liq":10,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":457,"name":"Снабжение","t":1797834039953,"sale":61.17,"ref":81.96,"profit":12.59,"roi":20.59,"bo":25,"so":5,"buy":61.02,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":506,"name":"Максвелл","t":1797838845264,"sale":104.31,"ref":129.5,"profit":12.24,"roi":11.73,"bo":9,"so":20,"buy":104.1,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":246,"name":"Палач 88мм","t":1797838845264,"sale":351,"ref":403.5,"profit":12.15,"roi":3.46,"bo":34,"so":28,"buy":350.03,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
