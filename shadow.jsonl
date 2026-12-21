@@ -4739,3 +4739,5 @@
 {"id":481,"name":"Темпура","t":1797841237672,"sale":86.22,"ref":107.38,"profit":10.42,"roi":12.09,"bo":2,"so":66,"buy":84.6,"act":4,"liq":45,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":635,"name":"Колесо багги (пов.)","t":1797842444568,"sale":148.42,"ref":187.95,"profit":20.74,"roi":13.97,"bo":2,"so":53,"buy":148.41,"act":5,"liq":45,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":320,"name":"ПУ13 Уравнитель","t":1797843655587,"sale":297,"ref":354.9,"profit":22.41,"roi":7.55,"bo":17,"so":30,"buy":284,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":568,"name":"Верификатор","t":1797845456712,"sale":100.11,"ref":124.99,"profit":12.38,"roi":12.37,"bo":17,"so":14,"buy":100.1,"act":8,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":284,"name":"Панацея","t":1797845456712,"sale":320.02,"ref":368,"profit":11.18,"roi":3.49,"bo":13,"so":26,"buy":320.01,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
