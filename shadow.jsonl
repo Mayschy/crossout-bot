@@ -4770,3 +4770,6 @@
 {"id":563,"name":"Синхронизатор","t":1797868240102,"sale":287,"ref":344.98,"profit":23.48,"roi":8.18,"bo":13,"so":14,"buy":279.11,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":496,"name":"СВ-2 Буревестник","t":1797868240102,"sale":291.82,"ref":349.99,"profit":23.17,"roi":7.94,"bo":11,"so":9,"buy":291.62,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":184,"name":"Исполин","t":1797868240102,"sale":137.12,"ref":169.97,"profit":15.85,"roi":11.56,"bo":10,"so":25,"buy":137.11,"act":10,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":110,"name":"Охотничий рог","t":1797869440932,"sale":150,"ref":190,"profit":21,"roi":14,"bo":1,"so":2,"buy":80,"act":2,"liq":25,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":348,"name":"Гремлин","t":1797869440932,"sale":90.83,"ref":124,"profit":20.77,"roi":22.87,"bo":46,"so":10,"buy":90.82,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":172,"name":"Зимутка","t":1797869440932,"sale":270,"ref":313.13,"profit":11.82,"roi":4.38,"bo":7,"so":65,"buy":264,"act":11,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
