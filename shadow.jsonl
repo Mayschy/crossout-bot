@@ -4742,3 +4742,6 @@
 {"id":568,"name":"Верификатор","t":1797845456712,"sale":100.11,"ref":124.99,"profit":12.38,"roi":12.37,"bo":17,"so":14,"buy":100.1,"act":8,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":284,"name":"Панацея","t":1797845456712,"sale":320.02,"ref":368,"profit":11.18,"roi":3.49,"bo":13,"so":26,"buy":320.01,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":117,"name":"КА-2 Маховик","t":1797847270935,"sale":119.07,"ref":152.95,"profit":18.59,"roi":15.61,"bo":5,"so":29,"buy":118.56,"act":8,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":646,"name":"Атом","t":1797847846179,"sale":188.27,"ref":230,"profit":18.73,"roi":9.95,"bo":32,"so":23,"buy":178.01,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":189,"name":"Четкий","t":1797847846179,"sale":206,"ref":245.21,"profit":14.69,"roi":7.13,"bo":5,"so":18,"buy":190.51,"act":8,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":3795,"name":"Спектральный анализ","t":1797847846179,"sale":1772.29,"ref":1983.09,"profit":12.49,"roi":0.7,"bo":0,"so":2,"buy":0,"act":1,"liq":10,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
