@@ -4802,3 +4802,6 @@
 {"id":565,"name":"Хамелеон","t":1797901265457,"sale":87.78,"ref":115,"profit":15.72,"roi":17.91,"bo":18,"so":13,"buy":87.1,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":562,"name":"Гироскоп","t":1797913850344,"sale":250.04,"ref":297.99,"profit":18.15,"roi":7.26,"bo":10,"so":9,"buy":250,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":371,"name":"Синтез","t":1797913850344,"sale":73.79,"ref":94.02,"profit":10.83,"roi":14.67,"bo":46,"so":11,"buy":73.57,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":1051,"name":"Материал: Карбон","t":1797915041976,"sale":185,"ref":226.4,"profit":18.76,"roi":10.14,"bo":4,"so":3,"buy":60.03,"act":1,"liq":40,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":1060,"name":"Шаблон: Опасность!","t":1797915041976,"sale":245,"ref":286,"profit":12.4,"roi":5.06,"bo":0,"so":8,"buy":0,"act":1,"liq":10,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":1307,"name":"Кристалл льда","t":1797915041976,"sale":215,"ref":250,"profit":10,"roi":4.65,"bo":0,"so":6,"buy":0,"act":3,"liq":20,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
