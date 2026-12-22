@@ -4806,3 +4806,4 @@
 {"id":1060,"name":"Шаблон: Опасность!","t":1797915041976,"sale":245,"ref":286,"profit":12.4,"roi":5.06,"bo":0,"so":8,"buy":0,"act":1,"liq":10,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":1307,"name":"Кристалл льда","t":1797915041976,"sale":215,"ref":250,"profit":10,"roi":4.65,"bo":0,"so":6,"buy":0,"act":3,"liq":20,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":254,"name":"ЗИС-33 Верзила","t":1797916841716,"sale":94.32,"ref":119.96,"profit":13.64,"roi":14.47,"bo":6,"so":10,"buy":94.25,"act":2,"liq":50,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":371,"name":"Синтез","t":1797917453521,"sale":73.79,"ref":93.92,"profit":10.74,"roi":14.55,"bo":43,"so":15,"buy":73.57,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
