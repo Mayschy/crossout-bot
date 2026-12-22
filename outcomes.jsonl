@@ -39708,3 +39708,13 @@
 {"id":1212,"t":1797960044065,"h":30,"at":1797961800000,"s":49.14,"b":49,"so":8,"bo":1,"ask":-4.91,"instant":-5.04,"taken":false,"shadow":true,"roi":-10,"capital":49.14,"late":false}
 {"id":619,"t":1797960044065,"h":30,"at":1797961800000,"s":243.7,"b":188.65,"so":38,"bo":5,"ask":11.33,"instant":-38.22,"taken":true,"shadow":true,"roi":5.45,"capital":208,"late":false}
 {"id":586,"t":1797960044065,"h":30,"at":1797961800000,"s":313.99,"b":266.02,"so":40,"bo":77,"ask":12.59,"instant":-30.58,"taken":true,"shadow":true,"roi":4.66,"capital":270,"late":false}
+{"id":168,"t":1797958862542,"h":60,"at":1797962400000,"s":242.91,"b":190,"so":43,"bo":2,"ask":28.78,"instant":-18.84,"taken":true,"shadow":false,"roi":15.16,"capital":189.84,"late":false}
+{"id":23,"t":1797960044862,"h":30,"at":1797961800000,"s":600,"b":0,"so":17,"bo":0,"ask":-61,"instant":null,"taken":false,"shadow":false,"roi":-10.15,"capital":601,"late":false}
+{"id":9,"t":1797960046405,"h":30,"at":1797961800000,"s":310,"b":292.25,"so":14,"bo":9,"ask":-31,"instant":-46.97,"taken":false,"shadow":false,"roi":-10,"capital":310,"late":false}
+{"id":181,"t":1797954648383,"h":120,"at":1797961800000,"s":112,"b":110.98,"so":24,"bo":17,"ask":-8.71,"instant":-9.63,"taken":true,"shadow":true,"roi":-7.95,"capital":109.51,"late":false}
+{"id":578,"t":1797955255519,"h":120,"at":1797962400000,"s":169.64,"b":146.63,"so":19,"bo":11,"ask":6.05,"instant":-14.66,"taken":true,"shadow":true,"roi":4.12,"capital":146.63,"late":false}
+{"id":605,"t":1797958861814,"h":60,"at":1797962400000,"s":116.99,"b":90.71,"so":36,"bo":11,"ask":14,"instant":-9.65,"taken":true,"shadow":true,"roi":15.34,"capital":91.29,"late":false}
+{"id":1096,"t":1797960653729,"h":20,"at":1797961800000,"s":20,"b":5.65,"so":7,"bo":3,"ask":-2,"instant":-14.91,"taken":false,"shadow":true,"roi":-10,"capital":20,"late":false}
+{"id":1096,"t":1797960653729,"h":30,"at":1797962400000,"s":20,"b":5.65,"so":7,"bo":3,"ask":-2,"instant":-14.91,"taken":false,"shadow":true,"roi":-10,"capital":20,"late":false}
+{"id":117,"t":1797961844816,"h":10,"at":1797962400000,"s":149.04,"b":114.44,"so":28,"bo":15,"ask":17.87,"instant":-13.27,"taken":true,"shadow":true,"roi":15.37,"capital":116.27,"late":false}
+{"id":181,"t":1797961844816,"h":10,"at":1797962400000,"s":137.99,"b":130.99,"so":28,"bo":17,"ask":12.19,"instant":5.89,"taken":true,"shadow":true,"roi":10.88,"capital":112,"late":false}
