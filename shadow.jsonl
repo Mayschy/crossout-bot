@@ -4848,3 +4848,4 @@
 {"id":90,"name":"Фара экскаватора правая","t":1797944462683,"sale":35.61,"ref":54.95,"profit":13.85,"roi":38.88,"bo":0,"so":3,"buy":0,"act":1,"liq":10,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":1351,"name":"Синий дракон","t":1797946253282,"sale":121.66,"ref":149.92,"profit":13.27,"roi":10.91,"bo":1,"so":7,"buy":80,"act":4,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":606,"name":"Титан (пов.)","t":1797948064386,"sale":171.08,"ref":215.25,"profit":22.64,"roi":13.24,"bo":3,"so":17,"buy":168.77,"act":4,"liq":45,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":236,"name":"Блок питания","t":1797948644375,"sale":260,"ref":303.98,"profit":13.58,"roi":5.22,"bo":5,"so":21,"buy":245.85,"act":6,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
