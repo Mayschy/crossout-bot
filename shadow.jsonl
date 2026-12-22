@@ -4825,3 +4825,6 @@
 {"id":646,"name":"Атом","t":1797927045709,"sale":172.02,"ref":208.99,"profit":16.07,"roi":9.34,"bo":66,"so":38,"buy":172.01,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":605,"name":"Титан","t":1797927045709,"sale":92.62,"ref":117.7,"profit":13.31,"roi":14.37,"bo":24,"so":40,"buy":92.55,"act":3,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":484,"name":"ЭУ-1 Заряд","t":1797930062832,"sale":105.16,"ref":133.89,"profit":15.34,"roi":14.59,"bo":12,"so":7,"buy":105.15,"act":9,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":114,"name":"Стартер","t":1797932440337,"sale":570,"ref":650,"profit":15,"roi":2.63,"bo":10,"so":16,"buy":555.88,"act":1,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":252,"name":"ЗИС-34 Толстяк","t":1797932440337,"sale":194.45,"ref":230,"profit":12.55,"roi":6.45,"bo":13,"so":21,"buy":193,"act":3,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":464,"name":"Коготь","t":1797932440337,"sale":72.27,"ref":92.89,"profit":11.33,"roi":15.68,"bo":5,"so":35,"buy":69.2,"act":5,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
