@@ -4820,3 +4820,7 @@
 {"id":612,"name":"Колесо двойное (пов.)","t":1797924649886,"sale":50.15,"ref":67.56,"profit":10.65,"roi":21.24,"bo":0,"so":34,"buy":0,"act":8,"liq":25,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":445,"name":"Геррида I","t":1797925842789,"sale":736,"ref":830.89,"profit":11.8,"roi":1.6,"bo":22,"so":69,"buy":734.95,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":3781,"name":"Оковы","t":1797926465160,"sale":127.5,"ref":168.2,"profit":23.88,"roi":18.73,"bo":1,"so":2,"buy":14.21,"act":1,"liq":25,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":3757,"name":"УК-4 Гранит","t":1797927045709,"sale":777.77,"ref":886.95,"profit":20.49,"roi":2.63,"bo":11,"so":26,"buy":730,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":184,"name":"Исполин","t":1797927045709,"sale":131.01,"ref":167.5,"profit":19.74,"roi":15.07,"bo":12,"so":13,"buy":131,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":646,"name":"Атом","t":1797927045709,"sale":172.02,"ref":208.99,"profit":16.07,"roi":9.34,"bo":66,"so":38,"buy":172.01,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":605,"name":"Титан","t":1797927045709,"sale":92.62,"ref":117.7,"profit":13.31,"roi":14.37,"bo":24,"so":40,"buy":92.55,"act":3,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
