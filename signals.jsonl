@@ -3092,3 +3092,5 @@
 {"id":3781,"name":"Оковы","t":1797957634804,"sale":121.11,"ref":168,"profit":30.09,"roi":24.85,"bo":1,"so":2,"buy":14.21,"act":2,"liq":25,"med":null,"below":null,"gone":null,"dem":null}
 {"id":421,"name":"Тромбон","t":1797958243534,"sale":602.03,"ref":698,"profit":26.17,"roi":4.35,"bo":11,"so":27,"buy":602,"act":8,"liq":80,"med":null,"below":null,"gone":null,"dem":null}
 {"id":168,"name":"Танкутка","t":1797958862542,"sale":189.84,"ref":240,"profit":26.16,"roi":13.78,"bo":0,"so":73,"buy":0,"act":9,"liq":25,"med":null,"below":null,"gone":null,"dem":null}
+{"id":23,"name":"Маниту","t":1797960044862,"sale":601,"ref":747.95,"profit":72.16,"roi":12.01,"bo":2,"so":15,"buy":600,"act":7,"liq":55,"med":null,"below":null,"gone":null,"dem":null}
+{"id":9,"name":"Джаннаби","t":1797960046405,"sale":310,"ref":377.99,"profit":30.19,"roi":9.74,"bo":9,"so":16,"buy":292.25,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null}

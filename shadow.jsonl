@@ -4861,3 +4861,6 @@
 {"id":270,"name":"АП50 Шторм","t":1797955839996,"sale":82,"ref":104.98,"profit":12.48,"roi":15.22,"bo":0,"so":26,"buy":0,"act":8,"liq":25,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":605,"name":"Титан","t":1797958861814,"sale":91.29,"ref":116.99,"profit":14,"roi":15.34,"bo":14,"so":33,"buy":90.72,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":9,"name":"Джаннаби","t":1797959447259,"sale":320,"ref":378,"profit":20.2,"roi":6.31,"bo":9,"so":16,"buy":292.25,"act":8,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":1212,"name":"Плазменное кольцо","t":1797960044065,"sale":49.14,"ref":77.9,"profit":20.97,"roi":42.67,"bo":1,"so":8,"buy":49,"act":3,"liq":45,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":619,"name":"Омни","t":1797960044065,"sale":208,"ref":249.97,"profit":16.97,"roi":8.16,"bo":13,"so":45,"buy":207,"act":9,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":586,"name":"Слейпнир","t":1797960044065,"sale":270,"ref":314,"profit":12.6,"roi":4.67,"bo":79,"so":41,"buy":266.02,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
