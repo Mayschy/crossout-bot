@@ -4958,3 +4958,4 @@
 {"id":139,"name":"Красная лампа","t":1798056079451,"sale":37.91,"ref":53.37,"profit":10.12,"roi":26.7,"bo":0,"so":4,"buy":0,"act":1,"liq":10,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":130,"name":"Короткая оранжевая лампа","t":1798056644644,"sale":47.67,"ref":73.8,"profit":18.75,"roi":39.33,"bo":3,"so":8,"buy":20.2,"act":1,"liq":25,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":464,"name":"Коготь","t":1798057851764,"sale":88,"ref":109,"profit":10.1,"roi":11.48,"bo":11,"so":19,"buy":84.8,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":704,"name":"Хранилище чертежей","t":1798058444331,"sale":150,"ref":179,"profit":11.1,"roi":7.4,"bo":4,"so":66,"buy":146.34,"act":7,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
