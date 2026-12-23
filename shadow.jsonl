@@ -4916,3 +4916,6 @@
 {"id":444,"name":"МН-Л 200","t":1798027839375,"sale":350,"ref":400,"profit":10,"roi":2.86,"bo":48,"so":35,"buy":330,"act":11,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":710,"name":"Расширение склада","t":1798028446439,"sale":280,"ref":322.99,"profit":10.69,"roi":3.82,"bo":12,"so":79,"buy":260,"act":8,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":54,"name":"Гарпия","t":1798031449080,"sale":300,"ref":344.95,"profit":10.45,"roi":3.48,"bo":3,"so":53,"buy":289,"act":10,"liq":55,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":301,"name":"Спектр-2","t":1798033243931,"sale":332.01,"ref":388.99,"profit":18.08,"roi":5.45,"bo":2,"so":39,"buy":328.05,"act":7,"liq":55,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":464,"name":"Коготь","t":1798033243931,"sale":83.56,"ref":107.82,"profit":13.48,"roi":16.13,"bo":16,"so":10,"buy":81.01,"act":9,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":61,"name":"Шарокеты","t":1798033243931,"sale":34.52,"ref":49.93,"profit":10.42,"roi":30.18,"bo":9,"so":15,"buy":34.39,"act":2,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
