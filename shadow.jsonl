@@ -4881,3 +4881,6 @@
 {"id":619,"name":"Омни","t":1797979244509,"sale":193,"ref":237.89,"profit":21.1,"roi":10.93,"bo":10,"so":64,"buy":192.87,"act":10,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":289,"name":"Дробитель","t":1797981041958,"sale":340,"ref":401.04,"profit":20.94,"roi":6.16,"bo":20,"so":13,"buy":308,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":455,"name":"Боеукладка","t":1797990639481,"sale":105.01,"ref":128.81,"profit":10.92,"roi":10.4,"bo":5,"so":42,"buy":105,"act":5,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":54,"name":"Гарпия","t":1797992438485,"sale":345,"ref":409.02,"profit":23.12,"roi":6.7,"bo":1,"so":38,"buy":343.17,"act":8,"liq":55,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":446,"name":"Биграмма","t":1797992438485,"sale":300,"ref":350,"profit":15,"roi":5,"bo":17,"so":21,"buy":282.07,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":630,"name":"Бигфут","t":1797992438485,"sale":119.18,"ref":148.99,"profit":14.91,"roi":12.51,"bo":6,"so":45,"buy":115.06,"act":1,"liq":50,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
