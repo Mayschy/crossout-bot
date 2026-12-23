@@ -4919,3 +4919,5 @@
 {"id":301,"name":"Спектр-2","t":1798033243931,"sale":332.01,"ref":388.99,"profit":18.08,"roi":5.45,"bo":2,"so":39,"buy":328.05,"act":7,"liq":55,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":464,"name":"Коготь","t":1798033243931,"sale":83.56,"ref":107.82,"profit":13.48,"roi":16.13,"bo":16,"so":10,"buy":81.01,"act":9,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":61,"name":"Шарокеты","t":1798033243931,"sale":34.52,"ref":49.93,"profit":10.42,"roi":30.18,"bo":9,"so":15,"buy":34.39,"act":2,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":153,"name":"Якорь","t":1798033839443,"sale":212.25,"ref":262,"profit":23.55,"roi":11.1,"bo":0,"so":6,"buy":0,"act":2,"liq":10,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":646,"name":"Атом","t":1798033839443,"sale":166,"ref":196.89,"profit":11.2,"roi":6.75,"bo":38,"so":46,"buy":165.14,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
