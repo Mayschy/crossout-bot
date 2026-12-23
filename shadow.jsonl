@@ -4923,3 +4923,5 @@
 {"id":646,"name":"Атом","t":1798033839443,"sale":166,"ref":196.89,"profit":11.2,"roi":6.75,"bo":38,"so":46,"buy":165.14,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":635,"name":"Колесо багги (пов.)","t":1798034462009,"sale":149.9,"ref":189.97,"profit":21.07,"roi":14.06,"bo":1,"so":40,"buy":149.81,"act":5,"liq":45,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":457,"name":"Снабжение","t":1798034462009,"sale":57.47,"ref":78.17,"profit":12.88,"roi":22.42,"bo":17,"so":4,"buy":57,"act":9,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":557,"name":"Снежинка","t":1798035038996,"sale":246.74,"ref":298.99,"profit":22.35,"roi":9.06,"bo":3,"so":5,"buy":31.1,"act":1,"liq":25,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":630,"name":"Бигфут","t":1798035038996,"sale":117.35,"ref":148.99,"profit":16.74,"roi":14.27,"bo":4,"so":35,"buy":115.06,"act":2,"liq":50,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
