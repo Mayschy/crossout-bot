@@ -4937,3 +4937,6 @@
 {"id":630,"name":"Бигфут","t":1798043451492,"sale":117.75,"ref":149,"profit":16.35,"roi":13.89,"bo":4,"so":26,"buy":115,"act":8,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":321,"name":"Мельник","t":1798043451492,"sale":380,"ref":439.97,"profit":15.97,"roi":4.2,"bo":19,"so":52,"buy":347.1,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":430,"name":"Запал","t":1798043451492,"sale":120.83,"ref":147.19,"profit":11.64,"roi":9.63,"bo":7,"so":10,"buy":119.18,"act":2,"liq":50,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":577,"name":"Гусеница бронированная","t":1798044044927,"sale":308.01,"ref":370,"profit":24.99,"roi":8.11,"bo":35,"so":22,"buy":308,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":184,"name":"Исполин","t":1798044044927,"sale":135.1,"ref":169.81,"profit":17.73,"roi":13.12,"bo":18,"so":13,"buy":135.06,"act":9,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":646,"name":"Атом","t":1798044044927,"sale":180,"ref":215.92,"profit":14.33,"roi":7.96,"bo":39,"so":39,"buy":170.01,"act":8,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
