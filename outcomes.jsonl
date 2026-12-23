@@ -40125,3 +40125,4 @@
 {"id":418,"t":1798024246612,"h":10,"at":1798024800000,"s":2656,"b":2655.01,"so":20,"bo":11,"ask":-265.6,"instant":-266.49,"taken":false,"shadow":false,"roi":-10,"capital":2656,"late":false}
 {"id":418,"t":1798024246612,"h":20,"at":1798025400000,"s":2979.99,"b":2656,"so":19,"bo":14,"ask":25.99,"instant":-265.6,"taken":true,"shadow":false,"roi":0.98,"capital":2656,"late":false}
 {"id":606,"t":1798017648945,"h":120,"at":1798024800000,"s":199,"b":171.6,"so":17,"bo":14,"ask":-3.08,"instant":-27.74,"taken":true,"shadow":true,"roi":-1.69,"capital":182.18,"late":false}
+{"id":575,"t":1798018255355,"h":120,"at":1798025400000,"s":776,"b":649,"so":15,"bo":16,"ask":32.09,"instant":-82.21,"taken":true,"shadow":false,"roi":4.82,"capital":666.31,"late":false}
