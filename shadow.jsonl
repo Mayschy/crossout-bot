@@ -4952,3 +4952,5 @@
 {"id":7,"name":"Бастион","t":1798053040339,"sale":302,"ref":349.98,"profit":12.98,"roi":4.3,"bo":10,"so":32,"buy":301,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":430,"name":"Запал","t":1798053642893,"sale":120.83,"ref":147.46,"profit":11.88,"roi":9.84,"bo":7,"so":6,"buy":119.18,"act":2,"liq":50,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":1208,"name":"Автокатапульта","t":1798054256280,"sale":26,"ref":45.95,"profit":15.36,"roi":59.06,"bo":6,"so":12,"buy":24.21,"act":4,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":403,"name":"Обратный отсчет","t":1798054841361,"sale":40.71,"ref":57.55,"profit":11.09,"roi":27.23,"bo":1,"so":5,"buy":5.26,"act":2,"liq":25,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":1337,"name":"Шаблон: Пламя","t":1798054841361,"sale":95,"ref":116.97,"profit":10.27,"roi":10.81,"bo":0,"so":6,"buy":0,"act":5,"liq":20,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
