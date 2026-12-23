@@ -4967,3 +4967,4 @@
 {"id":269,"name":"Медиана","t":1798065067851,"sale":80,"ref":102.13,"profit":11.92,"roi":14.9,"bo":19,"so":8,"buy":77.78,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":114,"name":"Стартер","t":1798066238822,"sale":570,"ref":653.95,"profit":18.56,"roi":3.26,"bo":5,"so":13,"buy":562,"act":2,"liq":50,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":446,"name":"Биграмма","t":1798066238822,"sale":286.8,"ref":332.46,"profit":12.41,"roi":4.33,"bo":11,"so":38,"buy":286.66,"act":1,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":625,"name":"Затворник (пов.)","t":1798066290424,"sale":139.32,"ref":169.11,"profit":12.88,"roi":9.24,"bo":0,"so":36,"buy":0,"act":6,"liq":25,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
