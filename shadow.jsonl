@@ -4954,3 +4954,5 @@
 {"id":1208,"name":"Автокатапульта","t":1798054256280,"sale":26,"ref":45.95,"profit":15.36,"roi":59.06,"bo":6,"so":12,"buy":24.21,"act":4,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":403,"name":"Обратный отсчет","t":1798054841361,"sale":40.71,"ref":57.55,"profit":11.09,"roi":27.23,"bo":1,"so":5,"buy":5.26,"act":2,"liq":25,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":1337,"name":"Шаблон: Пламя","t":1798054841361,"sale":95,"ref":116.97,"profit":10.27,"roi":10.81,"bo":0,"so":6,"buy":0,"act":5,"liq":20,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":3785,"name":"Арес","t":1798056079451,"sale":500,"ref":579.4,"profit":21.46,"roi":4.29,"bo":25,"so":23,"buy":460.45,"act":11,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":139,"name":"Красная лампа","t":1798056079451,"sale":37.91,"ref":53.37,"profit":10.12,"roi":26.7,"bo":0,"so":4,"buy":0,"act":1,"liq":10,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
