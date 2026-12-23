@@ -4947,3 +4947,5 @@
 {"id":301,"name":"Спектр-2","t":1798050051499,"sale":330.46,"ref":380,"profit":11.54,"roi":3.49,"bo":12,"so":41,"buy":328.12,"act":8,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":444,"name":"МН-Л 200","t":1798051240940,"sale":340,"ref":390,"profit":11,"roi":3.24,"bo":42,"so":58,"buy":330.3,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":646,"name":"Атом","t":1798051852411,"sale":174.15,"ref":209.98,"profit":14.83,"roi":8.52,"bo":45,"so":62,"buy":172,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":635,"name":"Колесо багги (пов.)","t":1798052464263,"sale":160,"ref":190,"profit":11,"roi":6.88,"bo":4,"so":37,"buy":150,"act":7,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":605,"name":"Титан","t":1798052464263,"sale":91.01,"ref":112.99,"profit":10.68,"roi":11.74,"bo":15,"so":48,"buy":91,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
