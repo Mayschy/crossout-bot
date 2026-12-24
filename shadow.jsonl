@@ -5007,3 +5007,6 @@
 {"id":634,"name":"Колесо багги","t":1798108255593,"sale":46.09,"ref":62.6,"profit":10.25,"roi":22.24,"bo":2,"so":22,"buy":45.7,"act":2,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":334,"name":"Блокчейн","t":1798109440928,"sale":283.01,"ref":340,"profit":22.99,"roi":8.12,"bo":8,"so":8,"buy":280.01,"act":2,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":61,"name":"Шарокеты","t":1798110645259,"sale":32.04,"ref":49.93,"profit":12.9,"roi":40.25,"bo":4,"so":10,"buy":32,"act":2,"liq":50,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":446,"name":"Биграмма","t":1798113659704,"sale":301,"ref":359.41,"profit":22.47,"roi":7.46,"bo":9,"so":29,"buy":300,"act":10,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":313,"name":"Буря","t":1798113659704,"sale":100,"ref":126,"profit":13.4,"roi":13.4,"bo":5,"so":11,"buy":99.39,"act":7,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":1212,"name":"Плазменное кольцо","t":1798113659704,"sale":50.02,"ref":69.95,"profit":12.94,"roi":25.86,"bo":0,"so":10,"buy":0,"act":2,"liq":10,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
