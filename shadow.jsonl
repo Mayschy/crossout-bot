@@ -4995,3 +4995,5 @@
 {"id":453,"name":"Мириада","t":1798095048136,"sale":360.89,"ref":415.01,"profit":12.62,"roi":3.5,"bo":9,"so":24,"buy":355.01,"act":1,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":464,"name":"Коготь","t":1798095667234,"sale":76.8,"ref":99.99,"profit":13.19,"roi":17.18,"bo":5,"so":35,"buy":73.89,"act":10,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":306,"name":"Гунгнир","t":1798098042072,"sale":216.01,"ref":258,"profit":16.19,"roi":7.5,"bo":6,"so":19,"buy":216,"act":5,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":115,"name":"«Из лесу, вестимо»","t":1798099839003,"sale":260,"ref":313.05,"profit":21.75,"roi":8.36,"bo":5,"so":6,"buy":240.52,"act":2,"liq":50,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":117,"name":"КА-2 Маховик","t":1798099839003,"sale":124.13,"ref":149.84,"profit":10.73,"roi":8.64,"bo":21,"so":17,"buy":124.12,"act":8,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
