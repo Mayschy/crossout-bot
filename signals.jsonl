@@ -3202,3 +3202,5 @@
 {"id":419,"name":"Пламя","t":1798118450802,"sale":342.31,"ref":425,"profit":40.19,"roi":11.74,"bo":49,"so":27,"buy":342.18,"act":10,"liq":80,"med":null,"below":null,"gone":null,"dem":null}
 {"id":58,"name":"МВП Торпеда","t":1798121444375,"sale":849,"ref":989.99,"profit":41.99,"roi":4.95,"bo":58,"so":27,"buy":820,"act":11,"liq":80,"med":null,"below":null,"gone":null,"dem":null}
 {"id":623,"name":"Виджет (пов.)","t":1798124463745,"sale":462,"ref":549.99,"profit":32.99,"roi":7.14,"bo":11,"so":18,"buy":461,"act":9,"liq":80,"med":null,"below":null,"gone":null,"dem":null}
+{"id":272,"name":"Нагваль","t":1798125040258,"sale":521,"ref":643.74,"profit":58.37,"roi":11.2,"bo":24,"so":20,"buy":520.03,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null}
+{"id":622,"name":"Виджет","t":1798125041699,"sale":238.33,"ref":320.65,"profit":50.25,"roi":21.09,"bo":21,"so":3,"buy":232.12,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null}
