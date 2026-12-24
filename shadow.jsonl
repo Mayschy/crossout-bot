@@ -4979,3 +4979,5 @@
 {"id":126,"name":"Фэншуй","t":1798079447666,"sale":32.33,"ref":48.42,"profit":11.25,"roi":34.79,"bo":2,"so":5,"buy":30.68,"act":1,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":276,"name":"Циклон","t":1798080043552,"sale":295.39,"ref":344,"profit":14.21,"roi":4.81,"bo":6,"so":14,"buy":295.38,"act":2,"liq":50,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":624,"name":"Затворник","t":1798080043552,"sale":46.13,"ref":63.09,"profit":10.65,"roi":23.09,"bo":0,"so":21,"buy":0,"act":1,"liq":10,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":1156,"name":"Двойная рампа 6×18×3","t":1798082445367,"sale":60,"ref":91.47,"profit":22.32,"roi":37.21,"bo":0,"so":46,"buy":0,"act":11,"liq":25,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":464,"name":"Коготь","t":1798082445367,"sale":84.5,"ref":105,"profit":10,"roi":11.83,"bo":13,"so":27,"buy":82.17,"act":1,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
