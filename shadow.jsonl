@@ -5044,3 +5044,5 @@
 {"id":501,"name":"АД-13 Ястреб","t":1798134640301,"sale":100.96,"ref":126.99,"profit":13.33,"roi":13.2,"bo":0,"so":16,"buy":0,"act":4,"liq":20,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":269,"name":"Медиана","t":1798134640301,"sale":82.5,"ref":104.54,"profit":11.59,"roi":14.04,"bo":13,"so":37,"buy":82.49,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":163,"name":"Ливнутка","t":1798135258303,"sale":738,"ref":839.9,"profit":17.91,"roi":2.43,"bo":29,"so":66,"buy":721,"act":11,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":439,"name":"Драйвер","t":1798135847176,"sale":701.43,"ref":799.9,"profit":18.48,"roi":2.63,"bo":24,"so":21,"buy":701.11,"act":10,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":610,"name":"Увабаки (пов.)","t":1798135847176,"sale":102.96,"ref":132.27,"profit":16.08,"roi":15.62,"bo":6,"so":9,"buy":101.24,"act":5,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
