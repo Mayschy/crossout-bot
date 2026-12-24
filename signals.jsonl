@@ -3186,3 +3186,5 @@
 {"id":1464,"name":"Икар I","t":1798095050283,"sale":440.46,"ref":538.34,"profit":44.05,"roi":10,"bo":57,"so":17,"buy":440.45,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null}
 {"id":581,"name":"Катушка Атипуса","t":1798097450692,"sale":257.34,"ref":332.72,"profit":42.11,"roi":16.36,"bo":3,"so":3,"buy":240.01,"act":2,"liq":35,"med":null,"below":null,"gone":null,"dem":null}
 {"id":635,"name":"Колесо багги (пов.)","t":1798101643336,"sale":141.4,"ref":189.99,"profit":29.59,"roi":20.93,"bo":1,"so":25,"buy":140.02,"act":4,"liq":45,"med":null,"below":null,"gone":null,"dem":null}
+{"id":236,"name":"Блок питания","t":1798106462983,"sale":236.49,"ref":299,"profit":32.61,"roi":13.79,"bo":4,"so":24,"buy":234,"act":4,"liq":60,"med":null,"below":null,"gone":null,"dem":null}
+{"id":272,"name":"Нагваль","t":1798106464376,"sale":550,"ref":640,"profit":26,"roi":4.73,"bo":18,"so":21,"buy":512.71,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null}
