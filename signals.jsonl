@@ -3176,3 +3176,5 @@
 {"id":1156,"name":"Двойная рампа 6×18×3","t":1798084245214,"sale":43.5,"ref":80,"profit":28.5,"roi":65.52,"bo":0,"so":87,"buy":0,"act":11,"liq":25,"med":null,"below":null,"gone":null,"dem":null}
 {"id":96,"name":"«Кукарача»","t":1798086044233,"sale":1900.09,"ref":2250,"profit":124.91,"roi":6.57,"bo":2,"so":3,"buy":1144.38,"act":2,"liq":25,"med":null,"below":null,"gone":null,"dem":null}
 {"id":559,"name":"Замкнутый круг","t":1798086045620,"sale":1823.68,"ref":2118,"profit":82.52,"roi":4.52,"bo":1,"so":6,"buy":1105.15,"act":1,"liq":25,"med":null,"below":null,"gone":null,"dem":null}
+{"id":276,"name":"Циклон","t":1798087844424,"sale":277.05,"ref":344,"profit":32.55,"roi":11.75,"bo":5,"so":12,"buy":275.08,"act":5,"liq":60,"med":null,"below":null,"gone":null,"dem":null}
+{"id":421,"name":"Тромбон","t":1798087845911,"sale":570,"ref":662,"profit":25.8,"roi":4.53,"bo":2,"so":45,"buy":542.3,"act":6,"liq":55,"med":null,"below":null,"gone":null,"dem":null}
