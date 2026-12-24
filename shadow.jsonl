@@ -5036,3 +5036,5 @@
 {"id":563,"name":"Синхронизатор","t":1798129868550,"sale":249.85,"ref":298.99,"profit":19.24,"roi":7.7,"bo":0,"so":21,"buy":0,"act":11,"liq":25,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":248,"name":"Обвинитель 76мм","t":1798129868550,"sale":112.88,"ref":145.18,"profit":17.78,"roi":15.75,"bo":14,"so":31,"buy":110.9,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":704,"name":"Хранилище чертежей","t":1798130440812,"sale":153.72,"ref":192.41,"profit":19.45,"roi":12.65,"bo":27,"so":50,"buy":152,"act":8,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":630,"name":"Бигфут","t":1798131043981,"sale":111.12,"ref":139,"profit":13.98,"roi":12.58,"bo":2,"so":29,"buy":106.25,"act":6,"liq":55,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":555,"name":"Бум","t":1798131043981,"sale":120,"ref":146.85,"profit":12.16,"roi":10.14,"bo":9,"so":15,"buy":116.3,"act":8,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
