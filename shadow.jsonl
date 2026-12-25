@@ -5112,3 +5112,4 @@
 {"id":460,"name":"Топливный бак","t":1798190445428,"sale":27.88,"ref":46.97,"profit":14.39,"roi":51.62,"bo":0,"so":22,"buy":0,"act":8,"liq":25,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":69,"name":"Оса","t":1798190445428,"sale":30.22,"ref":48.41,"profit":13.35,"roi":44.17,"bo":8,"so":51,"buy":30.13,"act":9,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":630,"name":"Бигфут","t":1798191055725,"sale":115.64,"ref":142.04,"profit":12.2,"roi":10.55,"bo":6,"so":17,"buy":115.6,"act":3,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":635,"name":"Колесо багги (пов.)","t":1798191639319,"sale":162.02,"ref":205.97,"profit":23.35,"roi":14.41,"bo":15,"so":18,"buy":159.51,"act":1,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
