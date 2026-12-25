@@ -41913,3 +41913,11 @@
 {"id":24,"t":1798205725394,"h":10,"at":1798206300000,"s":870,"b":738,"so":23,"bo":7,"ask":44.99,"instant":-73.81,"taken":true,"shadow":false,"roi":6.1,"capital":738.01,"late":false}
 {"id":444,"t":1798205467060,"h":10,"at":1798206000000,"s":330.01,"b":327,"so":35,"bo":18,"ask":-33,"instant":-35.71,"taken":false,"shadow":true,"roi":-10,"capital":330.01,"late":false}
 {"id":254,"t":1798205724720,"h":10,"at":1798206300000,"s":123.89,"b":95,"so":23,"bo":5,"ask":11.5,"instant":-14.5,"taken":true,"shadow":true,"roi":11.5,"capital":100,"late":false}
+{"id":158,"t":1798205467859,"h":20,"at":1798206600000,"s":163.9,"b":156.91,"so":3,"bo":1,"ask":-16.39,"instant":-22.68,"taken":false,"shadow":false,"roi":-10,"capital":163.9,"late":false}
+{"id":24,"t":1798205725394,"h":20,"at":1798206900000,"s":869.99,"b":737.52,"so":23,"bo":6,"ask":44.98,"instant":-74.24,"taken":true,"shadow":false,"roi":6.09,"capital":738.01,"late":false}
+{"id":444,"t":1798205467060,"h":20,"at":1798206600000,"s":330.01,"b":327,"so":35,"bo":25,"ask":-33,"instant":-35.71,"taken":false,"shadow":true,"roi":-10,"capital":330.01,"late":false}
+{"id":254,"t":1798205724720,"h":20,"at":1798206900000,"s":123.89,"b":95,"so":23,"bo":5,"ask":11.5,"instant":-14.5,"taken":true,"shadow":true,"roi":11.5,"capital":100,"late":false}
+{"id":565,"t":1798206048293,"h":10,"at":1798206600000,"s":132.99,"b":106,"so":8,"bo":6,"ask":13.68,"instant":-10.61,"taken":true,"shadow":true,"roi":12.91,"capital":106.01,"late":false}
+{"id":565,"t":1798206048293,"h":20,"at":1798207200000,"s":132.99,"b":105.9,"so":8,"bo":5,"ask":13.68,"instant":-10.7,"taken":true,"shadow":true,"roi":12.91,"capital":106.01,"late":false}
+{"id":635,"t":1798206639592,"h":10,"at":1798207200000,"s":160.25,"b":159.46,"so":21,"bo":6,"ask":-16.03,"instant":-16.74,"taken":false,"shadow":true,"roi":-10,"capital":160.25,"late":false}
+{"id":184,"t":1798206639592,"h":10,"at":1798207200000,"s":123.29,"b":122.25,"so":28,"bo":11,"ask":-12.33,"instant":-13.27,"taken":false,"shadow":true,"roi":-10,"capital":123.29,"late":false}
