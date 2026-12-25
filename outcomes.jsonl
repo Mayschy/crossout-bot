@@ -41769,3 +41769,11 @@
 {"id":248,"t":1798189842774,"h":60,"at":1798193400000,"s":137.42,"b":115,"so":37,"bo":14,"ask":10.69,"instant":-9.49,"taken":true,"shadow":true,"roi":9.46,"capital":112.99,"late":false}
 {"id":635,"t":1798191639319,"h":30,"at":1798193400000,"s":205.96,"b":159.51,"so":18,"bo":15,"ask":23.34,"instant":-18.46,"taken":true,"shadow":true,"roi":14.41,"capital":162.02,"late":false}
 {"id":310,"t":1798192242257,"h":20,"at":1798193400000,"s":40.63,"b":32,"so":12,"bo":6,"ask":9.33,"instant":1.56,"taken":true,"shadow":true,"roi":34.24,"capital":27.24,"late":false}
+{"id":169,"t":1798190446341,"h":60,"at":1798194000000,"s":570,"b":490.33,"so":33,"bo":8,"ask":3,"instant":-68.7,"taken":true,"shadow":false,"roi":0.59,"capital":510,"late":false}
+{"id":616,"t":1798186848236,"h":120,"at":1798194000000,"s":184.99,"b":160.43,"so":11,"bo":10,"ask":-3.51,"instant":-25.61,"taken":true,"shadow":true,"roi":-2.06,"capital":170,"late":false}
+{"id":460,"t":1798190445428,"h":60,"at":1798194000000,"s":39.8,"b":26.65,"so":25,"bo":3,"ask":7.94,"instant":-3.89,"taken":true,"shadow":true,"roi":28.48,"capital":27.88,"late":false}
+{"id":69,"t":1798190445428,"h":60,"at":1798194000000,"s":42,"b":30.16,"so":50,"bo":10,"ask":7.58,"instant":-3.08,"taken":true,"shadow":true,"roi":25.08,"capital":30.22,"late":false}
+{"id":310,"t":1798192242257,"h":30,"at":1798194000000,"s":42,"b":27.17,"so":11,"bo":2,"ask":10.56,"instant":-2.79,"taken":true,"shadow":true,"roi":38.77,"capital":27.24,"late":false}
+{"id":169,"t":1798192872000,"h":10,"at":1798193400000,"s":570,"b":490.33,"so":33,"bo":8,"ask":11,"instant":-60.7,"taken":true,"shadow":true,"roi":2.19,"capital":502,"late":false}
+{"id":315,"t":1798193453047,"h":10,"at":1798194000000,"s":999.98,"b":875,"so":6,"bo":15,"ask":23.98,"instant":-88.5,"taken":true,"shadow":true,"roi":2.74,"capital":876,"late":false}
+{"id":615,"t":1798193453047,"h":10,"at":1798194000000,"s":80.56,"b":0,"so":8,"bo":0,"ask":-8.06,"instant":null,"taken":false,"shadow":true,"roi":-10,"capital":80.56,"late":false}
