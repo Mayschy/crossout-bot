@@ -5123,3 +5123,5 @@
 {"id":606,"name":"Титан (пов.)","t":1798195840197,"sale":168,"ref":205.5,"profit":16.95,"roi":10.09,"bo":9,"so":15,"buy":166.02,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":293,"name":"Шкуродер","t":1798195840197,"sale":245,"ref":290.97,"profit":16.87,"roi":6.89,"bo":6,"so":13,"buy":230.09,"act":4,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":473,"name":"Железный дед","t":1798198253330,"sale":65.01,"ref":90,"profit":15.99,"roi":24.6,"bo":1,"so":3,"buy":62.72,"act":2,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":55,"name":"Эхо","t":1798200063480,"sale":450,"ref":519.87,"profit":17.88,"roi":3.97,"bo":16,"so":30,"buy":427,"act":2,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":529,"name":"Циркулярка","t":1798200063480,"sale":89.64,"ref":118.69,"profit":17.18,"roi":19.17,"bo":1,"so":20,"buy":88.21,"act":7,"liq":55,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
