@@ -5172,3 +5172,5 @@
 {"id":181,"name":"Гепард","t":1798235440600,"sale":120,"ref":151.11,"profit":16,"roi":13.33,"bo":16,"so":2,"buy":111.5,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":181,"name":"Гепард","t":1798236641096,"sale":111.12,"ref":151.11,"profit":24.88,"roi":22.39,"bo":16,"so":5,"buy":110.25,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":184,"name":"Исполин","t":1798237845874,"sale":120.06,"ref":148.86,"profit":13.91,"roi":11.59,"bo":15,"so":17,"buy":120.05,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":575,"name":"Гусеница танковая","t":1798239041710,"sale":822.93,"ref":927.99,"profit":12.26,"roi":1.49,"bo":22,"so":14,"buy":740.71,"act":2,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":481,"name":"Темпура","t":1798239041710,"sale":98,"ref":121.67,"profit":11.5,"roi":11.74,"bo":8,"so":34,"buy":97.7,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
