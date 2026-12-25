@@ -5151,3 +5151,6 @@
 {"id":269,"name":"Медиана","t":1798220444404,"sale":86.04,"ref":108.98,"profit":12.04,"roi":14,"bo":12,"so":34,"buy":82.01,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":218,"name":"Выхлопная труба грузовика","t":1798221665329,"sale":218.29,"ref":269.9,"profit":24.62,"roi":11.28,"bo":6,"so":14,"buy":204.45,"act":3,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":335,"name":"Триггер","t":1798221665329,"sale":198,"ref":240,"profit":18,"roi":9.09,"bo":12,"so":16,"buy":182.5,"act":3,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":289,"name":"Дробитель","t":1798222241081,"sale":340,"ref":398.9,"profit":19.01,"roi":5.59,"bo":31,"so":18,"buy":335,"act":10,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":300,"name":"П-26 Заградитель","t":1798222241081,"sale":178,"ref":216.89,"profit":17.2,"roi":9.66,"bo":18,"so":34,"buy":177.2,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":382,"name":"Варун","t":1798222241081,"sale":395,"ref":456.96,"profit":16.26,"roi":4.12,"bo":13,"so":8,"buy":376.02,"act":2,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
