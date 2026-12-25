@@ -3290,3 +3290,5 @@
 {"id":324,"name":"Буран","t":1798225260186,"sale":786.16,"ref":971.1,"profit":87.83,"roi":11.17,"bo":0,"so":18,"buy":0,"act":7,"liq":25,"med":null,"below":null,"gone":null,"dem":null}
 {"id":250,"name":"КП-18 Тайфун","t":1798225846715,"sale":22001,"ref":24994.43,"profit":493.99,"roi":2.25,"bo":12,"so":9,"buy":21854,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null}
 {"id":242,"name":"Коммит","t":1798229441879,"sale":1485.04,"ref":1858,"profit":187.16,"roi":12.6,"bo":4,"so":9,"buy":1414.04,"act":5,"liq":60,"med":null,"below":null,"gone":null,"dem":null}
+{"id":339,"name":"Корво","t":1798230045605,"sale":186.28,"ref":237,"profit":27.02,"roi":14.51,"bo":18,"so":16,"buy":186.25,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null}
+{"id":54,"name":"Гарпия","t":1798230047169,"sale":311.16,"ref":374.7,"profit":26.07,"roi":8.38,"bo":44,"so":21,"buy":311.15,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null}
