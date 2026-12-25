@@ -5081,3 +5081,8 @@
 {"id":630,"name":"Бигфут","t":1798177782247,"sale":120,"ref":153.95,"profit":18.56,"roi":15.46,"bo":8,"so":9,"buy":115.6,"act":2,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":184,"name":"Исполин","t":1798177842045,"sale":119.91,"ref":149.12,"profit":14.3,"roi":11.92,"bo":8,"so":15,"buy":115.03,"act":8,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":117,"name":"КА-2 Маховик","t":1798177842045,"sale":118.02,"ref":145,"profit":12.48,"roi":10.57,"bo":17,"so":21,"buy":118.01,"act":8,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":213,"name":"Черепная труба","t":1798179642545,"sale":235.19,"ref":285.19,"profit":21.48,"roi":9.13,"bo":2,"so":4,"buy":220.43,"act":1,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":458,"name":"Резерв","t":1798179642545,"sale":27.59,"ref":45.08,"profit":12.98,"roi":47.05,"bo":31,"so":3,"buy":27.2,"act":8,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":598,"name":"Крошка Вэйд","t":1798179642545,"sale":232.76,"ref":273.02,"profit":12.96,"roi":5.57,"bo":4,"so":3,"buy":232.67,"act":1,"liq":50,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":255,"name":"Малыш 6Ф","t":1798179642545,"sale":23.72,"ref":40.02,"profit":12.3,"roi":51.85,"bo":6,"so":10,"buy":23.41,"act":9,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":541,"name":"СП-1 Горизонт","t":1798179642545,"sale":29,"ref":44.08,"profit":10.67,"roi":36.8,"bo":2,"so":12,"buy":28.97,"act":4,"liq":45,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
