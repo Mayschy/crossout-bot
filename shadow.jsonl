@@ -5125,3 +5125,5 @@
 {"id":473,"name":"Железный дед","t":1798198253330,"sale":65.01,"ref":90,"profit":15.99,"roi":24.6,"bo":1,"so":3,"buy":62.72,"act":2,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":55,"name":"Эхо","t":1798200063480,"sale":450,"ref":519.87,"profit":17.88,"roi":3.97,"bo":16,"so":30,"buy":427,"act":2,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":529,"name":"Циркулярка","t":1798200063480,"sale":89.64,"ref":118.69,"profit":17.18,"roi":19.17,"bo":1,"so":20,"buy":88.21,"act":7,"liq":55,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":635,"name":"Колесо багги (пов.)","t":1798201240118,"sale":159.57,"ref":205,"profit":24.93,"roi":15.62,"bo":11,"so":29,"buy":159.54,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":530,"name":"Инкубатор","t":1798201240118,"sale":221.62,"ref":266.99,"profit":18.67,"roi":8.42,"bo":4,"so":5,"buy":221.61,"act":2,"liq":50,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
