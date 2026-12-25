@@ -5134,3 +5134,5 @@
 {"id":565,"name":"Хамелеон","t":1798206048293,"sale":106.01,"ref":132.99,"profit":13.68,"roi":12.91,"bo":6,"so":9,"buy":106,"act":9,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":635,"name":"Колесо багги (пов.)","t":1798206639592,"sale":160.25,"ref":204,"profit":23.35,"roi":14.57,"bo":6,"so":25,"buy":159.46,"act":6,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":184,"name":"Исполин","t":1798206639592,"sale":123.29,"ref":148.32,"profit":10.2,"roi":8.27,"bo":15,"so":27,"buy":122.28,"act":9,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":1211,"name":"Прыжковая площадка","t":1798208454587,"sale":21.03,"ref":40.15,"profit":15.1,"roi":71.83,"bo":20,"so":19,"buy":21.01,"act":2,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":512,"name":"Р-2 Стужа","t":1798208454587,"sale":31.18,"ref":46.75,"profit":10.9,"roi":34.94,"bo":26,"so":23,"buy":31.15,"act":9,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
