@@ -5088,3 +5088,6 @@
 {"id":541,"name":"СП-1 Горизонт","t":1798179642545,"sale":29,"ref":44.08,"profit":10.67,"roi":36.8,"bo":2,"so":12,"buy":28.97,"act":4,"liq":45,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":3780,"name":"Буран (тюн.) (заготовка)","t":1798180249015,"sale":110.01,"ref":139.96,"profit":15.95,"roi":14.5,"bo":17,"so":8,"buy":110,"act":1,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":176,"name":"Ниндзютка","t":1798180249015,"sale":930,"ref":1049.8,"profit":14.82,"roi":1.59,"bo":10,"so":111,"buy":926,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":606,"name":"Титан (пов.)","t":1798180854402,"sale":167,"ref":204.88,"profit":17.39,"roi":10.41,"bo":10,"so":21,"buy":166.02,"act":2,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":861,"name":"Печать мастера","t":1798180854402,"sale":80.41,"ref":107.96,"profit":16.75,"roi":20.84,"bo":0,"so":6,"buy":0,"act":2,"liq":10,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":605,"name":"Титан","t":1798180854402,"sale":84.77,"ref":107.53,"profit":12.01,"roi":14.16,"bo":5,"so":39,"buy":84.74,"act":4,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
