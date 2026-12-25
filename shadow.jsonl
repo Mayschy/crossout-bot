@@ -5149,3 +5149,5 @@
 {"id":169,"name":"Шароутка","t":1798216844658,"sale":525.74,"ref":599.69,"profit":13.98,"roi":2.66,"bo":11,"so":22,"buy":524.8,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":568,"name":"Верификатор","t":1798219852548,"sale":116.1,"ref":141.99,"profit":11.69,"roi":10.07,"bo":53,"so":12,"buy":116,"act":9,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":269,"name":"Медиана","t":1798220444404,"sale":86.04,"ref":108.98,"profit":12.04,"roi":14,"bo":12,"so":34,"buy":82.01,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":218,"name":"Выхлопная труба грузовика","t":1798221665329,"sale":218.29,"ref":269.9,"profit":24.62,"roi":11.28,"bo":6,"so":14,"buy":204.45,"act":3,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":335,"name":"Триггер","t":1798221665329,"sale":198,"ref":240,"profit":18,"roi":9.09,"bo":12,"so":16,"buy":182.5,"act":3,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
