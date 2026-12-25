@@ -5143,3 +5143,4 @@
 {"id":484,"name":"ЭУ-1 Заряд","t":1798213840327,"sale":100.03,"ref":129.99,"profit":16.96,"roi":16.96,"bo":0,"so":21,"buy":0,"act":8,"liq":25,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":1397,"name":"Преисподняя","t":1798213840327,"sale":101.33,"ref":123.93,"profit":10.21,"roi":10.07,"bo":0,"so":5,"buy":0,"act":1,"liq":10,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":111,"name":"Зов духов","t":1798214458159,"sale":145.71,"ref":183.85,"profit":19.75,"roi":13.56,"bo":2,"so":15,"buy":145.65,"act":5,"liq":45,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":313,"name":"Буря","t":1798215044177,"sale":110.02,"ref":134.99,"profit":11.47,"roi":10.43,"bo":48,"so":13,"buy":109,"act":9,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
