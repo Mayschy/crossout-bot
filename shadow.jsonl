@@ -5136,3 +5136,6 @@
 {"id":184,"name":"Исполин","t":1798206639592,"sale":123.29,"ref":148.32,"profit":10.2,"roi":8.27,"bo":15,"so":27,"buy":122.28,"act":9,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":1211,"name":"Прыжковая площадка","t":1798208454587,"sale":21.03,"ref":40.15,"profit":15.1,"roi":71.83,"bo":20,"so":19,"buy":21.01,"act":2,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":512,"name":"Р-2 Стужа","t":1798208454587,"sale":31.18,"ref":46.75,"profit":10.9,"roi":34.94,"bo":26,"so":23,"buy":31.15,"act":9,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":254,"name":"ЗИС-33 Верзила","t":1798210250335,"sale":97.04,"ref":123.9,"profit":14.47,"roi":14.91,"bo":11,"so":21,"buy":96.01,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":347,"name":"Гром","t":1798210250335,"sale":125.1,"ref":152.42,"profit":12.08,"roi":9.65,"bo":41,"so":11,"buy":125,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":440,"name":"Фламинго","t":1798210250335,"sale":100.25,"ref":122.5,"profit":10,"roi":9.98,"bo":16,"so":8,"buy":100.24,"act":11,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
