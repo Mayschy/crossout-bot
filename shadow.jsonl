@@ -5092,3 +5092,5 @@
 {"id":861,"name":"Печать мастера","t":1798180854402,"sale":80.41,"ref":107.96,"profit":16.75,"roi":20.84,"bo":0,"so":6,"buy":0,"act":2,"liq":10,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":605,"name":"Титан","t":1798180854402,"sale":84.77,"ref":107.53,"profit":12.01,"roi":14.16,"bo":5,"so":39,"buy":84.74,"act":4,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":218,"name":"Выхлопная труба грузовика","t":1798181441168,"sale":221.16,"ref":269.95,"profit":21.79,"roi":9.85,"bo":0,"so":11,"buy":0,"act":2,"liq":10,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":563,"name":"Синхронизатор","t":1798182063248,"sale":253,"ref":294.99,"profit":12.49,"roi":4.94,"bo":8,"so":31,"buy":225,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":611,"name":"Колесо двойное","t":1798182063248,"sale":38.54,"ref":55,"profit":10.96,"roi":28.44,"bo":8,"so":5,"buy":37.22,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
