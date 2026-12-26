@@ -3322,3 +3322,6 @@
 {"id":3743,"name":"Паломник","t":1798282865749,"sale":632.24,"ref":776.99,"profit":67.05,"roi":10.61,"bo":1,"so":27,"buy":632,"act":5,"liq":45,"med":null,"below":null,"gone":null,"dem":null}
 {"id":497,"name":"Колибри","t":1798288849404,"sale":326.7,"ref":407.15,"profit":39.74,"roi":12.16,"bo":19,"so":27,"buy":326.66,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null}
 {"id":306,"name":"Гунгнир","t":1798288850846,"sale":240,"ref":298.93,"profit":29.04,"roi":12.1,"bo":68,"so":23,"buy":238,"act":10,"liq":80,"med":null,"below":null,"gone":null,"dem":null}
+{"id":579,"name":"Голиаф","t":1798291849306,"sale":1633,"ref":1891,"profit":68.9,"roi":4.22,"bo":25,"so":45,"buy":1610,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null}
+{"id":336,"name":"Деструктор","t":1798291850735,"sale":1010.7,"ref":1180,"profit":51.3,"roi":5.08,"bo":19,"so":16,"buy":1010.69,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null}
+{"id":3747,"name":"Экстремум","t":1798291852436,"sale":1439.99,"ref":1643.89,"profit":39.51,"roi":2.74,"bo":14,"so":18,"buy":1401.02,"act":3,"liq":70,"med":null,"below":null,"gone":null,"dem":null}
