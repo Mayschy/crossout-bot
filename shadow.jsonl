@@ -5190,3 +5190,6 @@
 {"id":335,"name":"Триггер","t":1798258838766,"sale":191.37,"ref":239.98,"profit":24.61,"roi":12.86,"bo":24,"so":17,"buy":191.36,"act":3,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":3780,"name":"Буран (тюн.) (заготовка)","t":1798259469236,"sale":113.46,"ref":146.99,"profit":18.83,"roi":16.6,"bo":8,"so":20,"buy":110,"act":2,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":340,"name":"Афина","t":1798260038438,"sale":2540,"ref":2843.99,"profit":19.59,"roi":0.77,"bo":14,"so":9,"buy":2400,"act":1,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":433,"name":"Ланселот","t":1798263642335,"sale":262.08,"ref":318.78,"profit":24.82,"roi":9.47,"bo":26,"so":82,"buy":262.07,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":1212,"name":"Плазменное кольцо","t":1798263642335,"sale":44.45,"ref":69.84,"profit":18.41,"roi":41.41,"bo":3,"so":5,"buy":44.06,"act":1,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":181,"name":"Гепард","t":1798263642335,"sale":110.01,"ref":136,"profit":12.39,"roi":11.26,"bo":15,"so":14,"buy":110,"act":3,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
