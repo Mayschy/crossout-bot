@@ -5248,3 +5248,7 @@
 {"id":284,"name":"Панацея","t":1798305639354,"sale":315.15,"ref":371.42,"profit":19.13,"roi":6.07,"bo":15,"so":21,"buy":303.08,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":569,"name":"Окулус VI","t":1798305639354,"sale":105.16,"ref":129.99,"profit":11.83,"roi":11.25,"bo":4,"so":18,"buy":105,"act":7,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":146,"name":"Длинная синяя лампа","t":1798306839456,"sale":41.3,"ref":57.9,"profit":10.81,"roi":26.17,"bo":1,"so":3,"buy":40.84,"act":2,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":642,"name":"Низкий просвет (пов.)","t":1798307444129,"sale":749.99,"ref":858.05,"profit":22.25,"roi":2.97,"bo":25,"so":7,"buy":674.11,"act":3,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":3780,"name":"Буран (тюн.) (заготовка)","t":1798307444129,"sale":117.23,"ref":146.99,"profit":15.06,"roi":12.85,"bo":9,"so":17,"buy":117,"act":3,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":710,"name":"Расширение склада","t":1798307444129,"sale":282.06,"ref":328.55,"profit":13.63,"roi":4.83,"bo":50,"so":24,"buy":282.05,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":111,"name":"Зов духов","t":1798307444129,"sale":138.34,"ref":165.08,"profit":10.23,"roi":7.4,"bo":1,"so":5,"buy":130,"act":2,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
