@@ -5199,3 +5199,6 @@
 {"id":486,"name":"Ампер","t":1798269640896,"sale":83.22,"ref":105,"profit":11.28,"roi":13.55,"bo":6,"so":15,"buy":83.12,"act":5,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":120,"name":"Озноб","t":1798270252091,"sale":420,"ref":484.9,"profit":16.41,"roi":3.91,"bo":15,"so":6,"buy":370.01,"act":5,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":229,"name":"Надувной Голиаф правый","t":1798270252091,"sale":244.26,"ref":284.35,"profit":11.66,"roi":4.77,"bo":2,"so":2,"buy":202.97,"act":2,"liq":25,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":439,"name":"Драйвер","t":1798270842795,"sale":667,"ref":758,"profit":15.2,"roi":2.28,"bo":18,"so":17,"buy":666.04,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":529,"name":"Циркулярка","t":1798270842795,"sale":94,"ref":118.68,"profit":12.81,"roi":13.63,"bo":1,"so":9,"buy":92.21,"act":5,"liq":45,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":462,"name":"Шабаш","t":1798270842795,"sale":252.82,"ref":294.99,"profit":12.67,"roi":5.01,"bo":21,"so":25,"buy":252.81,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
