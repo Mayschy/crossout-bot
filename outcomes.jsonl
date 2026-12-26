@@ -42491,3 +42491,11 @@
 {"id":439,"t":1798270842795,"h":60,"at":1798274400000,"s":758,"b":646,"so":12,"bo":20,"ask":15.2,"instant":-85.6,"taken":true,"shadow":true,"roi":2.28,"capital":667,"late":false}
 {"id":529,"t":1798270842795,"h":60,"at":1798274400000,"s":93.42,"b":92.21,"so":12,"bo":1,"ask":-9.92,"instant":-11.01,"taken":false,"shadow":true,"roi":-10.56,"capital":94,"late":false}
 {"id":462,"t":1798270842795,"h":60,"at":1798274400000,"s":277.78,"b":252.81,"so":22,"bo":21,"ask":-2.82,"instant":-25.29,"taken":true,"shadow":true,"roi":-1.11,"capital":252.82,"late":false}
+{"id":273,"t":1798273852859,"h":10,"at":1798274400000,"s":621.56,"b":500,"so":9,"bo":23,"ask":48.4,"instant":-61,"taken":true,"shadow":false,"roi":9.47,"capital":511,"late":false}
+{"id":273,"t":1798273852859,"h":20,"at":1798275000000,"s":621.55,"b":500,"so":10,"bo":23,"ask":48.39,"instant":-61,"taken":true,"shadow":false,"roi":9.47,"capital":511,"late":false}
+{"id":287,"t":1798272644504,"h":30,"at":1798274400000,"s":209.74,"b":168.33,"so":26,"bo":21,"ask":19.77,"instant":-17.5,"taken":true,"shadow":true,"roi":11.7,"capital":169,"late":false}
+{"id":440,"t":1798272644504,"h":30,"at":1798274400000,"s":112,"b":101.96,"so":19,"bo":20,"ask":-1.16,"instant":-10.2,"taken":true,"shadow":true,"roi":-1.14,"capital":101.96,"late":false}
+{"id":84,"t":1798273852090,"h":10,"at":1798274400000,"s":372.93,"b":323,"so":83,"bo":14,"ask":12.63,"instant":-32.31,"taken":true,"shadow":true,"roi":3.91,"capital":323.01,"late":false}
+{"id":84,"t":1798273852090,"h":20,"at":1798275000000,"s":372.92,"b":323,"so":86,"bo":14,"ask":12.62,"instant":-32.31,"taken":true,"shadow":true,"roi":3.91,"capital":323.01,"late":false}
+{"id":313,"t":1798274443962,"h":10,"at":1798275000000,"s":149.9,"b":115.87,"so":8,"bo":41,"ask":19.05,"instant":-11.58,"taken":true,"shadow":true,"roi":16.44,"capital":115.86,"late":false}
+{"id":529,"t":1798274443962,"h":10,"at":1798275000000,"s":117.2,"b":92.48,"so":10,"bo":3,"ask":12.06,"instant":-10.19,"taken":true,"shadow":true,"roi":12.91,"capital":93.42,"late":false}
