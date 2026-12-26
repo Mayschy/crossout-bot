@@ -5242,3 +5242,6 @@
 {"id":300,"name":"П-26 Заградитель","t":1798301456049,"sale":180,"ref":214.99,"profit":13.49,"roi":7.5,"bo":32,"so":35,"buy":178.01,"act":3,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":181,"name":"Гепард","t":1798303239482,"sale":120,"ref":145.9,"profit":11.31,"roi":9.43,"bo":19,"so":8,"buy":111.05,"act":10,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":276,"name":"Циклон","t":1798303846021,"sale":310,"ref":367.99,"profit":21.19,"roi":6.84,"bo":12,"so":22,"buy":303.14,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":631,"name":"Бигфут (пов.)","t":1798305041488,"sale":201.01,"ref":248.42,"profit":22.57,"roi":11.23,"bo":11,"so":19,"buy":201,"act":10,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":66,"name":"Саранча","t":1798305041488,"sale":163.01,"ref":199.95,"profit":16.94,"roi":10.4,"bo":39,"so":8,"buy":163,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":330,"name":"Аргумент","t":1798305041488,"sale":280,"ref":323.35,"profit":11.02,"roi":3.93,"bo":26,"so":7,"buy":273.11,"act":2,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
