@@ -3327,3 +3327,5 @@
 {"id":3747,"name":"Экстремум","t":1798291852436,"sale":1439.99,"ref":1643.89,"profit":39.51,"roi":2.74,"bo":14,"so":18,"buy":1401.02,"act":3,"liq":70,"med":null,"below":null,"gone":null,"dem":null}
 {"id":3763,"name":"МВП Флагман","t":1798294242408,"sale":401.01,"ref":488.62,"profit":38.75,"roi":9.66,"bo":6,"so":69,"buy":401,"act":7,"liq":70,"med":null,"below":null,"gone":null,"dem":null}
 {"id":642,"name":"Низкий просвет (пов.)","t":1798295450122,"sale":720,"ref":858.05,"profit":52.25,"roi":7.26,"bo":29,"so":9,"buy":682,"act":3,"liq":70,"med":null,"below":null,"gone":null,"dem":null}
+{"id":324,"name":"Буран","t":1798297280621,"sale":749.26,"ref":888.88,"profit":50.73,"roi":6.77,"bo":0,"so":27,"buy":0,"act":4,"liq":20,"med":null,"below":null,"gone":null,"dem":null}
+{"id":437,"name":"Тэнгу","t":1798297282234,"sale":756,"ref":875,"profit":31.5,"roi":4.17,"bo":20,"so":26,"buy":755,"act":3,"liq":70,"med":null,"below":null,"gone":null,"dem":null}
