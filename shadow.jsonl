@@ -5253,3 +5253,5 @@
 {"id":710,"name":"Расширение склада","t":1798307444129,"sale":282.06,"ref":328.55,"profit":13.63,"roi":4.83,"bo":50,"so":24,"buy":282.05,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":111,"name":"Зов духов","t":1798307444129,"sale":138.34,"ref":165.08,"profit":10.23,"roi":7.4,"bo":1,"so":5,"buy":130,"act":2,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":55,"name":"Эхо","t":1798308647267,"sale":430.11,"ref":490,"profit":10.89,"roi":2.53,"bo":6,"so":19,"buy":430.09,"act":7,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":495,"name":"Фалко","t":1798309243508,"sale":79.92,"ref":103.35,"profit":13.09,"roi":16.39,"bo":2,"so":4,"buy":78.22,"act":2,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":532,"name":"Диодные фары","t":1798309243508,"sale":70,"ref":89.31,"profit":10.38,"roi":14.83,"bo":0,"so":5,"buy":0,"act":2,"liq":10,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
