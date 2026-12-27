@@ -5343,3 +5343,6 @@
 {"id":252,"name":"ЗИС-34 Толстяк","t":1798381241089,"sale":216.49,"ref":266.99,"profit":23.8,"roi":10.99,"bo":6,"so":29,"buy":215,"act":8,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":57,"name":"Фаворит","t":1798381241089,"sale":700,"ref":789,"profit":10.1,"roi":1.44,"bo":1,"so":9,"buy":670,"act":6,"liq":55,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":289,"name":"Дробитель","t":1798381851929,"sale":321,"ref":379,"profit":20.1,"roi":6.26,"bo":21,"so":22,"buy":320,"act":9,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":606,"name":"Титан (пов.)","t":1798382442372,"sale":160.51,"ref":198.89,"profit":18.49,"roi":11.52,"bo":7,"so":26,"buy":160.5,"act":5,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":605,"name":"Титан","t":1798382442372,"sale":86.31,"ref":110,"profit":12.69,"roi":14.7,"bo":11,"so":11,"buy":85.31,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":610,"name":"Увабаки (пов.)","t":1798382442372,"sale":105.78,"ref":131.42,"profit":12.5,"roi":11.82,"bo":14,"so":4,"buy":100.1,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
