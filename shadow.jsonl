@@ -5317,3 +5317,6 @@
 {"id":439,"name":"Драйвер","t":1798359644975,"sale":700.01,"ref":797.98,"profit":18.17,"roi":2.6,"bo":18,"so":21,"buy":700,"act":3,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":497,"name":"Колибри","t":1798360843686,"sale":345,"ref":407.98,"profit":22.18,"roi":6.43,"bo":18,"so":19,"buy":333.06,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":142,"name":"Длинная оранжевая лампа","t":1798360843686,"sale":48.29,"ref":65.31,"profit":10.49,"roi":21.72,"bo":0,"so":3,"buy":0,"act":1,"liq":10,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":630,"name":"Бигфут","t":1798363854041,"sale":128.25,"ref":168.96,"profit":23.81,"roi":18.57,"bo":1,"so":65,"buy":125,"act":8,"liq":55,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":440,"name":"Фламинго","t":1798363854041,"sale":100.02,"ref":125.12,"profit":12.59,"roi":12.59,"bo":10,"so":15,"buy":97.83,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":462,"name":"Шабаш","t":1798363854041,"sale":286,"ref":329.99,"profit":10.99,"roi":3.84,"bo":6,"so":74,"buy":285,"act":8,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
