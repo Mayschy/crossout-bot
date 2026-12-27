@@ -5355,3 +5355,5 @@
 {"id":420,"name":"Гнездо","t":1798388442784,"sale":320,"ref":375,"profit":17.5,"roi":5.47,"bo":4,"so":35,"buy":312,"act":10,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":187,"name":"Работяга","t":1798389049761,"sale":74.37,"ref":96.95,"profit":12.89,"roi":17.33,"bo":5,"so":14,"buy":74.36,"act":5,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":623,"name":"Виджет (пов.)","t":1798390865969,"sale":440,"ref":510.95,"profit":19.86,"roi":4.51,"bo":15,"so":65,"buy":416.01,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":335,"name":"Триггер","t":1798391445123,"sale":202,"ref":241,"profit":14.9,"roi":7.38,"bo":12,"so":8,"buy":200,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":393,"name":"Первобытный ужас","t":1798391445123,"sale":75,"ref":99,"profit":14.1,"roi":18.8,"bo":0,"so":8,"buy":0,"act":2,"liq":10,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
