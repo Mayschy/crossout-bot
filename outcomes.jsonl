@@ -43128,3 +43128,11 @@
 {"id":646,"t":1798322463298,"h":120,"at":1798329600000,"s":231.8,"b":200,"so":16,"bo":28,"ask":8.62,"instant":-20,"taken":true,"shadow":true,"roi":4.31,"capital":200,"late":false}
 {"id":495,"t":1798322463298,"h":120,"at":1798329600000,"s":81.21,"b":79.92,"so":6,"bo":3,"ask":-8.12,"instant":-9.28,"taken":false,"shadow":true,"roi":-10,"capital":81.21,"late":false}
 {"id":495,"t":1798326064351,"h":60,"at":1798329600000,"s":81.21,"b":79.92,"so":6,"bo":3,"ask":-8.12,"instant":-9.28,"taken":false,"shadow":true,"roi":-10,"capital":81.21,"late":false}
+{"id":421,"t":1798330238290,"h":10,"at":1798330800000,"s":664.49,"b":562.01,"so":30,"bo":9,"ask":36.01,"instant":-56.22,"taken":true,"shadow":false,"roi":6.41,"capital":562.03,"late":false}
+{"id":1302,"t":1798330240105,"h":10,"at":1798330800000,"s":71.63,"b":71.06,"so":2,"bo":1,"ask":-7.16,"instant":-7.68,"taken":false,"shadow":false,"roi":-10,"capital":71.63,"late":false}
+{"id":616,"t":1798323043402,"h":120,"at":1798330200000,"s":200,"b":161.1,"so":11,"bo":9,"ask":18.81,"instant":-16.2,"taken":true,"shadow":true,"roi":11.67,"capital":161.19,"late":false}
+{"id":635,"t":1798323043402,"h":120,"at":1798330200000,"s":156.87,"b":152.13,"so":35,"bo":9,"ask":-15.69,"instant":-19.95,"taken":false,"shadow":true,"roi":-10,"capital":156.87,"late":false}
+{"id":141,"t":1798328452945,"h":30,"at":1798330200000,"s":96.13,"b":90.83,"so":4,"bo":2,"ask":-9.61,"instant":-14.38,"taken":false,"shadow":true,"roi":-10,"capital":96.13,"late":false}
+{"id":44,"t":1798328452945,"h":30,"at":1798330200000,"s":364.99,"b":311.07,"so":21,"bo":1,"ask":12.49,"instant":-36.04,"taken":true,"shadow":true,"roi":3.95,"capital":316,"late":false}
+{"id":375,"t":1798329038332,"h":20,"at":1798330200000,"s":216.9,"b":182.99,"so":29,"bo":3,"ask":10.21,"instant":-20.31,"taken":true,"shadow":true,"roi":5.52,"capital":185,"late":false}
+{"id":375,"t":1798329038332,"h":30,"at":1798330800000,"s":216.9,"b":183,"so":27,"bo":4,"ask":10.21,"instant":-20.3,"taken":true,"shadow":true,"roi":5.52,"capital":185,"late":false}
