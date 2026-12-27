@@ -3403,3 +3403,5 @@
 {"id":4,"name":"Холодильник","t":1798405264810,"sale":504.02,"ref":594.57,"profit":31.09,"roi":6.17,"bo":35,"so":7,"buy":504.01,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null}
 {"id":439,"name":"Драйвер","t":1798405844689,"sale":700.08,"ref":830.41,"profit":47.29,"roi":6.75,"bo":17,"so":19,"buy":700.07,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null}
 {"id":1051,"name":"Материал: Карбон","t":1798407052373,"sale":178.1,"ref":247.57,"profit":44.71,"roi":25.11,"bo":1,"so":2,"buy":177.36,"act":1,"liq":35,"med":null,"below":null,"gone":null,"dem":null}
+{"id":385,"name":"Фортуна","t":1798408244740,"sale":3351.01,"ref":3838.86,"profit":103.96,"roi":3.1,"bo":5,"so":14,"buy":3351,"act":2,"liq":50,"med":null,"below":null,"gone":null,"dem":null}
+{"id":532,"name":"Диодные фары","t":1798408246197,"sale":61.41,"ref":108,"profit":35.79,"roi":58.28,"bo":0,"so":4,"buy":0,"act":1,"liq":10,"med":null,"below":null,"gone":null,"dem":null}
