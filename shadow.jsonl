@@ -5336,3 +5336,5 @@
 {"id":236,"name":"Блок питания","t":1798375845017,"sale":256.66,"ref":300,"profit":13.34,"roi":5.2,"bo":5,"so":23,"buy":256.65,"act":5,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":440,"name":"Фламинго","t":1798376463686,"sale":100.5,"ref":123.78,"profit":10.9,"roi":10.85,"bo":10,"so":19,"buy":97.83,"act":10,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":495,"name":"Фалко","t":1798377640201,"sale":81.8,"ref":105.99,"profit":13.59,"roi":16.61,"bo":3,"so":9,"buy":80.4,"act":8,"liq":55,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":1,"name":"Кэнсэй","t":1798378841053,"sale":1000,"ref":1137,"profit":23.3,"roi":2.33,"bo":0,"so":28,"buy":0,"act":6,"liq":25,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":606,"name":"Титан (пов.)","t":1798378841053,"sale":162,"ref":199.92,"profit":17.93,"roi":11.07,"bo":6,"so":25,"buy":160,"act":5,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
