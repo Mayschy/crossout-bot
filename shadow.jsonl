@@ -5503,3 +5503,4 @@
 {"id":700,"name":"Комплект снаряжения С1","t":1798486251014,"sale":108.13,"ref":135,"profit":13.37,"roi":12.36,"bo":1,"so":20,"buy":106.64,"act":1,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":467,"name":"Коробка конфетти","t":1798488063864,"sale":70.39,"ref":89.5,"profit":10.16,"roi":14.43,"bo":0,"so":20,"buy":0,"act":2,"liq":10,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":625,"name":"Затворник (пов.)","t":1798488063864,"sale":160,"ref":188.93,"profit":10.04,"roi":6.27,"bo":12,"so":20,"buy":153,"act":3,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":66,"name":"Саранча","t":1798489250168,"sale":164,"ref":197.86,"profit":14.07,"roi":8.58,"bo":18,"so":25,"buy":163.01,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
