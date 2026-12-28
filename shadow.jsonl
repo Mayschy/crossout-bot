@@ -5509,3 +5509,5 @@
 {"id":625,"name":"Затворник (пов.)","t":1798491041191,"sale":153,"ref":185,"profit":13.5,"roi":8.82,"bo":8,"so":22,"buy":151.02,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":631,"name":"Бигфут (пов.)","t":1798491041191,"sale":219,"ref":255.95,"profit":11.35,"roi":5.18,"bo":34,"so":25,"buy":218.01,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":462,"name":"Шабаш","t":1798491660250,"sale":281,"ref":327.64,"profit":13.88,"roi":4.94,"bo":10,"so":73,"buy":280,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":623,"name":"Виджет (пов.)","t":1798492242935,"sale":426.55,"ref":500.9,"profit":24.26,"roi":5.69,"bo":31,"so":75,"buy":426.51,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":376,"name":"Квазар","t":1798492242935,"sale":202.95,"ref":249.93,"profit":21.99,"roi":10.83,"bo":0,"so":42,"buy":0,"act":4,"liq":20,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
