@@ -5413,3 +5413,5 @@
 {"id":619,"name":"Омни","t":1798445444156,"sale":200.02,"ref":249.96,"profit":24.94,"roi":12.47,"bo":27,"so":50,"buy":200,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":54,"name":"Гарпия","t":1798445444156,"sale":360,"ref":419.4,"profit":17.46,"roi":4.85,"bo":14,"so":18,"buy":342.02,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":335,"name":"Триггер","t":1798445444156,"sale":205,"ref":239.98,"profit":10.98,"roi":5.36,"bo":14,"so":20,"buy":200.03,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":616,"name":"Гренадер","t":1798446665427,"sale":162,"ref":193,"profit":11.7,"roi":7.22,"bo":13,"so":17,"buy":161.11,"act":2,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":306,"name":"Гунгнир","t":1798446665427,"sale":224,"ref":260,"profit":10,"roi":4.46,"bo":10,"so":33,"buy":223,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
