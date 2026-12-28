@@ -5519,3 +5519,6 @@
 {"id":7,"name":"Бастион","t":1798496439596,"sale":294.02,"ref":344.45,"profit":15.99,"roi":5.44,"bo":1,"so":33,"buy":287,"act":3,"liq":45,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":532,"name":"Диодные фары","t":1798496439596,"sale":86.55,"ref":108,"profit":10.65,"roi":12.31,"bo":0,"so":2,"buy":0,"act":1,"liq":10,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":631,"name":"Бигфут (пов.)","t":1798497050296,"sale":217.11,"ref":255.98,"profit":13.27,"roi":6.11,"bo":43,"so":17,"buy":216.1,"act":10,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":420,"name":"Гнездо","t":1798497644113,"sale":330,"ref":389.96,"profit":20.96,"roi":6.35,"bo":19,"so":29,"buy":328,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":3779,"name":"Талисман","t":1798497644113,"sale":2220,"ref":2481.9,"profit":13.71,"roi":0.62,"bo":22,"so":9,"buy":2162,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":223,"name":"Надувной Мамонт","t":1798497644113,"sale":900,"ref":1015,"profit":13.5,"roi":1.5,"bo":17,"so":10,"buy":839.43,"act":3,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
