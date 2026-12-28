@@ -5379,3 +5379,6 @@
 {"id":58,"name":"МВП Торпеда","t":1798409441250,"sale":815,"ref":924.76,"profit":17.28,"roi":2.12,"bo":54,"so":15,"buy":814,"act":8,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":511,"name":"РС Нерпа","t":1798410041172,"sale":429,"ref":500,"profit":21,"roi":4.9,"bo":14,"so":3,"buy":385.4,"act":9,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":511,"name":"РС Нерпа","t":1798413644514,"sale":427.47,"ref":492.41,"profit":15.7,"roi":3.67,"bo":14,"so":2,"buy":400.01,"act":8,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":439,"name":"Драйвер","t":1798416059511,"sale":730.09,"ref":830.4,"profit":17.27,"roi":2.37,"bo":17,"so":18,"buy":710,"act":2,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":1302,"name":"Красный хрусталь","t":1798416059511,"sale":85.12,"ref":108.36,"profit":12.4,"roi":14.57,"bo":1,"so":2,"buy":69.61,"act":2,"liq":25,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":301,"name":"Спектр-2","t":1798416059511,"sale":390,"ref":447,"profit":12.3,"roi":3.15,"bo":14,"so":5,"buy":387,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
