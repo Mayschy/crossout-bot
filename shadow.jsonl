@@ -5482,3 +5482,5 @@
 {"id":1207,"name":"Измельчитель","t":1798480242346,"sale":26.4,"ref":41.26,"profit":10.73,"roi":40.66,"bo":0,"so":14,"buy":0,"act":1,"liq":10,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":610,"name":"Увабаки (пов.)","t":1798480866561,"sale":102.53,"ref":126,"profit":10.87,"roi":10.6,"bo":1,"so":28,"buy":90.46,"act":8,"liq":45,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":265,"name":"Смерч","t":1798481439911,"sale":2064,"ref":2318.96,"profit":23.06,"roi":1.12,"bo":4,"so":26,"buy":2056,"act":6,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":704,"name":"Хранилище чертежей","t":1798482042375,"sale":158.15,"ref":199.47,"profit":21.37,"roi":13.51,"bo":13,"so":41,"buy":156.19,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":287,"name":"АГС-55 Импульс","t":1798482042375,"sale":160,"ref":196.94,"profit":17.25,"roi":10.78,"bo":12,"so":23,"buy":154.32,"act":10,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
