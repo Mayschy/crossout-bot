@@ -5408,3 +5408,5 @@
 {"id":269,"name":"Медиана","t":1798439453704,"sale":74.64,"ref":94.99,"profit":10.85,"roi":14.54,"bo":0,"so":40,"buy":0,"act":4,"liq":20,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":555,"name":"Бум","t":1798441851223,"sale":105,"ref":136.25,"profit":17.63,"roi":16.79,"bo":0,"so":16,"buy":0,"act":6,"liq":25,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":440,"name":"Фламинго","t":1798443642066,"sale":95.7,"ref":119,"profit":11.4,"roi":11.91,"bo":10,"so":24,"buy":95.67,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":264,"name":"АП72 Вихрь","t":1798444242323,"sale":390.1,"ref":458.19,"profit":22.27,"roi":5.71,"bo":14,"so":34,"buy":388,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":635,"name":"Колесо багги (пов.)","t":1798444242323,"sale":175.01,"ref":216.68,"profit":20,"roi":11.43,"bo":12,"so":8,"buy":169.02,"act":2,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
