@@ -5494,3 +5494,8 @@
 {"id":710,"name":"Расширение склада","t":1798485038529,"sale":318.46,"ref":375,"profit":19.04,"roi":5.98,"bo":39,"so":9,"buy":312.13,"act":8,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":269,"name":"Медиана","t":1798485038529,"sale":72.82,"ref":94.65,"profit":12.37,"roi":16.98,"bo":3,"so":35,"buy":72.38,"act":6,"liq":55,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":610,"name":"Увабаки (пов.)","t":1798485038529,"sale":101.35,"ref":126,"profit":12.05,"roi":11.89,"bo":1,"so":23,"buy":90.46,"act":6,"liq":55,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":184,"name":"Исполин","t":1798485644957,"sale":120,"ref":155.47,"profit":19.92,"roi":16.6,"bo":7,"so":33,"buy":119,"act":9,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":289,"name":"Дробитель","t":1798485644957,"sale":336,"ref":394.99,"profit":19.49,"roi":5.8,"bo":13,"so":40,"buy":334,"act":9,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":265,"name":"Смерч","t":1798485644957,"sale":2070,"ref":2318.95,"profit":17.05,"roi":0.82,"bo":6,"so":29,"buy":2060,"act":5,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":169,"name":"Шароутка","t":1798485644957,"sale":456.01,"ref":522.2,"profit":13.97,"roi":3.06,"bo":2,"so":23,"buy":451.09,"act":7,"liq":55,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":440,"name":"Фламинго","t":1798485644957,"sale":92.63,"ref":115.62,"profit":11.43,"roi":12.34,"bo":2,"so":37,"buy":89.2,"act":5,"liq":45,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
