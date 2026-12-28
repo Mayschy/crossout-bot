@@ -5451,3 +5451,4 @@
 {"id":630,"name":"Бигфут","t":1798463440766,"sale":102,"ref":127.67,"profit":12.9,"roi":12.65,"bo":2,"so":42,"buy":101.64,"act":5,"liq":45,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":610,"name":"Увабаки (пов.)","t":1798464041196,"sale":105.04,"ref":132.54,"profit":14.25,"roi":13.56,"bo":5,"so":11,"buy":99,"act":6,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":331,"name":"Сумматор","t":1798464041196,"sale":91.26,"ref":113.98,"profit":11.32,"roi":12.41,"bo":6,"so":49,"buy":88.11,"act":8,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":185,"name":"Жесткач","t":1798464651344,"sale":85.59,"ref":109.98,"profit":13.39,"roi":15.65,"bo":0,"so":31,"buy":0,"act":6,"liq":25,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
