@@ -5418,3 +5418,5 @@
 {"id":571,"name":"Генезис","t":1798447241274,"sale":99.17,"ref":129.95,"profit":17.78,"roi":17.93,"bo":0,"so":28,"buy":0,"act":4,"liq":20,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":609,"name":"Увабаки","t":1798447241274,"sale":540.01,"ref":614.58,"profit":13.11,"roi":2.43,"bo":9,"so":12,"buy":507.01,"act":2,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":704,"name":"Хранилище чертежей","t":1798447241274,"sale":156.15,"ref":187.49,"profit":12.59,"roi":8.06,"bo":18,"so":76,"buy":156.13,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":420,"name":"Гнездо","t":1798449038213,"sale":320.2,"ref":379.48,"profit":21.33,"roi":6.66,"bo":14,"so":27,"buy":320.09,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":339,"name":"Корво","t":1798449038213,"sale":190.73,"ref":234.9,"profit":20.68,"roi":10.84,"bo":3,"so":23,"buy":189,"act":7,"liq":55,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
