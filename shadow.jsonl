@@ -5501,3 +5501,5 @@
 {"id":440,"name":"Фламинго","t":1798485644957,"sale":92.63,"ref":115.62,"profit":11.43,"roi":12.34,"bo":2,"so":37,"buy":89.2,"act":5,"liq":45,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":569,"name":"Окулус VI","t":1798486251014,"sale":91.59,"ref":119.94,"profit":16.36,"roi":17.86,"bo":0,"so":36,"buy":0,"act":5,"liq":20,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":700,"name":"Комплект снаряжения С1","t":1798486251014,"sale":108.13,"ref":135,"profit":13.37,"roi":12.36,"bo":1,"so":20,"buy":106.64,"act":1,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":467,"name":"Коробка конфетти","t":1798488063864,"sale":70.39,"ref":89.5,"profit":10.16,"roi":14.43,"bo":0,"so":20,"buy":0,"act":2,"liq":10,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":625,"name":"Затворник (пов.)","t":1798488063864,"sale":160,"ref":188.93,"profit":10.04,"roi":6.27,"bo":12,"so":20,"buy":153,"act":3,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
