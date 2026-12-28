@@ -5404,3 +5404,5 @@
 {"id":500,"name":"РД-3 Филин","t":1798438244300,"sale":237.62,"ref":276.61,"profit":11.33,"roi":4.77,"bo":0,"so":50,"buy":0,"act":9,"liq":25,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":473,"name":"Железный дед","t":1798438843044,"sale":72.91,"ref":94,"profit":11.69,"roi":16.03,"bo":0,"so":2,"buy":0,"act":1,"liq":10,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":465,"name":"Счетчик урона","t":1798438843044,"sale":285,"ref":327.78,"profit":10,"roi":3.51,"bo":0,"so":2,"buy":0,"act":3,"liq":20,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":335,"name":"Триггер","t":1798439453704,"sale":200.05,"ref":239.99,"profit":15.94,"roi":7.97,"bo":18,"so":21,"buy":200.03,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":269,"name":"Медиана","t":1798439453704,"sale":74.64,"ref":94.99,"profit":10.85,"roi":14.54,"bo":0,"so":40,"buy":0,"act":4,"liq":20,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
