@@ -5430,3 +5430,6 @@
 {"id":1212,"name":"Плазменное кольцо","t":1798454442996,"sale":43.46,"ref":69,"profit":18.64,"roi":42.89,"bo":0,"so":7,"buy":0,"act":1,"liq":10,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":571,"name":"Генезис","t":1798454442996,"sale":100,"ref":129,"profit":16.1,"roi":16.1,"bo":0,"so":41,"buy":0,"act":6,"liq":25,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":619,"name":"Омни","t":1798455042309,"sale":211,"ref":250,"profit":14,"roi":6.64,"bo":40,"so":45,"buy":200.12,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":384,"name":"Дзюбокко","t":1798455664253,"sale":1150,"ref":1294,"profit":14.6,"roi":1.27,"bo":26,"so":11,"buy":1006,"act":3,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":313,"name":"Буря","t":1798455664253,"sale":97.56,"ref":123.75,"profit":13.81,"roi":14.16,"bo":0,"so":27,"buy":0,"act":10,"liq":25,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":269,"name":"Медиана","t":1798455664253,"sale":74.76,"ref":95,"profit":10.74,"roi":14.37,"bo":0,"so":32,"buy":0,"act":8,"liq":25,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
