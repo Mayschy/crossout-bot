@@ -3512,3 +3512,4 @@
 {"id":710,"name":"Расширение склада","t":1798554666130,"sale":322,"ref":387.72,"profit":26.95,"roi":8.37,"bo":42,"so":28,"buy":321.07,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null}
 {"id":452,"name":"Заряжающий","t":1798555247066,"sale":225.25,"ref":289.64,"profit":35.43,"roi":15.73,"bo":2,"so":3,"buy":225.22,"act":2,"liq":35,"med":null,"below":null,"gone":null,"dem":null}
 {"id":315,"name":"Парсер","t":1798555845454,"sale":850,"ref":997.99,"profit":48.19,"roi":5.67,"bo":11,"so":13,"buy":847,"act":2,"liq":60,"med":null,"below":null,"gone":null,"dem":null}
+{"id":375,"name":"Аврора","t":1798557052757,"sale":171.39,"ref":223,"profit":29.31,"roi":17.1,"bo":5,"so":44,"buy":170,"act":10,"liq":70,"med":null,"below":null,"gone":null,"dem":null}
