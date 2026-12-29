@@ -5582,3 +5582,6 @@
 {"id":653,"name":"Парящая душа","t":1798554048286,"sale":142.91,"ref":176.35,"profit":15.81,"roi":11.06,"bo":0,"so":3,"buy":0,"act":2,"liq":10,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":1467,"name":"АП64 Джоуль (тюн.) (заготовка)","t":1798554048286,"sale":175,"ref":210,"profit":14,"roi":8,"bo":4,"so":16,"buy":167,"act":1,"liq":50,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":1060,"name":"Шаблон: Опасность!","t":1798554665530,"sale":250,"ref":289.99,"profit":10.99,"roi":4.4,"bo":0,"so":8,"buy":0,"act":1,"liq":10,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":289,"name":"Дробитель","t":1798555844818,"sale":320,"ref":370,"profit":13,"roi":4.06,"bo":9,"so":44,"buy":305.02,"act":9,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":309,"name":"Синус-0","t":1798555844818,"sale":102.13,"ref":127.79,"profit":12.88,"roi":12.61,"bo":5,"so":55,"buy":101.12,"act":10,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":440,"name":"Фламинго","t":1798555844818,"sale":95.53,"ref":118.5,"profit":11.12,"roi":11.64,"bo":6,"so":32,"buy":92.93,"act":9,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
