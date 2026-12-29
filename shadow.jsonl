@@ -5575,3 +5575,5 @@
 {"id":287,"name":"АГС-55 Импульс","t":1798551056683,"sale":170,"ref":203.9,"profit":13.51,"roi":7.95,"bo":23,"so":23,"buy":164.05,"act":9,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":635,"name":"Колесо багги (пов.)","t":1798552241774,"sale":176.27,"ref":219.26,"profit":21.06,"roi":11.95,"bo":15,"so":19,"buy":176.24,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":347,"name":"Гром","t":1798552241774,"sale":120.16,"ref":150.96,"profit":15.7,"roi":13.07,"bo":11,"so":18,"buy":119.65,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":79,"name":"Ярость Хана","t":1798552866775,"sale":45.43,"ref":63.39,"profit":11.62,"roi":25.58,"bo":0,"so":4,"buy":0,"act":1,"liq":10,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":125,"name":"Рев мотора","t":1798552866775,"sale":47.18,"ref":64.14,"profit":10.55,"roi":22.35,"bo":0,"so":3,"buy":0,"act":1,"liq":10,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
