@@ -3533,3 +3533,5 @@
 {"id":240,"name":"Забойщик","t":1798576843288,"sale":1300,"ref":1500,"profit":50,"roi":3.85,"bo":15,"so":10,"buy":1240,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null}
 {"id":579,"name":"Голиаф","t":1798576844675,"sale":1660,"ref":1898.98,"profit":49.08,"roi":2.96,"bo":24,"so":51,"buy":1653.02,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null}
 {"id":238,"name":"Металлический тираннозавр","t":1798577444562,"sale":220,"ref":277.26,"profit":29.53,"roi":13.42,"bo":3,"so":12,"buy":219.01,"act":4,"liq":45,"med":null,"below":null,"gone":null,"dem":null}
+{"id":84,"name":"Гермес","t":1798580445630,"sale":300.66,"ref":384.3,"profit":45.21,"roi":15.04,"bo":23,"so":3,"buy":297,"act":10,"liq":80,"med":null,"below":null,"gone":null,"dem":null}
+{"id":420,"name":"Гнездо","t":1798580447084,"sale":339,"ref":421.28,"profit":40.15,"roi":11.84,"bo":22,"so":11,"buy":335,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null}
