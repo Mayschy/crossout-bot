@@ -5596,3 +5596,6 @@
 {"id":169,"name":"Шароутка","t":1798561246300,"sale":350,"ref":410,"profit":19,"roi":5.43,"bo":25,"so":28,"buy":342.02,"act":8,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":306,"name":"Гунгнир","t":1798561246300,"sale":220.5,"ref":259.98,"profit":13.48,"roi":6.11,"bo":10,"so":23,"buy":212.05,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":679,"name":"Каракурт","t":1798561859915,"sale":1750,"ref":1968,"profit":21.2,"roi":1.21,"bo":11,"so":11,"buy":1690,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":689,"name":"Контейнер разведчика","t":1798563043771,"sale":320.28,"ref":373.7,"profit":16.05,"roi":5.01,"bo":134,"so":304,"buy":320.27,"act":11,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":555,"name":"Бум","t":1798563043771,"sale":108.02,"ref":137.31,"profit":15.56,"roi":14.4,"bo":17,"so":12,"buy":108.01,"act":8,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":375,"name":"Аврора","t":1798563043771,"sale":173.73,"ref":205.99,"profit":11.66,"roi":6.71,"bo":6,"so":46,"buy":171.02,"act":8,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
