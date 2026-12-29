@@ -5539,3 +5539,5 @@
 {"id":1165,"name":"Рампа с платформой 6×12×3","t":1798514439525,"sale":23.98,"ref":53.99,"profit":24.61,"roi":102.63,"bo":0,"so":110,"buy":0,"act":11,"liq":25,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":117,"name":"КА-2 Маховик","t":1798515651880,"sale":108.3,"ref":134.89,"profit":13.1,"roi":12.1,"bo":3,"so":47,"buy":108,"act":7,"liq":55,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":362,"name":"Кавказ","t":1798516252137,"sale":219.22,"ref":267,"profit":21.08,"roi":9.62,"bo":4,"so":23,"buy":218.21,"act":7,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":486,"name":"Ампер","t":1798519845975,"sale":77.24,"ref":108.29,"profit":20.22,"roi":26.18,"bo":16,"so":12,"buy":76.67,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":184,"name":"Исполин","t":1798519845975,"sale":115.44,"ref":145,"profit":15.06,"roi":13.05,"bo":12,"so":45,"buy":115.3,"act":9,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
