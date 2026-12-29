@@ -3513,3 +3513,6 @@
 {"id":452,"name":"Заряжающий","t":1798555247066,"sale":225.25,"ref":289.64,"profit":35.43,"roi":15.73,"bo":2,"so":3,"buy":225.22,"act":2,"liq":35,"med":null,"below":null,"gone":null,"dem":null}
 {"id":315,"name":"Парсер","t":1798555845454,"sale":850,"ref":997.99,"profit":48.19,"roi":5.67,"bo":11,"so":13,"buy":847,"act":2,"liq":60,"med":null,"below":null,"gone":null,"dem":null}
 {"id":375,"name":"Аврора","t":1798557052757,"sale":171.39,"ref":223,"profit":29.31,"roi":17.1,"bo":5,"so":44,"buy":170,"act":10,"liq":70,"med":null,"below":null,"gone":null,"dem":null}
+{"id":366,"name":"Скорпион","t":1798558251485,"sale":19903.02,"ref":22599,"profit":436.08,"roi":2.19,"bo":4,"so":20,"buy":19903,"act":8,"liq":70,"med":null,"below":null,"gone":null,"dem":null}
+{"id":10,"name":"Ёкодзуна","t":1798558252956,"sale":1250,"ref":1511.4,"profit":110.26,"roi":8.82,"bo":33,"so":6,"buy":1210.01,"act":2,"liq":60,"med":null,"below":null,"gone":null,"dem":null}
+{"id":262,"name":"Фукибари","t":1798558254481,"sale":2359.99,"ref":2675,"profit":47.51,"roi":2.01,"bo":6,"so":15,"buy":2343.12,"act":4,"liq":60,"med":null,"below":null,"gone":null,"dem":null}
