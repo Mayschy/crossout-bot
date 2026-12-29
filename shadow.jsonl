@@ -5563,3 +5563,5 @@
 {"id":630,"name":"Бигфут","t":1798543240993,"sale":105,"ref":131.72,"profit":13.55,"roi":12.9,"bo":11,"so":45,"buy":99.09,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":362,"name":"Кавказ","t":1798544441157,"sale":207.64,"ref":242.01,"profit":10.17,"roi":4.9,"bo":5,"so":39,"buy":205.01,"act":7,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":68,"name":"Огнёвка","t":1798545047562,"sale":112.01,"ref":137.37,"profit":11.62,"roi":10.38,"bo":16,"so":44,"buy":112,"act":9,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":511,"name":"РС Нерпа","t":1798545660947,"sale":377.77,"ref":435.97,"profit":14.6,"roi":3.87,"bo":6,"so":23,"buy":363,"act":8,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":335,"name":"Триггер","t":1798545660947,"sale":200,"ref":235.01,"profit":11.51,"roi":5.75,"bo":5,"so":14,"buy":173.01,"act":8,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
