@@ -5578,3 +5578,6 @@
 {"id":79,"name":"Ярость Хана","t":1798552866775,"sale":45.43,"ref":63.39,"profit":11.62,"roi":25.58,"bo":0,"so":4,"buy":0,"act":1,"liq":10,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":125,"name":"Рев мотора","t":1798552866775,"sale":47.18,"ref":64.14,"profit":10.55,"roi":22.35,"bo":0,"so":3,"buy":0,"act":1,"liq":10,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":186,"name":"Гонитель","t":1798553445100,"sale":322.63,"ref":369.99,"profit":10.36,"roi":3.21,"bo":13,"so":31,"buy":322.01,"act":9,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":313,"name":"Буря","t":1798554048286,"sale":91.25,"ref":120.03,"profit":16.78,"roi":18.39,"bo":19,"so":23,"buy":91.05,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":653,"name":"Парящая душа","t":1798554048286,"sale":142.91,"ref":176.35,"profit":15.81,"roi":11.06,"bo":0,"so":3,"buy":0,"act":2,"liq":10,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":1467,"name":"АП64 Джоуль (тюн.) (заготовка)","t":1798554048286,"sale":175,"ref":210,"profit":14,"roi":8,"bo":4,"so":16,"buy":167,"act":1,"liq":50,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
