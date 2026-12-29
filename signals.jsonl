@@ -3481,3 +3481,5 @@
 {"id":257,"name":"Слон","t":1798516252789,"sale":1570.01,"ref":1799.84,"profit":49.85,"roi":3.17,"bo":7,"so":26,"buy":1538,"act":5,"liq":60,"med":null,"below":null,"gone":null,"dem":null}
 {"id":332,"name":"Тирс I","t":1798519240464,"sale":1850,"ref":2134.67,"profit":71.2,"roi":3.85,"bo":14,"so":5,"buy":1711,"act":2,"liq":60,"med":null,"below":null,"gone":null,"dem":null}
 {"id":579,"name":"Голиаф","t":1798519241826,"sale":1650.03,"ref":1899.93,"profit":59.91,"roi":3.63,"bo":44,"so":45,"buy":1650,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null}
+{"id":439,"name":"Драйвер","t":1798522839183,"sale":700.55,"ref":817,"profit":34.75,"roi":4.96,"bo":20,"so":37,"buy":700.06,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null}
+{"id":334,"name":"Блокчейн","t":1798522840568,"sale":266.72,"ref":330,"profit":30.28,"roi":11.35,"bo":2,"so":22,"buy":261.61,"act":5,"liq":45,"med":null,"below":null,"gone":null,"dem":null}
