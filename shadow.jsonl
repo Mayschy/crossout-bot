@@ -5591,3 +5591,7 @@
 {"id":440,"name":"Фламинго","t":1798560067977,"sale":94.7,"ref":118.96,"profit":12.36,"roi":13.06,"bo":6,"so":31,"buy":92.93,"act":6,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":656,"name":"Грейфер","t":1798560643809,"sale":246.67,"ref":290,"profit":14.33,"roi":5.81,"bo":1,"so":5,"buy":222.95,"act":3,"liq":45,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":117,"name":"КА-2 Маховик","t":1798560643809,"sale":110,"ref":135.89,"profit":12.3,"roi":11.18,"bo":40,"so":38,"buy":109.09,"act":10,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":1462,"name":"Гоплит","t":1798561246300,"sale":1100,"ref":1249.99,"profit":24.99,"roi":2.27,"bo":9,"so":19,"buy":1055,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":189,"name":"Четкий","t":1798561246300,"sale":177.19,"ref":219.84,"profit":20.67,"roi":11.66,"bo":8,"so":27,"buy":177.09,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":169,"name":"Шароутка","t":1798561246300,"sale":350,"ref":410,"profit":19,"roi":5.43,"bo":25,"so":28,"buy":342.02,"act":8,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":306,"name":"Гунгнир","t":1798561246300,"sale":220.5,"ref":259.98,"profit":13.48,"roi":6.11,"bo":10,"so":23,"buy":212.05,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
