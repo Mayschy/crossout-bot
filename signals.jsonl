@@ -3500,3 +3500,6 @@
 {"id":20,"name":"Вой","t":1798543241704,"sale":1049.32,"ref":1311,"profit":130.58,"roi":12.44,"bo":6,"so":4,"buy":1044.04,"act":2,"liq":50,"med":null,"below":null,"gone":null,"dem":null}
 {"id":169,"name":"Шароутка","t":1798544441926,"sale":345.63,"ref":433,"profit":44.07,"roi":12.75,"bo":14,"so":32,"buy":333.46,"act":8,"liq":80,"med":null,"below":null,"gone":null,"dem":null}
 {"id":335,"name":"Триггер","t":1798546246139,"sale":173,"ref":234.9,"profit":38.41,"roi":22.2,"bo":3,"so":17,"buy":172.99,"act":9,"liq":55,"med":null,"below":null,"gone":null,"dem":null}
+{"id":1462,"name":"Гоплит","t":1798550445774,"sale":1048.01,"ref":1199.99,"profit":31.98,"roi":3.05,"bo":12,"so":11,"buy":1048,"act":8,"liq":80,"med":null,"below":null,"gone":null,"dem":null}
+{"id":382,"name":"Варун","t":1798550447290,"sale":400.74,"ref":480.74,"profit":31.93,"roi":7.97,"bo":8,"so":6,"buy":380.01,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null}
+{"id":120,"name":"Озноб","t":1798550448811,"sale":321.01,"ref":389.7,"profit":29.72,"roi":9.26,"bo":5,"so":44,"buy":321,"act":7,"liq":70,"med":null,"below":null,"gone":null,"dem":null}
