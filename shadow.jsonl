@@ -5697,3 +5697,5 @@
 {"id":562,"name":"Гироскоп","t":1798636236695,"sale":257.37,"ref":300,"profit":12.63,"roi":4.91,"bo":11,"so":5,"buy":227.3,"act":5,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":637,"name":"Заточка (пов.)","t":1798636236695,"sale":50.84,"ref":68.1,"profit":10.45,"roi":20.55,"bo":11,"so":4,"buy":50.83,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":181,"name":"Гепард","t":1798636846112,"sale":105,"ref":128.86,"profit":10.97,"roi":10.45,"bo":20,"so":41,"buy":102.5,"act":9,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":635,"name":"Колесо багги (пов.)","t":1798637455222,"sale":146.29,"ref":189.25,"profit":24.04,"roi":16.43,"bo":0,"so":37,"buy":0,"act":6,"liq":25,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":19,"name":"Ермак","t":1798637455222,"sale":221.1,"ref":268.88,"profit":20.89,"roi":9.45,"bo":17,"so":36,"buy":221.05,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
