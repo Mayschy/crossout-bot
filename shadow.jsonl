@@ -5716,3 +5716,6 @@
 {"id":631,"name":"Бигфут (пов.)","t":1798644649856,"sale":225.23,"ref":267.95,"profit":15.93,"roi":7.07,"bo":60,"so":40,"buy":225.04,"act":8,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":710,"name":"Расширение склада","t":1798646463948,"sale":303,"ref":362.54,"profit":23.29,"roi":7.69,"bo":1,"so":50,"buy":279.63,"act":9,"liq":55,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":287,"name":"АГС-55 Импульс","t":1798646463948,"sale":150,"ref":177.78,"profit":10,"roi":6.67,"bo":24,"so":37,"buy":144,"act":11,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":1449,"name":"Гиена","t":1798648251949,"sale":788.03,"ref":899,"profit":21.07,"roi":2.67,"bo":7,"so":50,"buy":788,"act":6,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":577,"name":"Гусеница бронированная","t":1798648251949,"sale":345,"ref":398.89,"profit":14,"roi":4.06,"bo":19,"so":21,"buy":323.3,"act":9,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":689,"name":"Контейнер разведчика","t":1798648251949,"sale":322.03,"ref":369.4,"profit":10.43,"roi":3.24,"bo":100,"so":311,"buy":322,"act":10,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
