@@ -3603,3 +3603,4 @@
 {"id":3779,"name":"Талисман","t":1798665645926,"sale":2050,"ref":2347.99,"profit":63.19,"roi":3.08,"bo":18,"so":18,"buy":2005.03,"act":10,"liq":80,"med":null,"below":null,"gone":null,"dem":null}
 {"id":24,"name":"Инферно","t":1798665647529,"sale":751,"ref":890,"profit":50,"roi":6.66,"bo":8,"so":13,"buy":750,"act":3,"liq":70,"med":null,"below":null,"gone":null,"dem":null}
 {"id":198,"name":"Симбионт (правый)","t":1798665648929,"sale":200,"ref":262.18,"profit":35.96,"roi":17.98,"bo":6,"so":2,"buy":190.3,"act":4,"liq":60,"med":null,"below":null,"gone":null,"dem":null}
+{"id":197,"name":"Симбионт (левый)","t":1798666251956,"sale":200,"ref":262.83,"profit":36.55,"roi":18.27,"bo":7,"so":2,"buy":190.04,"act":2,"liq":50,"med":null,"below":null,"gone":null,"dem":null}
