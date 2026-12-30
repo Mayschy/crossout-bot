@@ -3551,3 +3551,5 @@
 {"id":276,"name":"Циклон","t":1798602047903,"sale":279.01,"ref":342,"profit":28.79,"roi":10.32,"bo":15,"so":24,"buy":279,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null}
 {"id":1467,"name":"АП64 Джоуль (тюн.) (заготовка)","t":1798603256734,"sale":172.98,"ref":223,"profit":27.72,"roi":16.02,"bo":4,"so":15,"buy":167,"act":1,"liq":50,"med":null,"below":null,"gone":null,"dem":null}
 {"id":418,"name":"Ураган","t":1798606242080,"sale":2600.05,"ref":2998.8,"profit":98.87,"roi":3.8,"bo":7,"so":23,"buy":2600,"act":2,"liq":50,"med":null,"below":null,"gone":null,"dem":null}
+{"id":318,"name":"Ётун","t":1798606877478,"sale":500,"ref":590.66,"profit":31.59,"roi":6.32,"bo":14,"so":17,"buy":486.16,"act":2,"liq":60,"med":null,"below":null,"gone":null,"dem":null}
+{"id":497,"name":"Колибри","t":1798606878867,"sale":351.45,"ref":422.25,"profit":28.58,"roi":8.13,"bo":7,"so":22,"buy":333.33,"act":4,"liq":60,"med":null,"below":null,"gone":null,"dem":null}
