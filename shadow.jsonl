@@ -5749,3 +5749,7 @@
 {"id":277,"name":"Кайдзю","t":1798663248986,"sale":1200,"ref":1360.89,"profit":24.8,"roi":2.07,"bo":7,"so":10,"buy":1164,"act":2,"liq":50,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":300,"name":"П-26 Заградитель","t":1798663248986,"sale":205,"ref":239.35,"profit":10.41,"roi":5.08,"bo":25,"so":42,"buy":200,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":616,"name":"Гренадер","t":1798665036991,"sale":195.04,"ref":228.54,"profit":10.65,"roi":5.46,"bo":3,"so":8,"buy":170.13,"act":6,"liq":45,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":257,"name":"Слон","t":1798665645097,"sale":1554.04,"ref":1750,"profit":20.96,"roi":1.35,"bo":12,"so":9,"buy":1530.04,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":625,"name":"Затворник (пов.)","t":1798665645097,"sale":146.23,"ref":182.2,"profit":17.75,"roi":12.14,"bo":5,"so":20,"buy":145,"act":5,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":196,"name":"Двойной выхлоп","t":1798665645097,"sale":183.16,"ref":218.94,"profit":13.89,"roi":7.58,"bo":43,"so":55,"buy":183.15,"act":8,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":317,"name":"Дамка","t":1798665645097,"sale":1201,"ref":1348.95,"profit":13.06,"roi":1.09,"bo":11,"so":11,"buy":1200,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
