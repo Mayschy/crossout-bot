@@ -5684,3 +5684,5 @@
 {"id":257,"name":"Слон","t":1798630841962,"sale":1600,"ref":1789.99,"profit":10.99,"roi":0.69,"bo":10,"so":15,"buy":1521,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":500,"name":"РД-3 Филин","t":1798631444598,"sale":214,"ref":260,"profit":20,"roi":9.35,"bo":15,"so":30,"buy":213.02,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":667,"name":"Зеница","t":1798631444598,"sale":45,"ref":61.55,"profit":10.39,"roi":23.1,"bo":15,"so":2,"buy":42,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":625,"name":"Затворник (пов.)","t":1798633241295,"sale":156.05,"ref":194.15,"profit":18.69,"roi":11.97,"bo":6,"so":7,"buy":151.14,"act":4,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":117,"name":"КА-2 Маховик","t":1798633241295,"sale":110,"ref":134.61,"profit":11.15,"roi":10.14,"bo":23,"so":50,"buy":108.62,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}

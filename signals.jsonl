@@ -3568,3 +3568,5 @@
 {"id":710,"name":"Расширение склада","t":1798629044426,"sale":282.68,"ref":366.61,"profit":47.27,"roi":16.72,"bo":1,"so":31,"buy":279.63,"act":7,"liq":55,"med":null,"below":null,"gone":null,"dem":null}
 {"id":311,"name":"Каратель","t":1798631445657,"sale":19600,"ref":22219.99,"profit":397.99,"roi":2.03,"bo":4,"so":12,"buy":18800,"act":3,"liq":60,"med":null,"below":null,"gone":null,"dem":null}
 {"id":1448,"name":"Инквизитор","t":1798631447421,"sale":1300.01,"ref":1529.95,"profit":76.95,"roi":5.92,"bo":6,"so":15,"buy":1300,"act":5,"liq":60,"med":null,"below":null,"gone":null,"dem":null}
+{"id":11,"name":"Мертвец","t":1798633242140,"sale":1151.08,"ref":1350,"profit":63.92,"roi":5.55,"bo":0,"so":12,"buy":0,"act":3,"liq":20,"med":null,"below":null,"gone":null,"dem":null}
+{"id":505,"name":"Доплер","t":1798633243560,"sale":340,"ref":406.77,"profit":26.09,"roi":7.67,"bo":20,"so":18,"buy":322.3,"act":9,"liq":80,"med":null,"below":null,"gone":null,"dem":null}
