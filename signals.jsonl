@@ -3570,3 +3570,5 @@
 {"id":1448,"name":"Инквизитор","t":1798631447421,"sale":1300.01,"ref":1529.95,"profit":76.95,"roi":5.92,"bo":6,"so":15,"buy":1300,"act":5,"liq":60,"med":null,"below":null,"gone":null,"dem":null}
 {"id":11,"name":"Мертвец","t":1798633242140,"sale":1151.08,"ref":1350,"profit":63.92,"roi":5.55,"bo":0,"so":12,"buy":0,"act":3,"liq":20,"med":null,"below":null,"gone":null,"dem":null}
 {"id":505,"name":"Доплер","t":1798633243560,"sale":340,"ref":406.77,"profit":26.09,"roi":7.67,"bo":20,"so":18,"buy":322.3,"act":9,"liq":80,"med":null,"below":null,"gone":null,"dem":null}
+{"id":530,"name":"Инкубатор","t":1798638642587,"sale":206.96,"ref":259.9,"profit":26.95,"roi":13.02,"bo":0,"so":20,"buy":0,"act":3,"liq":20,"med":null,"below":null,"gone":null,"dem":null}
+{"id":265,"name":"Смерч","t":1798638643971,"sale":2151,"ref":2418.99,"profit":26.09,"roi":1.21,"bo":22,"so":16,"buy":2066,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null}
