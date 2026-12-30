@@ -5707,3 +5707,5 @@
 {"id":689,"name":"Контейнер разведчика","t":1798640442785,"sale":323,"ref":370.99,"profit":10.89,"roi":3.37,"bo":97,"so":311,"buy":321.01,"act":10,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":625,"name":"Затворник (пов.)","t":1798641051675,"sale":158.42,"ref":191.96,"profit":14.34,"roi":9.05,"bo":5,"so":14,"buy":154,"act":10,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":189,"name":"Четкий","t":1798641051675,"sale":177.01,"ref":209.99,"profit":11.98,"roi":6.77,"bo":2,"so":31,"buy":165,"act":8,"liq":55,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":321,"name":"Мельник","t":1798641646345,"sale":400,"ref":457.9,"profit":12.11,"roi":3.03,"bo":19,"so":27,"buy":395,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":615,"name":"Прихвостень","t":1798641646345,"sale":80,"ref":100.92,"profit":10.83,"roi":13.54,"bo":39,"so":20,"buy":76.87,"act":8,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
