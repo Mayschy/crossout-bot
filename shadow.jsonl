@@ -5720,3 +5720,6 @@
 {"id":577,"name":"Гусеница бронированная","t":1798648251949,"sale":345,"ref":398.89,"profit":14,"roi":4.06,"bo":19,"so":21,"buy":323.3,"act":9,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":689,"name":"Контейнер разведчика","t":1798648251949,"sale":322.03,"ref":369.4,"profit":10.43,"roi":3.24,"bo":100,"so":311,"buy":322,"act":10,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":3785,"name":"Арес","t":1798648843083,"sale":421.02,"ref":493,"profit":22.68,"roi":5.39,"bo":28,"so":73,"buy":421.01,"act":9,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":536,"name":"Мясорубка","t":1798649443442,"sale":292.06,"ref":340,"profit":13.94,"roi":4.77,"bo":26,"so":27,"buy":292.05,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":293,"name":"Шкуродер","t":1798649443442,"sale":223,"ref":259.83,"profit":10.85,"roi":4.86,"bo":15,"so":21,"buy":206.25,"act":9,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":269,"name":"Медиана","t":1798649443442,"sale":71.55,"ref":91.27,"profit":10.59,"roi":14.81,"bo":13,"so":34,"buy":71.54,"act":10,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
