@@ -3538,3 +3538,6 @@
 {"id":575,"name":"Гусеница танковая","t":1798582848415,"sale":760,"ref":880,"profit":32,"roi":4.21,"bo":11,"so":19,"buy":750.01,"act":1,"liq":60,"med":null,"below":null,"gone":null,"dem":null}
 {"id":3785,"name":"Арес","t":1798582849930,"sale":413.03,"ref":490,"profit":27.97,"roi":6.77,"bo":16,"so":55,"buy":413.02,"act":9,"liq":80,"med":null,"below":null,"gone":null,"dem":null}
 {"id":497,"name":"Колибри","t":1798588245156,"sale":370,"ref":449.93,"profit":34.94,"roi":9.44,"bo":7,"so":25,"buy":333.33,"act":8,"liq":70,"med":null,"below":null,"gone":null,"dem":null}
+{"id":176,"name":"Ниндзютка","t":1798591243721,"sale":1013.12,"ref":1195.75,"profit":63.05,"roi":6.22,"bo":24,"so":9,"buy":1013,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null}
+{"id":169,"name":"Шароутка","t":1798591245192,"sale":341,"ref":431.93,"profit":47.74,"roi":14,"bo":19,"so":96,"buy":335.01,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null}
+{"id":180,"name":"Беркут","t":1798591246847,"sale":1123,"ref":1276.99,"profit":26.29,"roi":2.34,"bo":2,"so":23,"buy":1046,"act":4,"liq":45,"med":null,"below":null,"gone":null,"dem":null}
