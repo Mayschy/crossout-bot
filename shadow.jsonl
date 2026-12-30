@@ -5756,3 +5756,7 @@
 {"id":564,"name":"Парис","t":1798666251384,"sale":550,"ref":630,"profit":17,"roi":3.09,"bo":14,"so":9,"buy":524.02,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":387,"name":"Хвостовой плавник","t":1798666251384,"sale":186.68,"ref":225,"profit":15.82,"roi":8.47,"bo":1,"so":9,"buy":186.17,"act":2,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":534,"name":"Мучитель","t":1798666841873,"sale":390,"ref":450,"profit":15,"roi":3.85,"bo":16,"so":18,"buy":383.07,"act":9,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":578,"name":"Гусеница укрепленная","t":1798670443903,"sale":165.28,"ref":207.99,"profit":21.91,"roi":13.26,"bo":1,"so":37,"buy":163.6,"act":1,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":276,"name":"Циклон","t":1798670443903,"sale":303,"ref":359.52,"profit":20.57,"roi":6.79,"bo":8,"so":9,"buy":280.08,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":446,"name":"Биграмма","t":1798670443903,"sale":310.01,"ref":359.99,"profit":13.98,"roi":4.51,"bo":25,"so":34,"buy":310,"act":3,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":619,"name":"Омни","t":1798670443903,"sale":211,"ref":247,"profit":11.3,"roi":5.36,"bo":43,"so":41,"buy":210.01,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
