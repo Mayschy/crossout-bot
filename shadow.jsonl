@@ -5732,3 +5732,5 @@
 {"id":1377,"name":"Отблеск севера","t":1798654242026,"sale":900,"ref":1020,"profit":18,"roi":2,"bo":2,"so":6,"buy":826.15,"act":3,"liq":45,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":457,"name":"Снабжение","t":1798654242026,"sale":57.14,"ref":77.18,"profit":12.32,"roi":21.56,"bo":44,"so":3,"buy":55.78,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":252,"name":"ЗИС-34 Толстяк","t":1798654846534,"sale":240,"ref":279.9,"profit":11.91,"roi":4.96,"bo":37,"so":8,"buy":217.05,"act":10,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":606,"name":"Титан (пов.)","t":1798655450403,"sale":185,"ref":221.99,"profit":14.79,"roi":8,"bo":8,"so":44,"buy":184.4,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":529,"name":"Циркулярка","t":1798655450403,"sale":73.44,"ref":95,"profit":12.06,"roi":16.42,"bo":3,"so":14,"buy":69.66,"act":5,"liq":45,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
