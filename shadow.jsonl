@@ -5652,3 +5652,4 @@
 {"id":304,"name":"П-32 Поборник","t":1798607440219,"sale":1250,"ref":1400,"profit":10,"roi":0.8,"bo":7,"so":22,"buy":1158.95,"act":2,"liq":50,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":125,"name":"Рев мотора","t":1798608041375,"sale":46.84,"ref":64.14,"profit":10.89,"roi":23.24,"bo":0,"so":3,"buy":0,"act":2,"liq":10,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":75,"name":"Тыквошарики","t":1798609245579,"sale":225.03,"ref":266.12,"profit":14.48,"roi":6.43,"bo":6,"so":7,"buy":225,"act":3,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":51,"name":"Нетопырь","t":1798612249297,"sale":107.12,"ref":131.68,"profit":11.39,"roi":10.63,"bo":35,"so":35,"buy":105.01,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
