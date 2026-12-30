@@ -5629,3 +5629,7 @@
 {"id":511,"name":"РС Нерпа","t":1798583452667,"sale":363,"ref":418.88,"profit":13.99,"roi":3.85,"bo":9,"so":29,"buy":349.01,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":66,"name":"Саранча","t":1798585280651,"sale":166.03,"ref":200.22,"profit":14.17,"roi":8.53,"bo":22,"so":24,"buy":166.02,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":19,"name":"Ермак","t":1798586453816,"sale":226.02,"ref":269.87,"profit":16.86,"roi":7.46,"bo":10,"so":38,"buy":226.01,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":1307,"name":"Кристалл льда","t":1798591843842,"sale":242.55,"ref":296.1,"profit":23.94,"roi":9.87,"bo":1,"so":3,"buy":231,"act":1,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":149,"name":"Вакидатэ","t":1798591843842,"sale":230,"ref":279.9,"profit":21.91,"roi":9.53,"bo":7,"so":14,"buy":223.2,"act":3,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":556,"name":"Фатум","t":1798591843842,"sale":555,"ref":641,"profit":21.9,"roi":3.95,"bo":28,"so":22,"buy":551.01,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":58,"name":"МВП Торпеда","t":1798591843842,"sale":780,"ref":885.79,"profit":17.21,"roi":2.21,"bo":34,"so":35,"buy":778.02,"act":8,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
