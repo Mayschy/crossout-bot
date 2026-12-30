@@ -5763,3 +5763,5 @@
 {"id":536,"name":"Мясорубка","t":1798672241646,"sale":280,"ref":329.99,"profit":16.99,"roi":6.07,"bo":26,"so":35,"buy":274.11,"act":8,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":364,"name":"П-38 Егоза","t":1798672841594,"sale":287.05,"ref":345,"profit":23.45,"roi":8.17,"bo":14,"so":10,"buy":287.02,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":1053,"name":"Фиалковый глянец","t":1798672841594,"sale":382.94,"ref":447.87,"profit":20.14,"roi":5.26,"bo":3,"so":4,"buy":256.29,"act":2,"liq":25,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":3769,"name":"Смог-15","t":1798673451561,"sale":233,"ref":280,"profit":19,"roi":8.15,"bo":4,"so":7,"buy":190,"act":6,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":464,"name":"Коготь","t":1798673451561,"sale":81.76,"ref":105.15,"profit":12.88,"roi":15.75,"bo":17,"so":60,"buy":80.26,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
