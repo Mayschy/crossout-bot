@@ -5761,3 +5761,5 @@
 {"id":446,"name":"Биграмма","t":1798670443903,"sale":310.01,"ref":359.99,"profit":13.98,"roi":4.51,"bo":25,"so":34,"buy":310,"act":3,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":619,"name":"Омни","t":1798670443903,"sale":211,"ref":247,"profit":11.3,"roi":5.36,"bo":43,"so":41,"buy":210.01,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":536,"name":"Мясорубка","t":1798672241646,"sale":280,"ref":329.99,"profit":16.99,"roi":6.07,"bo":26,"so":35,"buy":274.11,"act":8,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":364,"name":"П-38 Егоза","t":1798672841594,"sale":287.05,"ref":345,"profit":23.45,"roi":8.17,"bo":14,"so":10,"buy":287.02,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":1053,"name":"Фиалковый глянец","t":1798672841594,"sale":382.94,"ref":447.87,"profit":20.14,"roi":5.26,"bo":3,"so":4,"buy":256.29,"act":2,"liq":25,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
