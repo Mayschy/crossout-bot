@@ -5680,3 +5680,5 @@
 {"id":856,"name":"Быстрый и мертвый","t":1798628461736,"sale":97.67,"ref":132.97,"profit":22,"roi":22.53,"bo":0,"so":4,"buy":0,"act":2,"liq":10,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":68,"name":"Огнёвка","t":1798628461736,"sale":112,"ref":137.31,"profit":11.58,"roi":10.34,"bo":4,"so":39,"buy":111.57,"act":6,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":625,"name":"Затворник (пов.)","t":1798629043822,"sale":158.87,"ref":194.15,"profit":15.87,"roi":9.99,"bo":6,"so":8,"buy":151.14,"act":6,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":94,"name":"Зов свободы","t":1798630841962,"sale":220,"ref":260.52,"profit":14.47,"roi":6.58,"bo":0,"so":10,"buy":0,"act":4,"liq":20,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":257,"name":"Слон","t":1798630841962,"sale":1600,"ref":1789.99,"profit":10.99,"roi":0.69,"bo":10,"so":15,"buy":1521,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
