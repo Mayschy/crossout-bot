@@ -5636,3 +5636,6 @@
 {"id":630,"name":"Бигфут","t":1798592464928,"sale":110,"ref":136.64,"profit":12.98,"roi":11.8,"bo":17,"so":24,"buy":104.5,"act":3,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":420,"name":"Гнездо","t":1798593039636,"sale":360,"ref":419.95,"profit":17.95,"roi":4.99,"bo":28,"so":15,"buy":332.02,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":196,"name":"Двойной выхлоп","t":1798593642641,"sale":221.91,"ref":266.43,"profit":17.88,"roi":8.06,"bo":0,"so":44,"buy":0,"act":4,"liq":20,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":1307,"name":"Кристалл льда","t":1798595447033,"sale":242.53,"ref":296.1,"profit":23.96,"roi":9.88,"bo":1,"so":3,"buy":231,"act":2,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":277,"name":"Кайдзю","t":1798595447033,"sale":1200,"ref":1349,"profit":14.1,"roi":1.18,"bo":10,"so":8,"buy":1160.99,"act":1,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":629,"name":"Колесо броневика (пов.)","t":1798595447033,"sale":50.31,"ref":67.71,"profit":10.63,"roi":21.13,"bo":3,"so":12,"buy":46.24,"act":2,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
