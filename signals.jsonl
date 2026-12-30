@@ -3607,3 +3607,5 @@
 {"id":710,"name":"Расширение склада","t":1798666842444,"sale":279.57,"ref":356.11,"profit":40.93,"roi":14.64,"bo":3,"so":53,"buy":276,"act":9,"liq":55,"med":null,"below":null,"gone":null,"dem":null}
 {"id":1051,"name":"Материал: Карбон","t":1798667441562,"sale":195.9,"ref":247.5,"profit":26.85,"roi":13.71,"bo":0,"so":2,"buy":0,"act":1,"liq":10,"med":null,"below":null,"gone":null,"dem":null}
 {"id":3767,"name":"ПТУР-Л Корнет","t":1798668013616,"sale":1500,"ref":1698,"profit":28.2,"roi":1.88,"bo":5,"so":26,"buy":1480,"act":4,"liq":60,"med":null,"below":null,"gone":null,"dem":null}
+{"id":3769,"name":"Смог-15","t":1798669243552,"sale":207.08,"ref":280,"profit":44.92,"roi":21.69,"bo":1,"so":6,"buy":200,"act":3,"liq":45,"med":null,"below":null,"gone":null,"dem":null}
+{"id":497,"name":"Колибри","t":1798669244879,"sale":356.3,"ref":443.77,"profit":43.09,"roi":12.09,"bo":10,"so":16,"buy":355,"act":3,"liq":70,"med":null,"below":null,"gone":null,"dem":null}
