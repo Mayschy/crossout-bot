@@ -5644,3 +5644,5 @@
 {"id":289,"name":"Дробитель","t":1798600240373,"sale":315.39,"ref":367.12,"profit":15.02,"roi":4.76,"bo":12,"so":46,"buy":315.35,"act":8,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":336,"name":"Деструктор","t":1798601449609,"sale":1052,"ref":1190.78,"profit":19.7,"roi":1.87,"bo":9,"so":24,"buy":1001.13,"act":3,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":656,"name":"Грейфер","t":1798602047201,"sale":231.69,"ref":275,"profit":15.81,"roi":6.82,"bo":2,"so":6,"buy":222.96,"act":2,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":420,"name":"Гнездо","t":1798602640276,"sale":350.96,"ref":414.99,"profit":22.53,"roi":6.42,"bo":27,"so":23,"buy":332.03,"act":8,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":556,"name":"Фатум","t":1798602640276,"sale":550.01,"ref":629.65,"profit":16.67,"roi":3.03,"bo":21,"so":33,"buy":533.01,"act":8,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
