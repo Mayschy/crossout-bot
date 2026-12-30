@@ -3566,3 +3566,5 @@
 {"id":58,"name":"МВП Торпеда","t":1798626047298,"sale":777.03,"ref":899.97,"profit":32.94,"roi":4.24,"bo":26,"so":33,"buy":777.02,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null}
 {"id":435,"name":"LED «Нетопырь»","t":1798626656985,"sale":203.03,"ref":283.82,"profit":52.41,"roi":25.81,"bo":0,"so":7,"buy":0,"act":1,"liq":10,"med":null,"below":null,"gone":null,"dem":null}
 {"id":710,"name":"Расширение склада","t":1798629044426,"sale":282.68,"ref":366.61,"profit":47.27,"roi":16.72,"bo":1,"so":31,"buy":279.63,"act":7,"liq":55,"med":null,"below":null,"gone":null,"dem":null}
+{"id":311,"name":"Каратель","t":1798631445657,"sale":19600,"ref":22219.99,"profit":397.99,"roi":2.03,"bo":4,"so":12,"buy":18800,"act":3,"liq":60,"med":null,"below":null,"gone":null,"dem":null}
+{"id":1448,"name":"Инквизитор","t":1798631447421,"sale":1300.01,"ref":1529.95,"profit":76.95,"roi":5.92,"bo":6,"so":15,"buy":1300,"act":5,"liq":60,"med":null,"below":null,"gone":null,"dem":null}
