@@ -5653,3 +5653,6 @@
 {"id":125,"name":"Рев мотора","t":1798608041375,"sale":46.84,"ref":64.14,"profit":10.89,"roi":23.24,"bo":0,"so":3,"buy":0,"act":2,"liq":10,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":75,"name":"Тыквошарики","t":1798609245579,"sale":225.03,"ref":266.12,"profit":14.48,"roi":6.43,"bo":6,"so":7,"buy":225,"act":3,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":51,"name":"Нетопырь","t":1798612249297,"sale":107.12,"ref":131.68,"profit":11.39,"roi":10.63,"bo":35,"so":35,"buy":105.01,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":568,"name":"Верификатор","t":1798613455209,"sale":97.12,"ref":124.55,"profit":14.97,"roi":15.42,"bo":28,"so":30,"buy":97.11,"act":3,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":1161,"name":"Большая рампа 6×30×15","t":1798613455209,"sale":42.78,"ref":59.82,"profit":11.06,"roi":25.85,"bo":0,"so":14,"buy":0,"act":2,"liq":10,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":181,"name":"Гепард","t":1798613455209,"sale":99.66,"ref":122,"profit":10.14,"roi":10.17,"bo":7,"so":58,"buy":99.36,"act":4,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
