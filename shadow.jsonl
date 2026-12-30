@@ -5665,3 +5665,6 @@
 {"id":289,"name":"Дробитель","t":1798618842390,"sale":320,"ref":367.12,"profit":10.41,"roi":3.25,"bo":11,"so":41,"buy":316,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":430,"name":"Запал","t":1798620044270,"sale":137.43,"ref":169.64,"profit":15.25,"roi":11.09,"bo":1,"so":11,"buy":113.79,"act":1,"liq":25,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":111,"name":"Зов духов","t":1798620639123,"sale":151,"ref":183,"profit":13.7,"roi":9.07,"bo":5,"so":3,"buy":136,"act":2,"liq":50,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":622,"name":"Виджет","t":1798621269651,"sale":265.22,"ref":318.5,"profit":21.43,"roi":8.08,"bo":5,"so":17,"buy":265.21,"act":1,"liq":50,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":605,"name":"Титан","t":1798621269651,"sale":101.89,"ref":127.14,"profit":12.54,"roi":12.3,"bo":9,"so":11,"buy":95.75,"act":8,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":610,"name":"Увабаки (пов.)","t":1798621269651,"sale":104,"ref":127,"profit":10.3,"roi":9.9,"bo":5,"so":29,"buy":99.89,"act":5,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
