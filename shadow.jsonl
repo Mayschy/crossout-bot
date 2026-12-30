@@ -5640,3 +5640,5 @@
 {"id":277,"name":"Кайдзю","t":1798595447033,"sale":1200,"ref":1349,"profit":14.1,"roi":1.18,"bo":10,"so":8,"buy":1160.99,"act":1,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":629,"name":"Колесо броневика (пов.)","t":1798595447033,"sale":50.31,"ref":67.71,"profit":10.63,"roi":21.13,"bo":3,"so":12,"buy":46.24,"act":2,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":312,"name":"Эмили","t":1798599039859,"sale":74.7,"ref":94.63,"profit":10.47,"roi":14.01,"bo":3,"so":66,"buy":71.71,"act":4,"liq":45,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":301,"name":"Спектр-2","t":1798600240373,"sale":333.35,"ref":393,"profit":20.35,"roi":6.1,"bo":9,"so":23,"buy":330,"act":2,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":289,"name":"Дробитель","t":1798600240373,"sale":315.39,"ref":367.12,"profit":15.02,"roi":4.76,"bo":12,"so":46,"buy":315.35,"act":8,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
