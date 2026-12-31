@@ -5861,3 +5861,6 @@
 {"id":197,"name":"Симбионт (левый)","t":1798752045927,"sale":200,"ref":236.2,"profit":12.58,"roi":6.29,"bo":4,"so":4,"buy":195.05,"act":3,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":117,"name":"КА-2 Маховик","t":1798753237627,"sale":100,"ref":129.23,"profit":16.31,"roi":16.31,"bo":11,"so":50,"buy":99.01,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":610,"name":"Увабаки (пов.)","t":1798753237627,"sale":102.96,"ref":127.64,"profit":11.92,"roi":11.57,"bo":2,"so":21,"buy":95.87,"act":2,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":184,"name":"Исполин","t":1798753836557,"sale":123.06,"ref":161.28,"profit":22.09,"roi":17.95,"bo":28,"so":9,"buy":120.63,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":321,"name":"Мельник","t":1798753836557,"sale":400,"ref":462.25,"profit":16.03,"roi":4.01,"bo":21,"so":22,"buy":395.36,"act":9,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":630,"name":"Бигфут","t":1798753836557,"sale":110,"ref":139.51,"profit":15.56,"roi":14.14,"bo":9,"so":23,"buy":105,"act":3,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
