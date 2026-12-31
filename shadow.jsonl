@@ -5864,3 +5864,6 @@
 {"id":184,"name":"Исполин","t":1798753836557,"sale":123.06,"ref":161.28,"profit":22.09,"roi":17.95,"bo":28,"so":9,"buy":120.63,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":321,"name":"Мельник","t":1798753836557,"sale":400,"ref":462.25,"profit":16.03,"roi":4.01,"bo":21,"so":22,"buy":395.36,"act":9,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":630,"name":"Бигфут","t":1798753836557,"sale":110,"ref":139.51,"profit":15.56,"roi":14.14,"bo":9,"so":23,"buy":105,"act":3,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":606,"name":"Титан (пов.)","t":1798755639396,"sale":169.83,"ref":211.8,"profit":20.79,"roi":12.24,"bo":0,"so":34,"buy":0,"act":3,"liq":20,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":270,"name":"АП50 Шторм","t":1798755639396,"sale":123.62,"ref":159.92,"profit":20.31,"roi":16.43,"bo":23,"so":10,"buy":123,"act":10,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":465,"name":"Счетчик урона","t":1798755639396,"sale":269.35,"ref":316.08,"profit":15.12,"roi":5.61,"bo":1,"so":19,"buy":252.98,"act":2,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
