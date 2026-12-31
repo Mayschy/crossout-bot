@@ -3650,3 +3650,5 @@
 {"id":1062,"name":"Материал: Золото","t":1798730445675,"sale":800,"ref":927.88,"profit":35.09,"roi":4.39,"bo":2,"so":5,"buy":762,"act":3,"liq":45,"med":null,"below":null,"gone":null,"dem":null}
 {"id":251,"name":"Райдзин","t":1798730447247,"sale":700,"ref":809.99,"profit":28.99,"roi":4.14,"bo":6,"so":12,"buy":670,"act":3,"liq":60,"med":null,"below":null,"gone":null,"dem":null}
 {"id":342,"name":"РА-1 Вереск","t":1798731639990,"sale":1716,"ref":2088.8,"profit":163.92,"roi":9.55,"bo":7,"so":5,"buy":1713.95,"act":5,"liq":60,"med":null,"below":null,"gone":null,"dem":null}
+{"id":418,"name":"Ураган","t":1798732239597,"sale":2854,"ref":3241,"profit":62.9,"roi":2.2,"bo":7,"so":13,"buy":2853,"act":4,"liq":60,"med":null,"below":null,"gone":null,"dem":null}
+{"id":335,"name":"Триггер","t":1798732241070,"sale":181.08,"ref":230.61,"profit":26.47,"roi":14.62,"bo":9,"so":6,"buy":181.07,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null}
