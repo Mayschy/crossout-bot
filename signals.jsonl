@@ -3666,3 +3666,5 @@
 {"id":446,"name":"Биграмма","t":1798748439420,"sale":292.32,"ref":363.39,"profit":34.73,"roi":11.88,"bo":2,"so":9,"buy":292.31,"act":1,"liq":35,"med":null,"below":null,"gone":null,"dem":null}
 {"id":497,"name":"Колибри","t":1798749052537,"sale":375.08,"ref":480.75,"profit":57.6,"roi":15.36,"bo":12,"so":7,"buy":375.07,"act":3,"liq":70,"med":null,"below":null,"gone":null,"dem":null}
 {"id":277,"name":"Кайдзю","t":1798750238563,"sale":1215.05,"ref":1400,"profit":44.95,"roi":3.7,"bo":5,"so":6,"buy":1163.05,"act":3,"liq":60,"med":null,"below":null,"gone":null,"dem":null}
+{"id":3745,"name":"Вендетта","t":1798750856738,"sale":2300,"ref":2628,"profit":65.2,"roi":2.83,"bo":6,"so":24,"buy":2200,"act":6,"liq":70,"med":null,"below":null,"gone":null,"dem":null}
+{"id":710,"name":"Расширение склада","t":1798750858204,"sale":333,"ref":399.9,"profit":26.91,"roi":8.08,"bo":17,"so":27,"buy":313.19,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null}

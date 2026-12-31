@@ -5857,3 +5857,4 @@
 {"id":270,"name":"АП50 Шторм","t":1798749640283,"sale":125.01,"ref":165.81,"profit":24.22,"roi":19.37,"bo":21,"so":4,"buy":117.23,"act":9,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":350,"name":"Гоблин","t":1798749640283,"sale":98.67,"ref":131.6,"profit":19.77,"roi":20.04,"bo":7,"so":1,"buy":94.11,"act":5,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":659,"name":"Проблесковый маячок","t":1798750237945,"sale":212,"ref":257.92,"profit":20.13,"roi":9.49,"bo":2,"so":19,"buy":198.35,"act":3,"liq":45,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":465,"name":"Счетчик урона","t":1798750855980,"sale":269.38,"ref":316.09,"profit":15.1,"roi":5.61,"bo":1,"so":13,"buy":252.98,"act":4,"liq":45,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
