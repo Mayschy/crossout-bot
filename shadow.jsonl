@@ -5827,3 +5827,6 @@
 {"id":616,"name":"Гренадер","t":1798732859409,"sale":169.61,"ref":212,"profit":21.19,"roi":12.49,"bo":1,"so":14,"buy":169.6,"act":3,"liq":45,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":184,"name":"Исполин","t":1798733437066,"sale":120.42,"ref":153.64,"profit":17.86,"roi":14.83,"bo":30,"so":13,"buy":119.12,"act":10,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":52,"name":"Грифон","t":1798733437066,"sale":2100,"ref":2347.57,"profit":12.81,"roi":0.61,"bo":5,"so":8,"buy":2000.46,"act":4,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":159,"name":"Пончик","t":1798734055364,"sale":203.89,"ref":250,"profit":21.11,"roi":10.35,"bo":5,"so":15,"buy":203.87,"act":2,"liq":50,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":578,"name":"Гусеница укрепленная","t":1798734055364,"sale":161.25,"ref":201.91,"profit":20.47,"roi":12.69,"bo":3,"so":35,"buy":158.43,"act":4,"liq":45,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":513,"name":"Вороний глаз","t":1798734055364,"sale":32.26,"ref":51.08,"profit":13.71,"roi":42.5,"bo":0,"so":6,"buy":0,"act":1,"liq":10,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
