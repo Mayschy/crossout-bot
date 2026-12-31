@@ -5825,3 +5825,5 @@
 {"id":327,"name":"Ёкай","t":1798731049641,"sale":617.05,"ref":700,"profit":12.95,"roi":2.1,"bo":6,"so":18,"buy":617.01,"act":1,"liq":50,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":306,"name":"Гунгнир","t":1798732238937,"sale":210,"ref":245,"profit":10.5,"roi":5,"bo":23,"so":42,"buy":205.01,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":616,"name":"Гренадер","t":1798732859409,"sale":169.61,"ref":212,"profit":21.19,"roi":12.49,"bo":1,"so":14,"buy":169.6,"act":3,"liq":45,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":184,"name":"Исполин","t":1798733437066,"sale":120.42,"ref":153.64,"profit":17.86,"roi":14.83,"bo":30,"so":13,"buy":119.12,"act":10,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":52,"name":"Грифон","t":1798733437066,"sale":2100,"ref":2347.57,"profit":12.81,"roi":0.61,"bo":5,"so":8,"buy":2000.46,"act":4,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
