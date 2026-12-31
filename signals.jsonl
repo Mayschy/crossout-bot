@@ -3671,3 +3671,6 @@
 {"id":198,"name":"Симбионт (правый)","t":1798752046473,"sale":200,"ref":262.18,"profit":35.96,"roi":17.98,"bo":7,"so":2,"buy":190.05,"act":1,"liq":50,"med":null,"below":null,"gone":null,"dem":null}
 {"id":498,"name":"Импеллер","t":1798756841391,"sale":1100,"ref":1319.8,"profit":87.82,"roi":7.98,"bo":0,"so":12,"buy":0,"act":9,"liq":25,"med":null,"below":null,"gone":null,"dem":null}
 {"id":114,"name":"Стартер","t":1798758069528,"sale":650.29,"ref":789.94,"profit":60.66,"roi":9.33,"bo":8,"so":17,"buy":641,"act":3,"liq":70,"med":null,"below":null,"gone":null,"dem":null}
+{"id":290,"name":"Тошнитель","t":1798758638278,"sale":2102,"ref":2442,"profit":95.8,"roi":4.56,"bo":12,"so":21,"buy":2050.01,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null}
+{"id":556,"name":"Фатум","t":1798758639647,"sale":445,"ref":538.98,"profit":40.08,"roi":9.01,"bo":34,"so":29,"buy":443.01,"act":9,"liq":80,"med":null,"below":null,"gone":null,"dem":null}
+{"id":710,"name":"Расширение склада","t":1798758641187,"sale":332.97,"ref":399.96,"profit":26.99,"roi":8.11,"bo":13,"so":23,"buy":313.19,"act":3,"liq":70,"med":null,"below":null,"gone":null,"dem":null}
