@@ -5859,3 +5859,5 @@
 {"id":659,"name":"Проблесковый маячок","t":1798750237945,"sale":212,"ref":257.92,"profit":20.13,"roi":9.49,"bo":2,"so":19,"buy":198.35,"act":3,"liq":45,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":465,"name":"Счетчик урона","t":1798750855980,"sale":269.38,"ref":316.09,"profit":15.1,"roi":5.61,"bo":1,"so":13,"buy":252.98,"act":4,"liq":45,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":197,"name":"Симбионт (левый)","t":1798752045927,"sale":200,"ref":236.2,"profit":12.58,"roi":6.29,"bo":4,"so":4,"buy":195.05,"act":3,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":117,"name":"КА-2 Маховик","t":1798753237627,"sale":100,"ref":129.23,"profit":16.31,"roi":16.31,"bo":11,"so":50,"buy":99.01,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":610,"name":"Увабаки (пов.)","t":1798753237627,"sale":102.96,"ref":127.64,"profit":11.92,"roi":11.57,"bo":2,"so":21,"buy":95.87,"act":2,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
