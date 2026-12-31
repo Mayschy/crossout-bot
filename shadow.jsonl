@@ -5776,3 +5776,5 @@
 {"id":1352,"name":"Красный дракон","t":1798685442653,"sale":216.7,"ref":255,"profit":12.8,"roi":5.91,"bo":1,"so":2,"buy":213.79,"act":1,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":577,"name":"Гусеница бронированная","t":1798686653272,"sale":334.13,"ref":388.87,"profit":15.85,"roi":4.74,"bo":17,"so":19,"buy":316.78,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":419,"name":"Пламя","t":1798688434818,"sale":340,"ref":395.89,"profit":16.3,"roi":4.79,"bo":18,"so":42,"buy":338,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":1165,"name":"Рампа с платформой 6×12×3","t":1798689043983,"sale":18.99,"ref":40.99,"profit":17.9,"roi":94.27,"bo":0,"so":79,"buy":0,"act":11,"liq":25,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":1352,"name":"Красный дракон","t":1798689043983,"sale":216.69,"ref":255,"profit":12.81,"roi":5.91,"bo":1,"so":2,"buy":213.79,"act":2,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
