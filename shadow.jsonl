@@ -5837,3 +5837,5 @@
 {"id":440,"name":"Фламинго","t":1798736456716,"sale":81.14,"ref":105.82,"profit":14.1,"roi":17.37,"bo":0,"so":17,"buy":0,"act":9,"liq":25,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":704,"name":"Хранилище чертежей","t":1798737034260,"sale":142.2,"ref":172.98,"profit":13.48,"roi":9.48,"bo":53,"so":100,"buy":142.05,"act":8,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":436,"name":"LED «Джек»","t":1798737639546,"sale":200,"ref":233.71,"profit":10.34,"roi":5.17,"bo":13,"so":15,"buy":195,"act":8,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":530,"name":"Инкубатор","t":1798739443687,"sale":212,"ref":250,"profit":13,"roi":6.13,"bo":3,"so":23,"buy":206.71,"act":3,"liq":45,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":168,"name":"Танкутка","t":1798739443687,"sale":189.63,"ref":224.7,"profit":12.6,"roi":6.64,"bo":2,"so":81,"buy":183.77,"act":8,"liq":55,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
