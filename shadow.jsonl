@@ -5846,3 +5846,5 @@
 {"id":610,"name":"Увабаки (пов.)","t":1798743046507,"sale":102.96,"ref":127.55,"profit":11.84,"roi":11.49,"bo":2,"so":25,"buy":95.87,"act":5,"liq":45,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":625,"name":"Затворник (пов.)","t":1798743046507,"sale":152,"ref":180.68,"profit":10.61,"roi":6.98,"bo":13,"so":35,"buy":150.03,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":117,"name":"КА-2 Маховик","t":1798743656085,"sale":105.5,"ref":129.27,"profit":10.84,"roi":10.28,"bo":12,"so":53,"buy":105.29,"act":9,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":465,"name":"Счетчик урона","t":1798744247096,"sale":269.43,"ref":316.1,"profit":15.06,"roi":5.59,"bo":1,"so":17,"buy":252.98,"act":1,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":605,"name":"Титан","t":1798744247096,"sale":96.81,"ref":124,"profit":14.79,"roi":15.28,"bo":11,"so":12,"buy":95.76,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
