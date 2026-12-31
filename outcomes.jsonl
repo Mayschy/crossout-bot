@@ -47222,3 +47222,11 @@
 {"id":218,"t":1798726238155,"h":30,"at":1798728000000,"s":264.6,"b":0,"so":21,"bo":0,"ask":26.14,"instant":null,"taken":true,"shadow":false,"roi":12.33,"capital":212,"late":false}
 {"id":149,"t":1798726237624,"h":30,"at":1798728000000,"s":250.44,"b":0,"so":8,"bo":0,"ask":13.4,"instant":null,"taken":true,"shadow":true,"roi":6.32,"capital":212,"late":false}
 {"id":578,"t":1798726845216,"h":20,"at":1798728000000,"s":158.43,"b":154.01,"so":36,"bo":2,"ask":-23.41,"instant":-27.39,"taken":false,"shadow":true,"roi":-14.1,"capital":166,"late":false}
+{"id":710,"t":1798725039013,"h":60,"at":1798728600000,"s":389.8,"b":302.98,"so":11,"bo":12,"ask":47.84,"instant":-30.3,"taken":true,"shadow":false,"roi":15.79,"capital":302.98,"late":false}
+{"id":578,"t":1798728042864,"h":10,"at":1798728600000,"s":158.43,"b":154.01,"so":37,"bo":2,"ask":-15.84,"instant":-19.82,"taken":false,"shadow":false,"roi":-10,"capital":158.43,"late":false}
+{"id":578,"t":1798728042864,"h":20,"at":1798729200000,"s":158.43,"b":154.01,"so":37,"bo":2,"ask":-15.84,"instant":-19.82,"taken":false,"shadow":false,"roi":-10,"capital":158.43,"late":false}
+{"id":3786,"t":1798728638092,"h":10,"at":1798729200000,"s":1839,"b":1530,"so":13,"bo":2,"ask":125,"instant":-153.1,"taken":true,"shadow":false,"roi":8.17,"capital":1530.1,"late":false}
+{"id":312,"t":1798721439653,"h":120,"at":1798728600000,"s":96.28,"b":72.27,"so":13,"bo":1,"ask":13.12,"instant":-8.49,"taken":true,"shadow":true,"roi":17.85,"capital":73.53,"late":false}
+{"id":578,"t":1798726845216,"h":30,"at":1798728600000,"s":158.43,"b":154.01,"so":37,"bo":2,"ask":-23.41,"instant":-27.39,"taken":false,"shadow":true,"roi":-14.1,"capital":166,"late":false}
+{"id":513,"t":1798728041258,"h":10,"at":1798728600000,"s":51.08,"b":0,"so":4,"bo":0,"ask":10.2,"instant":null,"taken":true,"shadow":true,"roi":28.52,"capital":35.77,"late":false}
+{"id":513,"t":1798728041258,"h":20,"at":1798729200000,"s":51.08,"b":0,"so":4,"bo":0,"ask":10.2,"instant":null,"taken":true,"shadow":true,"roi":28.52,"capital":35.77,"late":false}
