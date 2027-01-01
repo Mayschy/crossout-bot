@@ -5883,3 +5883,5 @@
 {"id":3780,"name":"Буран (тюн.) (заготовка)","t":1798767045936,"sale":88.69,"ref":116.62,"profit":16.27,"roi":18.34,"bo":3,"so":9,"buy":88.67,"act":1,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":513,"name":"Вороний глаз","t":1798767638259,"sale":34.36,"ref":51.08,"profit":11.61,"roi":33.8,"bo":3,"so":5,"buy":31.1,"act":2,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":117,"name":"КА-2 Маховик","t":1798768859444,"sale":95.05,"ref":125.17,"profit":17.6,"roi":18.52,"bo":11,"so":51,"buy":95,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":376,"name":"Квазар","t":1798771838136,"sale":177.75,"ref":220.7,"profit":20.88,"roi":11.75,"bo":9,"so":25,"buy":165.07,"act":2,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":189,"name":"Четкий","t":1798771838136,"sale":165,"ref":204.99,"profit":19.49,"roi":11.81,"bo":9,"so":26,"buy":162.66,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
