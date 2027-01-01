@@ -5959,3 +5959,6 @@
 {"id":501,"name":"АД-13 Ястреб","t":1798827037955,"sale":120,"ref":144.78,"profit":10.3,"roi":8.58,"bo":27,"so":3,"buy":112.06,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":335,"name":"Триггер","t":1798827640477,"sale":185,"ref":225.3,"profit":17.77,"roi":9.61,"bo":7,"so":19,"buy":181.15,"act":9,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":704,"name":"Хранилище чертежей","t":1798827640477,"sale":145.3,"ref":178,"profit":14.9,"roi":10.25,"bo":48,"so":76,"buy":144,"act":8,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":293,"name":"Шкуродер","t":1798828245332,"sale":250.11,"ref":303.77,"profit":23.28,"roi":9.31,"bo":20,"so":7,"buy":234.6,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":584,"name":"Файер «Новогодний»","t":1798828245332,"sale":196.73,"ref":237.79,"profit":17.28,"roi":8.78,"bo":0,"so":13,"buy":0,"act":3,"liq":20,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":1051,"name":"Материал: Карбон","t":1798828245332,"sale":200,"ref":239,"profit":15.1,"roi":7.55,"bo":0,"so":5,"buy":0,"act":1,"liq":10,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
