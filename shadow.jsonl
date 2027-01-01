@@ -5932,3 +5932,6 @@
 {"id":514,"name":"Ядро","t":1798807834616,"sale":250,"ref":296.27,"profit":16.64,"roi":6.66,"bo":1,"so":6,"buy":202,"act":1,"liq":25,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":675,"name":"Горбун","t":1798807834616,"sale":257.99,"ref":299,"profit":11.11,"roi":4.31,"bo":15,"so":12,"buy":257.12,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":11,"name":"Мертвец","t":1798807834616,"sale":1002.1,"ref":1125,"profit":10.4,"roi":1.04,"bo":9,"so":13,"buy":1001.99,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":401,"name":"Живоглот","t":1798808456196,"sale":162.91,"ref":201.03,"profit":18.02,"roi":11.06,"bo":1,"so":2,"buy":144.67,"act":3,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":635,"name":"Колесо багги (пов.)","t":1798808456196,"sale":151.09,"ref":186.98,"profit":17.19,"roi":11.38,"bo":17,"so":38,"buy":151.08,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":623,"name":"Виджет (пов.)","t":1798808456196,"sale":467,"ref":535.95,"profit":15.36,"roi":3.29,"bo":24,"so":66,"buy":466.66,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
