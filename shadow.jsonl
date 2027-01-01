@@ -5924,3 +5924,5 @@
 {"id":3785,"name":"Арес","t":1798803639470,"sale":432.02,"ref":498,"profit":16.18,"roi":3.75,"bo":39,"so":65,"buy":432,"act":10,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":457,"name":"Снабжение","t":1798804236130,"sale":49,"ref":66.31,"profit":10.68,"roi":21.79,"bo":0,"so":43,"buy":0,"act":10,"liq":25,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":181,"name":"Гепард","t":1798804861077,"sale":88.39,"ref":111.89,"profit":12.31,"roi":13.93,"bo":6,"so":37,"buy":88.37,"act":11,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":3777,"name":"Морриган","t":1798806036725,"sale":7175.77,"ref":7999,"profit":23.33,"roi":0.33,"bo":0,"so":12,"buy":0,"act":8,"liq":25,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":300,"name":"П-26 Заградитель","t":1798806036725,"sale":175,"ref":219.85,"profit":22.87,"roi":13.07,"bo":9,"so":52,"buy":170.05,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
