@@ -5962,3 +5962,6 @@
 {"id":293,"name":"Шкуродер","t":1798828245332,"sale":250.11,"ref":303.77,"profit":23.28,"roi":9.31,"bo":20,"so":7,"buy":234.6,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":584,"name":"Файер «Новогодний»","t":1798828245332,"sale":196.73,"ref":237.79,"profit":17.28,"roi":8.78,"bo":0,"so":13,"buy":0,"act":3,"liq":20,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":1051,"name":"Материал: Карбон","t":1798828245332,"sale":200,"ref":239,"profit":15.1,"roi":7.55,"bo":0,"so":5,"buy":0,"act":1,"liq":10,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":59,"name":"Мигалка скорой","t":1798828835883,"sale":231.95,"ref":280.58,"profit":20.57,"roi":8.87,"bo":2,"so":9,"buy":215.6,"act":2,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":464,"name":"Коготь","t":1798828835883,"sale":95.34,"ref":118.56,"profit":11.36,"roi":11.92,"bo":4,"so":30,"buy":81.76,"act":6,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":187,"name":"Работяга","t":1798828835883,"sale":80.36,"ref":100.98,"profit":10.52,"roi":13.09,"bo":23,"so":9,"buy":76.15,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
