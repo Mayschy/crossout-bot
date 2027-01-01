@@ -5965,3 +5965,5 @@
 {"id":59,"name":"Мигалка скорой","t":1798828835883,"sale":231.95,"ref":280.58,"profit":20.57,"roi":8.87,"bo":2,"so":9,"buy":215.6,"act":2,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":464,"name":"Коготь","t":1798828835883,"sale":95.34,"ref":118.56,"profit":11.36,"roi":11.92,"bo":4,"so":30,"buy":81.76,"act":6,"liq":60,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":187,"name":"Работяга","t":1798828835883,"sale":80.36,"ref":100.98,"profit":10.52,"roi":13.09,"bo":23,"so":9,"buy":76.15,"act":4,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":321,"name":"Мельник","t":1798830059869,"sale":400.01,"ref":466.62,"profit":19.95,"roi":4.99,"bo":20,"so":20,"buy":400,"act":9,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":114,"name":"Стартер","t":1798830059869,"sale":650,"ref":742,"profit":17.8,"roi":2.74,"bo":4,"so":15,"buy":643.02,"act":6,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
