@@ -5944,3 +5944,7 @@
 {"id":556,"name":"Фатум","t":1798811436970,"sale":490.08,"ref":558.99,"profit":13.01,"roi":2.65,"bo":40,"so":30,"buy":490.07,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":689,"name":"Контейнер разведчика","t":1798812057022,"sale":334.12,"ref":387,"profit":14.18,"roi":4.24,"bo":66,"so":312,"buy":334.08,"act":10,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":516,"name":"Шлем Мартина","t":1798812646030,"sale":41.11,"ref":57.97,"profit":11.06,"roi":26.91,"bo":0,"so":3,"buy":0,"act":2,"liq":10,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":296,"name":"АП62 Терм","t":1798814437125,"sale":130.06,"ref":162.15,"profit":15.88,"roi":12.21,"bo":34,"so":19,"buy":130.05,"act":8,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":572,"name":"Нейтрино","t":1798814437125,"sale":386,"ref":444.38,"profit":13.94,"roi":3.61,"bo":3,"so":26,"buy":366,"act":5,"liq":45,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":16,"name":"Оборотень","t":1798814437125,"sale":179.51,"ref":213.87,"profit":12.97,"roi":7.23,"bo":21,"so":6,"buy":179.01,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":568,"name":"Верификатор","t":1798814437125,"sale":88,"ref":109.8,"profit":10.82,"roi":12.3,"bo":0,"so":42,"buy":0,"act":8,"liq":25,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
