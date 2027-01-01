@@ -5950,3 +5950,5 @@
 {"id":568,"name":"Верификатор","t":1798814437125,"sale":88,"ref":109.8,"profit":10.82,"roi":12.3,"bo":0,"so":42,"buy":0,"act":8,"liq":25,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":3778,"name":"Морриган (заготовка)","t":1798820437478,"sale":4661,"ref":5194.31,"profit":13.88,"roi":0.3,"bo":6,"so":2,"buy":4270.48,"act":10,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":313,"name":"Буря","t":1798821636258,"sale":101.05,"ref":123.99,"profit":10.54,"roi":10.43,"bo":15,"so":30,"buy":101.03,"act":10,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":58,"name":"МВП Торпеда","t":1798822237581,"sale":768.14,"ref":879,"profit":22.96,"roi":2.99,"bo":29,"so":26,"buy":762.58,"act":10,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":439,"name":"Драйвер","t":1798822237581,"sale":750,"ref":849.89,"profit":14.9,"roi":1.99,"bo":18,"so":27,"buy":713,"act":10,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
