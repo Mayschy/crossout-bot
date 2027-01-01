@@ -3676,3 +3676,5 @@
 {"id":710,"name":"Расширение склада","t":1798758641187,"sale":332.97,"ref":399.96,"profit":26.99,"roi":8.11,"bo":13,"so":23,"buy":313.19,"act":3,"liq":70,"med":null,"below":null,"gone":null,"dem":null}
 {"id":1448,"name":"Инквизитор","t":1798759242420,"sale":1304.14,"ref":1528.92,"profit":71.89,"roi":5.51,"bo":6,"so":10,"buy":1302,"act":3,"liq":60,"med":null,"below":null,"gone":null,"dem":null}
 {"id":180,"name":"Беркут","t":1798759244109,"sale":1100,"ref":1259.82,"profit":33.84,"roi":3.08,"bo":15,"so":14,"buy":1051.01,"act":9,"liq":80,"med":null,"below":null,"gone":null,"dem":null}
+{"id":321,"name":"Мельник","t":1798762841040,"sale":395.26,"ref":480.4,"profit":37.1,"roi":9.39,"bo":17,"so":20,"buy":387,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null}
+{"id":556,"name":"Фатум","t":1798762842403,"sale":450,"ref":539.4,"profit":35.46,"roi":7.88,"bo":32,"so":29,"buy":443.01,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null}
