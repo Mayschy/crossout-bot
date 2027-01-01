@@ -3695,3 +3695,7 @@
 {"id":361,"name":"Шредер","t":1798789236239,"sale":2700,"ref":3049.99,"profit":44.99,"roi":1.67,"bo":18,"so":12,"buy":2650.04,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null}
 {"id":58,"name":"МВП Торпеда","t":1798789839609,"sale":803,"ref":940,"profit":43,"roi":5.35,"bo":41,"so":9,"buy":802,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null}
 {"id":3779,"name":"Талисман","t":1798792244611,"sale":1999,"ref":2457.97,"profit":213.17,"roi":10.66,"bo":2,"so":26,"buy":1882.92,"act":10,"liq":55,"med":null,"below":null,"gone":null,"dem":null}
+{"id":3777,"name":"Морриган","t":1798792860539,"sale":7800,"ref":9700,"profit":930,"roi":11.92,"bo":0,"so":7,"buy":0,"act":6,"liq":25,"med":null,"below":null,"gone":null,"dem":null}
+{"id":278,"name":"Артемида","t":1798792862137,"sale":903.17,"ref":1159.99,"profit":140.82,"roi":15.59,"bo":23,"so":13,"buy":900.18,"act":8,"liq":80,"med":null,"below":null,"gone":null,"dem":null}
+{"id":577,"name":"Гусеница бронированная","t":1798792863728,"sale":333.06,"ref":424.76,"profit":49.22,"roi":14.78,"bo":10,"so":15,"buy":333.05,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null}
+{"id":710,"name":"Расширение склада","t":1798792865324,"sale":322.25,"ref":397,"profit":35.05,"roi":10.88,"bo":10,"so":31,"buy":319.03,"act":8,"liq":80,"med":null,"below":null,"gone":null,"dem":null}
