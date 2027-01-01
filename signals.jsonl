@@ -3703,3 +3703,6 @@
 {"id":686,"name":"Комплект снаряжения У2","t":1798795847009,"sale":288.14,"ref":353.48,"profit":29.99,"roi":10.41,"bo":0,"so":25,"buy":0,"act":1,"liq":10,"med":null,"below":null,"gone":null,"dem":null}
 {"id":498,"name":"Импеллер","t":1798798239216,"sale":1100.01,"ref":1299,"profit":69.09,"roi":6.28,"bo":3,"so":12,"buy":1100,"act":8,"liq":55,"med":null,"below":null,"gone":null,"dem":null}
 {"id":46,"name":"Марс","t":1798798839080,"sale":2864.5,"ref":3240.78,"profit":52.2,"roi":1.82,"bo":9,"so":1,"buy":2750,"act":3,"liq":70,"med":null,"below":null,"gone":null,"dem":null}
+{"id":3777,"name":"Морриган","t":1798800038631,"sale":7618.27,"ref":8599.99,"profit":121.72,"roi":1.6,"bo":1,"so":8,"buy":7284.08,"act":8,"liq":55,"med":null,"below":null,"gone":null,"dem":null}
+{"id":382,"name":"Варун","t":1798800040127,"sale":440,"ref":530.35,"profit":37.32,"roi":8.48,"bo":16,"so":3,"buy":417.18,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null}
+{"id":1449,"name":"Гиена","t":1798800041631,"sale":720.01,"ref":836,"profit":32.39,"roi":4.5,"bo":33,"so":41,"buy":720,"act":9,"liq":80,"med":null,"below":null,"gone":null,"dem":null}
