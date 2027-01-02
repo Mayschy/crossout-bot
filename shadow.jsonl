@@ -6060,3 +6060,5 @@
 {"id":512,"name":"Р-2 Стужа","t":1798903845299,"sale":40.5,"ref":59.54,"profit":13.09,"roi":32.31,"bo":13,"so":7,"buy":36.37,"act":11,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":246,"name":"Палач 88мм","t":1798904436652,"sale":361,"ref":426.3,"profit":22.67,"roi":6.28,"bo":39,"so":19,"buy":360.27,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":276,"name":"Циклон","t":1798904436652,"sale":256.34,"ref":310,"profit":22.66,"roi":8.84,"bo":0,"so":42,"buy":0,"act":4,"liq":20,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":161,"name":"Бур","t":1798905035948,"sale":33.37,"ref":54.08,"profit":15.3,"roi":45.86,"bo":32,"so":1,"buy":33.34,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":184,"name":"Исполин","t":1798905035948,"sale":131,"ref":161.98,"profit":14.78,"roi":11.28,"bo":10,"so":10,"buy":130,"act":10,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
