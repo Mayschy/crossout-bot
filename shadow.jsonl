@@ -5997,3 +5997,5 @@
 {"id":630,"name":"Бигфут","t":1798848647648,"sale":113.97,"ref":140,"profit":12.03,"roi":10.56,"bo":11,"so":12,"buy":113,"act":6,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":631,"name":"Бигфут (пов.)","t":1798848647648,"sale":248,"ref":288.8,"profit":11.92,"roi":4.81,"bo":41,"so":56,"buy":237.39,"act":7,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":529,"name":"Циркулярка","t":1798849236507,"sale":87.75,"ref":109.99,"profit":11.24,"roi":12.81,"bo":17,"so":15,"buy":87.21,"act":3,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":383,"name":"Коракс","t":1798850436562,"sale":2950.02,"ref":3300.76,"profit":20.66,"roi":0.7,"bo":6,"so":14,"buy":2950,"act":2,"liq":50,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":176,"name":"Ниндзютка","t":1798850436562,"sale":825,"ref":928.8,"profit":10.92,"roi":1.32,"bo":13,"so":49,"buy":820,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
