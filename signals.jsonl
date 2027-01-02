@@ -3741,3 +3741,6 @@
 {"id":281,"name":"СД-15 Гриф","t":1798839047250,"sale":1665,"ref":1995,"profit":130.5,"roi":7.84,"bo":11,"so":9,"buy":1616.97,"act":8,"liq":80,"med":null,"below":null,"gone":null,"dem":null}
 {"id":318,"name":"Ётун","t":1798847438982,"sale":500,"ref":638.71,"profit":74.84,"roi":14.97,"bo":15,"so":2,"buy":480.43,"act":3,"liq":70,"med":null,"below":null,"gone":null,"dem":null}
 {"id":498,"name":"Импеллер","t":1798851036407,"sale":1055.07,"ref":1399.99,"profit":204.92,"roi":19.42,"bo":3,"so":3,"buy":1041,"act":4,"liq":45,"med":null,"below":null,"gone":null,"dem":null}
+{"id":99,"name":"Гудильник","t":1798851656776,"sale":1848.49,"ref":2302.82,"profit":224.05,"roi":12.12,"bo":1,"so":2,"buy":1824.75,"act":1,"liq":35,"med":null,"below":null,"gone":null,"dem":null}
+{"id":22,"name":"Каталина","t":1798851658172,"sale":1912.01,"ref":2343.1,"profit":196.78,"roi":10.29,"bo":23,"so":7,"buy":1912,"act":5,"liq":70,"med":null,"below":null,"gone":null,"dem":null}
+{"id":8,"name":"Адрон","t":1798851660157,"sale":3300,"ref":3745,"profit":70.5,"roi":2.14,"bo":9,"so":17,"buy":3100,"act":2,"liq":60,"med":null,"below":null,"gone":null,"dem":null}
