@@ -6066,3 +6066,6 @@
 {"id":8,"name":"Адрон","t":1798909261285,"sale":3300,"ref":3688.88,"profit":19.99,"roi":0.61,"bo":18,"so":20,"buy":3186.43,"act":9,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":9,"name":"Джаннаби","t":1798909835134,"sale":301.01,"ref":348.99,"profit":13.08,"roi":4.35,"bo":28,"so":20,"buy":279.01,"act":8,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
 {"id":114,"name":"Стартер","t":1798910447876,"sale":630,"ref":720,"profit":18,"roi":2.86,"bo":3,"so":23,"buy":627.75,"act":5,"liq":45,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":430,"name":"Запал","t":1798911050545,"sale":117.72,"ref":150.31,"profit":17.56,"roi":14.92,"bo":1,"so":16,"buy":116.82,"act":3,"liq":45,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":93,"name":"Онгаку","t":1798911050545,"sale":229.53,"ref":271.99,"profit":15.26,"roi":6.65,"bo":1,"so":3,"buy":205,"act":2,"liq":35,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
+{"id":189,"name":"Четкий","t":1798911050545,"sale":190,"ref":223.5,"profit":11.15,"roi":5.87,"bo":25,"so":7,"buy":181.01,"act":8,"liq":80,"med":null,"below":null,"gone":null,"dem":null,"shadow":true}
